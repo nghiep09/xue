@@ -6,8 +6,17 @@ from youtube_links import youtube_url
 ROOT=Path(__file__).resolve().parents[1]
 class GrammarTests(unittest.TestCase):
     def test_import(self):
-        for name in ['grammar.json','Grammar.xlsx']:
-            d=load((ROOT/'tests/fixtures'/name if name.endswith('.xlsx') else ROOT/'assets'/name))
+        # The app's grammar bank can be expanded independently of the Excel fixture.
+        # load() validates structure, IDs, required fields and question formats.
+        with self.subTest(file='assets/grammar.json'):
+            d=load(ROOT/'assets/grammar.json')
+            self.assertIs(validate(d),d)
+            lessons=[l for v in d['levels'] for l in v['lessons']]
+            self.assertTrue(lessons, 'Grammar bank must contain lessons')
+            self.assertGreater(sum(len(l['exercises']) for l in lessons),0)
+        # The fixed sample workbook still has six levels and thirty exercises.
+        with self.subTest(file='tests/fixtures/Grammar.xlsx'):
+            d=load(ROOT/'tests/fixtures/Grammar.xlsx')
             self.assertEqual(len(d['levels']),6)
             self.assertEqual(sum(len(l['exercises']) for v in d['levels'] for l in v['lessons']),30)
     def test_video_url(self):
