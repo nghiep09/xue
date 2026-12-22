@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "LISTEN-HSK1-001",
+    "title": "Bài 001 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝水。",
+      "你想吃什么？",
+      "我要包子。多少钱？",
+      "一共十二块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống nước.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn bánh bao. Bao nhiêu tiền?",
+      "Tổng cộng 12 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-001-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "nước",
+        "options": [
+          "nước",
+          "nước trái cây",
+          "sữa",
+          "trà"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-001-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "bánh bao",
+        "options": [
+          "cơm",
+          "bánh bao",
+          "sủi cảo",
+          "mì"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-001-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "12 tệ",
+        "options": [
+          "15 tệ",
+          "10 tệ",
+          "20 tệ",
+          "12 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-002",
+    "title": "Bài 002 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买橘子。",
+      "你要几个？",
+      "我要两个。",
+      "你买给谁？",
+      "给姐姐买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua quýt.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 2 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho chị gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-002-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "quýt",
+        "options": [
+          "dưa hấu",
+          "chuối",
+          "quýt",
+          "táo"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-002-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "2",
+        "options": [
+          "3",
+          "5",
+          "4",
+          "2"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-002-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "chị gái",
+        "options": [
+          "bố",
+          "mẹ",
+          "anh trai",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-003",
+    "title": "Bài 003 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期一，你有空吗？",
+      "有空。几点见？",
+      "九点吧。",
+      "我们在哪儿见？",
+      "在商店见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Hai, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "9 giờ nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở cửa hàng."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-003-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Hai",
+        "options": [
+          "thứ Sáu",
+          "thứ Năm",
+          "thứ Bảy",
+          "thứ Hai"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-003-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "9 giờ",
+        "options": [
+          "9 giờ",
+          "8 giờ",
+          "10 giờ",
+          "2 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-003-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "cửa hàng",
+        "options": [
+          "trường học",
+          "cửa hàng",
+          "nhà hàng",
+          "công viên"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-004",
+    "title": "Bài 004 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫刘芳。",
+      "你是哪国人？",
+      "我是日本人。",
+      "你今年多大？",
+      "我今年二十岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Lưu Phương.",
+      "Bạn là người nước nào?",
+      "Tôi là người Nhật Bản.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 20 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-004-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Lưu Phương",
+        "options": [
+          "Vương Hồng",
+          "Trương Vĩ",
+          "Lý Minh",
+          "Lưu Phương"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-004-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Nhật Bản",
+        "options": [
+          "Việt Nam",
+          "Nhật Bản",
+          "Trung Quốc",
+          "Hàn Quốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-004-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "20 tuổi",
+        "options": [
+          "18 tuổi",
+          "20 tuổi",
+          "19 tuổi",
+          "21 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-005",
+    "title": "Bài 005 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去学校。",
+      "你怎么去？",
+      "我走路去。",
+      "你跟谁一起去？",
+      "我跟妈妈一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới trường học.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi bộ tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng mẹ."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-005-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "trường học",
+        "options": [
+          "bệnh viện",
+          "trường học",
+          "cửa hàng",
+          "ga tàu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-005-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi bộ",
+        "options": [
+          "đi taxi",
+          "đi xe buýt",
+          "đi xe đạp",
+          "đi bộ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-005-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "mẹ",
+        "options": [
+          "mẹ",
+          "anh trai",
+          "bạn bè",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-006",
+    "title": "Bài 006 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找杯子。",
+      "在床上呢，你看看。",
+      "看到了。这个是谁的？",
+      "是爸爸的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm cốc.",
+      "Ở trên giường đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của bố.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-006-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "cốc",
+        "options": [
+          "chìa khóa",
+          "cốc",
+          "điện thoại",
+          "sách"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-006-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trên giường",
+        "options": [
+          "trong cặp",
+          "trên bàn",
+          "trên giường",
+          "trên ghế"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-006-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của bố",
+        "options": [
+          "của bạn",
+          "của tôi",
+          "của bố",
+          "của mẹ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-007",
+    "title": "Bài 007 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我七点起床。",
+      "早上你吃什么？",
+      "我吃鸡蛋。",
+      "你上午学什么？",
+      "我学音乐。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 7 giờ.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn trứng.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học âm nhạc."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-007-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "7 giờ",
+        "options": [
+          "7 giờ 30",
+          "6 giờ",
+          "7 giờ",
+          "6 giờ 30"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-007-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "trứng",
+        "options": [
+          "cơm",
+          "trứng",
+          "mì",
+          "bánh mì"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-007-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "âm nhạc",
+        "options": [
+          "âm nhạc",
+          "tiếng Trung",
+          "toán",
+          "tiếng Anh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-008",
+    "title": "Bài 008 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝茶。",
+      "你想吃什么？",
+      "我要米饭。多少钱？",
+      "一共十五块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống trà.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn cơm. Bao nhiêu tiền?",
+      "Tổng cộng 15 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-008-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "trà",
+        "options": [
+          "nước trái cây",
+          "trà",
+          "nước",
+          "sữa"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-008-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "cơm",
+        "options": [
+          "bánh bao",
+          "sủi cảo",
+          "mì",
+          "cơm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-008-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "15 tệ",
+        "options": [
+          "20 tệ",
+          "15 tệ",
+          "12 tệ",
+          "10 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-009",
+    "title": "Bài 009 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买苹果。",
+      "你要几个？",
+      "我要四个。",
+      "你买给谁？",
+      "给妈妈买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua táo.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 4 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho mẹ."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-009-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "táo",
+        "options": [
+          "táo",
+          "chuối",
+          "dưa hấu",
+          "quýt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-009-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "4",
+        "options": [
+          "3",
+          "4",
+          "2",
+          "5"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-009-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "mẹ",
+        "options": [
+          "mẹ",
+          "chị gái",
+          "bố",
+          "anh trai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-010",
+    "title": "Bài 010 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期六，你有空吗？",
+      "有空。几点见？",
+      "十点吧。",
+      "我们在哪儿见？",
+      "在公园见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Bảy, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "10 giờ nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở công viên."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-010-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Bảy",
+        "options": [
+          "thứ Hai",
+          "thứ Năm",
+          "thứ Bảy",
+          "thứ Sáu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-010-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "10 giờ",
+        "options": [
+          "9 giờ",
+          "11 giờ",
+          "8 giờ",
+          "10 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-010-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "công viên",
+        "options": [
+          "cửa hàng",
+          "trường học",
+          "công viên",
+          "nhà hàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-011",
+    "title": "Bài 011 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫王红。",
+      "你是哪国人？",
+      "我是韩国人。",
+      "你今年多大？",
+      "我今年十八岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Vương Hồng.",
+      "Bạn là người nước nào?",
+      "Tôi là người Hàn Quốc.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 18 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-011-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Vương Hồng",
+        "options": [
+          "Trương Vĩ",
+          "Vương Hồng",
+          "Lưu Phương",
+          "Lý Minh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-011-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Hàn Quốc",
+        "options": [
+          "Hàn Quốc",
+          "Trung Quốc",
+          "Việt Nam",
+          "Nhật Bản"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-011-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "18 tuổi",
+        "options": [
+          "19 tuổi",
+          "21 tuổi",
+          "20 tuổi",
+          "18 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-012",
+    "title": "Bài 012 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去火车站。",
+      "你怎么去？",
+      "我坐公交车去。",
+      "你跟谁一起去？",
+      "我跟朋友一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới ga tàu.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi xe buýt tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng bạn bè."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-012-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "ga tàu",
+        "options": [
+          "trường học",
+          "bệnh viện",
+          "cửa hàng",
+          "ga tàu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-012-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi xe buýt",
+        "options": [
+          "đi xe buýt",
+          "đi bộ",
+          "đi xe đạp",
+          "đi taxi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-012-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "bạn bè",
+        "options": [
+          "mẹ",
+          "bạn bè",
+          "anh trai",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-013",
+    "title": "Bài 013 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找手机。",
+      "在椅子上呢，你看看。",
+      "看到了。这个是谁的？",
+      "是我的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm điện thoại.",
+      "Ở trên ghế đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của tôi.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-013-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "điện thoại",
+        "options": [
+          "chìa khóa",
+          "sách",
+          "điện thoại",
+          "cốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-013-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trên ghế",
+        "options": [
+          "trên bàn",
+          "trên ghế",
+          "trên giường",
+          "trong cặp"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-013-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của tôi",
+        "options": [
+          "của bạn",
+          "của mẹ",
+          "của tôi",
+          "của bố"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-014",
+    "title": "Bài 014 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我七点半起床。",
+      "早上你吃什么？",
+      "我吃面条。",
+      "你上午学什么？",
+      "我学数学。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 7 giờ 30.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn mì.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học toán."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-014-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "7 giờ 30",
+        "options": [
+          "7 giờ 30",
+          "7 giờ",
+          "6 giờ",
+          "6 giờ 30"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-014-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "mì",
+        "options": [
+          "cơm",
+          "trứng",
+          "bánh mì",
+          "mì"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-014-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "toán",
+        "options": [
+          "toán",
+          "tiếng Trung",
+          "âm nhạc",
+          "tiếng Anh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-015",
+    "title": "Bài 015 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝果汁。",
+      "你想吃什么？",
+      "我要面条。多少钱？",
+      "一共十块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống nước trái cây.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn mì. Bao nhiêu tiền?",
+      "Tổng cộng 10 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-015-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "nước trái cây",
+        "options": [
+          "nước trái cây",
+          "sữa",
+          "trà",
+          "nước"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-015-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "mì",
+        "options": [
+          "mì",
+          "bánh bao",
+          "cơm",
+          "sủi cảo"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-015-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "10 tệ",
+        "options": [
+          "20 tệ",
+          "15 tệ",
+          "12 tệ",
+          "10 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-016",
+    "title": "Bài 016 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买西瓜。",
+      "你要几个？",
+      "我要五个。",
+      "你买给谁？",
+      "给爸爸买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua dưa hấu.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 5 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho bố."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-016-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "dưa hấu",
+        "options": [
+          "dưa hấu",
+          "chuối",
+          "táo",
+          "quýt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-016-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "5",
+        "options": [
+          "3",
+          "5",
+          "2",
+          "4"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-016-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "bố",
+        "options": [
+          "chị gái",
+          "anh trai",
+          "bố",
+          "mẹ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-017",
+    "title": "Bài 017 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期三，你有空吗？",
+      "有空。几点见？",
+      "八点吧。",
+      "我们在哪儿见？",
+      "在饭店见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Tư, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "8 giờ nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở nhà hàng."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-017-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Tư",
+        "options": [
+          "thứ Ba",
+          "thứ Tư",
+          "thứ Năm",
+          "thứ Bảy"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-017-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "8 giờ",
+        "options": [
+          "8 giờ",
+          "2 giờ chiều",
+          "10 giờ",
+          "3 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-017-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "nhà hàng",
+        "options": [
+          "công viên",
+          "cửa hàng",
+          "trường học",
+          "nhà hàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-018",
+    "title": "Bài 018 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫李明。",
+      "你是哪国人？",
+      "我是中国人。",
+      "你今年多大？",
+      "我今年十九岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Lý Minh.",
+      "Bạn là người nước nào?",
+      "Tôi là người Trung Quốc.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 19 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-018-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Lý Minh",
+        "options": [
+          "Lưu Phương",
+          "Trương Vĩ",
+          "Vương Hồng",
+          "Lý Minh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-018-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Trung Quốc",
+        "options": [
+          "Nhật Bản",
+          "Hàn Quốc",
+          "Việt Nam",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-018-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "19 tuổi",
+        "options": [
+          "19 tuổi",
+          "20 tuổi",
+          "18 tuổi",
+          "21 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-019",
+    "title": "Bài 019 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去商店。",
+      "你怎么去？",
+      "我骑自行车去。",
+      "你跟谁一起去？",
+      "我跟姐姐一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới cửa hàng.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi xe đạp tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng chị gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-019-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "cửa hàng",
+        "options": [
+          "trường học",
+          "bệnh viện",
+          "cửa hàng",
+          "ga tàu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-019-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi xe đạp",
+        "options": [
+          "đi xe buýt",
+          "đi bộ",
+          "đi taxi",
+          "đi xe đạp"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-019-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "chị gái",
+        "options": [
+          "chị gái",
+          "mẹ",
+          "anh trai",
+          "bạn bè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-020",
+    "title": "Bài 020 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找书。",
+      "在桌子上呢，你看看。",
+      "看到了。这个是谁的？",
+      "是妈妈的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm sách.",
+      "Ở trên bàn đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của mẹ.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-020-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "sách",
+        "options": [
+          "điện thoại",
+          "cốc",
+          "sách",
+          "chìa khóa"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-020-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trên bàn",
+        "options": [
+          "trong cặp",
+          "trên bàn",
+          "trên ghế",
+          "trên giường"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-020-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của mẹ",
+        "options": [
+          "của mẹ",
+          "của tôi",
+          "của bạn",
+          "của bố"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-021",
+    "title": "Bài 021 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我六点起床。",
+      "早上你吃什么？",
+      "我吃米饭。",
+      "你上午学什么？",
+      "我学英语。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 6 giờ.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn cơm.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học tiếng Anh."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-021-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "6 giờ",
+        "options": [
+          "6 giờ 30",
+          "7 giờ 30",
+          "7 giờ",
+          "6 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-021-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "cơm",
+        "options": [
+          "mì",
+          "cơm",
+          "bánh mì",
+          "trứng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-021-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "tiếng Anh",
+        "options": [
+          "tiếng Anh",
+          "tiếng Trung",
+          "toán",
+          "âm nhạc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-022",
+    "title": "Bài 022 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝牛奶。",
+      "你想吃什么？",
+      "我要饺子。多少钱？",
+      "一共二十块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống sữa.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn sủi cảo. Bao nhiêu tiền?",
+      "Tổng cộng 20 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-022-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "sữa",
+        "options": [
+          "trà",
+          "nước trái cây",
+          "sữa",
+          "nước"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-022-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "sủi cảo",
+        "options": [
+          "bánh bao",
+          "sủi cảo",
+          "mì",
+          "cơm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-022-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "20 tệ",
+        "options": [
+          "20 tệ",
+          "15 tệ",
+          "10 tệ",
+          "12 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-023",
+    "title": "Bài 023 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买香蕉。",
+      "你要几个？",
+      "我要三个。",
+      "你买给谁？",
+      "给哥哥买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua chuối.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 3 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho anh trai."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-023-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "chuối",
+        "options": [
+          "chuối",
+          "dưa hấu",
+          "quýt",
+          "táo"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-023-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "3",
+        "options": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-023-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "anh trai",
+        "options": [
+          "bố",
+          "mẹ",
+          "anh trai",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-024",
+    "title": "Bài 024 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期二，你有空吗？",
+      "有空。几点见？",
+      "下午三点吧。",
+      "我们在哪儿见？",
+      "在学校见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Ba, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "3 giờ chiều nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở trường học."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-024-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Ba",
+        "options": [
+          "thứ Bảy",
+          "thứ Tư",
+          "thứ Năm",
+          "thứ Ba"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-024-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "3 giờ chiều",
+        "options": [
+          "3 giờ chiều",
+          "10 giờ",
+          "9 giờ",
+          "11 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-024-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "trường học",
+        "options": [
+          "nhà hàng",
+          "công viên",
+          "cửa hàng",
+          "trường học"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-025",
+    "title": "Bài 025 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫张伟。",
+      "你是哪国人？",
+      "我是越南人。",
+      "你今年多大？",
+      "我今年二十一岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Trương Vĩ.",
+      "Bạn là người nước nào?",
+      "Tôi là người Việt Nam.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 21 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-025-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Trương Vĩ",
+        "options": [
+          "Lưu Phương",
+          "Vương Hồng",
+          "Lý Minh",
+          "Trương Vĩ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-025-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Việt Nam",
+        "options": [
+          "Hàn Quốc",
+          "Việt Nam",
+          "Nhật Bản",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-025-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "21 tuổi",
+        "options": [
+          "19 tuổi",
+          "18 tuổi",
+          "20 tuổi",
+          "21 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-026",
+    "title": "Bài 026 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去医院。",
+      "你怎么去？",
+      "我坐出租车去。",
+      "你跟谁一起去？",
+      "我跟哥哥一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới bệnh viện.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi taxi tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng anh trai."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-026-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "bệnh viện",
+        "options": [
+          "bệnh viện",
+          "ga tàu",
+          "trường học",
+          "cửa hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-026-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi taxi",
+        "options": [
+          "đi xe buýt",
+          "đi xe đạp",
+          "đi bộ",
+          "đi taxi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-026-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "anh trai",
+        "options": [
+          "bạn bè",
+          "mẹ",
+          "anh trai",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-027",
+    "title": "Bài 027 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找钥匙。",
+      "在书包里呢，你看看。",
+      "看到了。这个是谁的？",
+      "是你的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm chìa khóa.",
+      "Ở trong cặp đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của bạn.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-027-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "chìa khóa",
+        "options": [
+          "điện thoại",
+          "cốc",
+          "chìa khóa",
+          "sách"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-027-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trong cặp",
+        "options": [
+          "trên giường",
+          "trên bàn",
+          "trong cặp",
+          "trên ghế"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-027-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của bạn",
+        "options": [
+          "của mẹ",
+          "của bố",
+          "của tôi",
+          "của bạn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-028",
+    "title": "Bài 028 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我六点半起床。",
+      "早上你吃什么？",
+      "我吃面包。",
+      "你上午学什么？",
+      "我学汉语。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 6 giờ 30.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn bánh mì.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học tiếng Trung."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-028-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "6 giờ 30",
+        "options": [
+          "6 giờ 30",
+          "7 giờ 30",
+          "7 giờ",
+          "6 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-028-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "bánh mì",
+        "options": [
+          "trứng",
+          "cơm",
+          "bánh mì",
+          "mì"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-028-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "tiếng Trung",
+        "options": [
+          "tiếng Trung",
+          "âm nhạc",
+          "tiếng Anh",
+          "toán"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-029",
+    "title": "Bài 029 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝牛奶。",
+      "你想吃什么？",
+      "我要米饭。多少钱？",
+      "一共二十块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống sữa.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn cơm. Bao nhiêu tiền?",
+      "Tổng cộng 20 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-029-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "sữa",
+        "options": [
+          "trà",
+          "sữa",
+          "nước",
+          "nước trái cây"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-029-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "cơm",
+        "options": [
+          "mì",
+          "sủi cảo",
+          "cơm",
+          "bánh bao"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-029-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "20 tệ",
+        "options": [
+          "12 tệ",
+          "15 tệ",
+          "20 tệ",
+          "10 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-030",
+    "title": "Bài 030 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买西瓜。",
+      "你要几个？",
+      "我要三个。",
+      "你买给谁？",
+      "给姐姐买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua dưa hấu.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 3 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho chị gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-030-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "dưa hấu",
+        "options": [
+          "táo",
+          "chuối",
+          "dưa hấu",
+          "quýt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-030-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "3",
+        "options": [
+          "3",
+          "5",
+          "4",
+          "2"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-030-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "chị gái",
+        "options": [
+          "mẹ",
+          "anh trai",
+          "bố",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-031",
+    "title": "Bài 031 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期四，你有空吗？",
+      "有空。几点见？",
+      "下午两点吧。",
+      "我们在哪儿见？",
+      "在公园见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Năm, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "2 giờ chiều nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở công viên."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-031-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Năm",
+        "options": [
+          "thứ Sáu",
+          "thứ Tư",
+          "thứ Năm",
+          "thứ Bảy"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-031-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "2 giờ chiều",
+        "options": [
+          "11 giờ",
+          "10 giờ",
+          "3 giờ chiều",
+          "2 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-031-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "công viên",
+        "options": [
+          "cửa hàng",
+          "nhà hàng",
+          "trường học",
+          "công viên"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-032",
+    "title": "Bài 032 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫张伟。",
+      "你是哪国人？",
+      "我是越南人。",
+      "你今年多大？",
+      "我今年二十岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Trương Vĩ.",
+      "Bạn là người nước nào?",
+      "Tôi là người Việt Nam.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 20 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-032-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Trương Vĩ",
+        "options": [
+          "Vương Hồng",
+          "Trương Vĩ",
+          "Lưu Phương",
+          "Lý Minh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-032-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Việt Nam",
+        "options": [
+          "Nhật Bản",
+          "Việt Nam",
+          "Hàn Quốc",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-032-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "20 tuổi",
+        "options": [
+          "18 tuổi",
+          "20 tuổi",
+          "21 tuổi",
+          "19 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-033",
+    "title": "Bài 033 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去火车站。",
+      "你怎么去？",
+      "我坐公交车去。",
+      "你跟谁一起去？",
+      "我跟姐姐一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới ga tàu.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi xe buýt tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng chị gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-033-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "ga tàu",
+        "options": [
+          "bệnh viện",
+          "ga tàu",
+          "cửa hàng",
+          "trường học"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-033-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi xe buýt",
+        "options": [
+          "đi taxi",
+          "đi xe buýt",
+          "đi bộ",
+          "đi xe đạp"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-033-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "chị gái",
+        "options": [
+          "chị gái",
+          "mẹ",
+          "bạn bè",
+          "anh trai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-034",
+    "title": "Bài 034 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找手机。",
+      "在书包里呢，你看看。",
+      "看到了。这个是谁的？",
+      "是爸爸的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm điện thoại.",
+      "Ở trong cặp đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của bố.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-034-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "điện thoại",
+        "options": [
+          "điện thoại",
+          "cốc",
+          "chìa khóa",
+          "sách"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-034-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trong cặp",
+        "options": [
+          "trong cặp",
+          "trên ghế",
+          "trên giường",
+          "trên bàn"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-034-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của bố",
+        "options": [
+          "của mẹ",
+          "của bố",
+          "của tôi",
+          "của bạn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-035",
+    "title": "Bài 035 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我七点起床。",
+      "早上你吃什么？",
+      "我吃米饭。",
+      "你上午学什么？",
+      "我学英语。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 7 giờ.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn cơm.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học tiếng Anh."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-035-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "7 giờ",
+        "options": [
+          "6 giờ 30",
+          "6 giờ",
+          "7 giờ",
+          "7 giờ 30"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-035-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "cơm",
+        "options": [
+          "trứng",
+          "bánh mì",
+          "cơm",
+          "mì"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-035-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "tiếng Anh",
+        "options": [
+          "toán",
+          "âm nhạc",
+          "tiếng Anh",
+          "tiếng Trung"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-036",
+    "title": "Bài 036 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝茶。",
+      "你想吃什么？",
+      "我要面条。多少钱？",
+      "一共十块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống trà.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn mì. Bao nhiêu tiền?",
+      "Tổng cộng 10 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-036-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "trà",
+        "options": [
+          "nước",
+          "nước trái cây",
+          "sữa",
+          "trà"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-036-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "mì",
+        "options": [
+          "sủi cảo",
+          "mì",
+          "bánh bao",
+          "cơm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-036-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "10 tệ",
+        "options": [
+          "10 tệ",
+          "12 tệ",
+          "20 tệ",
+          "15 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-037",
+    "title": "Bài 037 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买香蕉。",
+      "你要几个？",
+      "我要两个。",
+      "你买给谁？",
+      "给哥哥买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua chuối.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 2 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho anh trai."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-037-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "chuối",
+        "options": [
+          "dưa hấu",
+          "táo",
+          "quýt",
+          "chuối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-037-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "2",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "2"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-037-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "anh trai",
+        "options": [
+          "anh trai",
+          "chị gái",
+          "bố",
+          "mẹ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-038",
+    "title": "Bài 038 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期五，你有空吗？",
+      "有空。几点见？",
+      "十一点吧。",
+      "我们在哪儿见？",
+      "在饭店见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Sáu, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "11 giờ nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở nhà hàng."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-038-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Sáu",
+        "options": [
+          "thứ Bảy",
+          "thứ Sáu",
+          "thứ Năm",
+          "thứ Hai"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-038-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "11 giờ",
+        "options": [
+          "11 giờ",
+          "3 giờ chiều",
+          "9 giờ",
+          "10 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-038-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "nhà hàng",
+        "options": [
+          "nhà hàng",
+          "trường học",
+          "cửa hàng",
+          "công viên"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-039",
+    "title": "Bài 039 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫王红。",
+      "你是哪国人？",
+      "我是日本人。",
+      "你今年多大？",
+      "我今年十九岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Vương Hồng.",
+      "Bạn là người nước nào?",
+      "Tôi là người Nhật Bản.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 19 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-039-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Vương Hồng",
+        "options": [
+          "Lưu Phương",
+          "Lý Minh",
+          "Vương Hồng",
+          "Trương Vĩ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-039-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Nhật Bản",
+        "options": [
+          "Việt Nam",
+          "Hàn Quốc",
+          "Trung Quốc",
+          "Nhật Bản"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-039-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "19 tuổi",
+        "options": [
+          "19 tuổi",
+          "18 tuổi",
+          "21 tuổi",
+          "20 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-040",
+    "title": "Bài 040 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去学校。",
+      "你怎么去？",
+      "我骑自行车去。",
+      "你跟谁一起去？",
+      "我跟朋友一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới trường học.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi xe đạp tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng bạn bè."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-040-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "trường học",
+        "options": [
+          "trường học",
+          "bệnh viện",
+          "cửa hàng",
+          "ga tàu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-040-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi xe đạp",
+        "options": [
+          "đi bộ",
+          "đi taxi",
+          "đi xe buýt",
+          "đi xe đạp"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-040-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "bạn bè",
+        "options": [
+          "anh trai",
+          "mẹ",
+          "chị gái",
+          "bạn bè"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-041",
+    "title": "Bài 041 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找书。",
+      "在椅子上呢，你看看。",
+      "看到了。这个是谁的？",
+      "是我的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm sách.",
+      "Ở trên ghế đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của tôi.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-041-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "sách",
+        "options": [
+          "cốc",
+          "sách",
+          "điện thoại",
+          "chìa khóa"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-041-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trên ghế",
+        "options": [
+          "trên ghế",
+          "trên bàn",
+          "trong cặp",
+          "trên giường"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-041-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của tôi",
+        "options": [
+          "của tôi",
+          "của mẹ",
+          "của bố",
+          "của bạn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-042",
+    "title": "Bài 042 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我六点起床。",
+      "早上你吃什么？",
+      "我吃鸡蛋。",
+      "你上午学什么？",
+      "我学数学。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 6 giờ.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn trứng.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học toán."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-042-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "6 giờ",
+        "options": [
+          "7 giờ 30",
+          "6 giờ 30",
+          "7 giờ",
+          "6 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-042-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "trứng",
+        "options": [
+          "bánh mì",
+          "mì",
+          "cơm",
+          "trứng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-042-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "toán",
+        "options": [
+          "tiếng Anh",
+          "âm nhạc",
+          "toán",
+          "tiếng Trung"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-043",
+    "title": "Bài 043 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝水。",
+      "你想吃什么？",
+      "我要饺子。多少钱？",
+      "一共十二块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống nước.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn sủi cảo. Bao nhiêu tiền?",
+      "Tổng cộng 12 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-043-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "nước",
+        "options": [
+          "nước",
+          "sữa",
+          "trà",
+          "nước trái cây"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-043-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "sủi cảo",
+        "options": [
+          "cơm",
+          "mì",
+          "bánh bao",
+          "sủi cảo"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-043-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "12 tệ",
+        "options": [
+          "10 tệ",
+          "12 tệ",
+          "20 tệ",
+          "15 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-044",
+    "title": "Bài 044 · Mua quà",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Mua sắm",
+    "lines": [
+      "你想买什么？",
+      "我想买橘子。",
+      "你要几个？",
+      "我要五个。",
+      "你买给谁？",
+      "给妈妈买的。"
+    ],
+    "translations": [
+      "Bạn muốn mua gì?",
+      "Tôi muốn mua quýt.",
+      "Bạn muốn mấy quả?",
+      "Tôi muốn 5 quả.",
+      "Bạn mua cho ai?",
+      "Tôi mua cho mẹ."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-044-Q01",
+        "question": "Người mua chọn loại trái cây nào?",
+        "answer": "quýt",
+        "options": [
+          "chuối",
+          "táo",
+          "quýt",
+          "dưa hấu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-044-Q02",
+        "question": "Người mua muốn bao nhiêu quả?",
+        "answer": "5",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-044-Q03",
+        "question": "Người mua mua cho ai?",
+        "answer": "mẹ",
+        "options": [
+          "anh trai",
+          "mẹ",
+          "bố",
+          "chị gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-045",
+    "title": "Bài 045 · Hẹn gặp bạn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Thời gian",
+    "lines": [
+      "我们哪天见面？",
+      "星期五，你有空吗？",
+      "有空。几点见？",
+      "下午两点吧。",
+      "我们在哪儿见？",
+      "在学校见。"
+    ],
+    "translations": [
+      "Chúng ta gặp nhau ngày nào?",
+      "Thứ Sáu, bạn có rảnh không?",
+      "Rảnh. Mấy giờ gặp?",
+      "2 giờ chiều nhé.",
+      "Chúng ta gặp ở đâu?",
+      "Gặp ở trường học."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-045-Q01",
+        "question": "Hai người hẹn ngày nào?",
+        "answer": "thứ Sáu",
+        "options": [
+          "thứ Hai",
+          "thứ Sáu",
+          "thứ Bảy",
+          "thứ Tư"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-045-Q02",
+        "question": "Hẹn gặp lúc mấy giờ?",
+        "answer": "2 giờ chiều",
+        "options": [
+          "9 giờ",
+          "2 giờ chiều",
+          "8 giờ",
+          "10 giờ"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-045-Q03",
+        "question": "Địa điểm gặp ở đâu?",
+        "answer": "trường học",
+        "options": [
+          "trường học",
+          "công viên",
+          "nhà hàng",
+          "cửa hàng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-046",
+    "title": "Bài 046 · Giới thiệu bạn mới",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Giới thiệu bản thân",
+    "lines": [
+      "你好，你叫什么名字？",
+      "我叫刘芳。",
+      "你是哪国人？",
+      "我是中国人。",
+      "你今年多大？",
+      "我今年二十一岁。"
+    ],
+    "translations": [
+      "Xin chào, bạn tên gì?",
+      "Tôi tên Lưu Phương.",
+      "Bạn là người nước nào?",
+      "Tôi là người Trung Quốc.",
+      "Năm nay bạn bao nhiêu tuổi?",
+      "Năm nay tôi 21 tuổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-046-Q01",
+        "question": "Bạn mới tên gì?",
+        "answer": "Lưu Phương",
+        "options": [
+          "Lưu Phương",
+          "Trương Vĩ",
+          "Vương Hồng",
+          "Lý Minh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-046-Q02",
+        "question": "Bạn mới đến từ nước nào?",
+        "answer": "Trung Quốc",
+        "options": [
+          "Hàn Quốc",
+          "Nhật Bản",
+          "Việt Nam",
+          "Trung Quốc"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-046-Q03",
+        "question": "Bạn ấy bao nhiêu tuổi?",
+        "answer": "21 tuổi",
+        "options": [
+          "18 tuổi",
+          "19 tuổi",
+          "21 tuổi",
+          "20 tuổi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-047",
+    "title": "Bài 047 · Đi đâu hôm nay",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Di chuyển",
+    "lines": [
+      "你今天去哪儿？",
+      "我去医院。",
+      "你怎么去？",
+      "我走路去。",
+      "你跟谁一起去？",
+      "我跟哥哥一起去。"
+    ],
+    "translations": [
+      "Hôm nay bạn đi đâu?",
+      "Tôi đi tới bệnh viện.",
+      "Bạn đi bằng cách nào?",
+      "Tôi đi bộ tới đó.",
+      "Bạn đi cùng ai?",
+      "Tôi đi cùng anh trai."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-047-Q01",
+        "question": "Người trả lời đi đâu?",
+        "answer": "bệnh viện",
+        "options": [
+          "trường học",
+          "ga tàu",
+          "bệnh viện",
+          "cửa hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-047-Q02",
+        "question": "Người đó di chuyển bằng cách nào?",
+        "answer": "đi bộ",
+        "options": [
+          "đi bộ",
+          "đi xe đạp",
+          "đi taxi",
+          "đi xe buýt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-047-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "anh trai",
+        "options": [
+          "bạn bè",
+          "chị gái",
+          "mẹ",
+          "anh trai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-048",
+    "title": "Bài 048 · Đồ vật ở đâu",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Nhà cửa",
+    "lines": [
+      "你在找什么？",
+      "我在找钥匙。",
+      "在床上呢，你看看。",
+      "看到了。这个是谁的？",
+      "是妈妈的。",
+      "知道了，谢谢。"
+    ],
+    "translations": [
+      "Bạn đang tìm gì?",
+      "Tôi đang tìm chìa khóa.",
+      "Ở trên giường đấy, bạn nhìn xem.",
+      "Thấy rồi. Cái này của ai?",
+      "Là của mẹ.",
+      "Tôi biết rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-048-Q01",
+        "question": "Người nói đang tìm vật gì?",
+        "answer": "chìa khóa",
+        "options": [
+          "cốc",
+          "điện thoại",
+          "chìa khóa",
+          "sách"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-048-Q02",
+        "question": "Đồ vật nằm ở đâu?",
+        "answer": "trên giường",
+        "options": [
+          "trên giường",
+          "trên bàn",
+          "trong cặp",
+          "trên ghế"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-048-Q03",
+        "question": "Đồ vật là của ai?",
+        "answer": "của mẹ",
+        "options": [
+          "của bạn",
+          "của bố",
+          "của mẹ",
+          "của tôi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-049",
+    "title": "Bài 049 · Thói quen buổi sáng",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Sinh hoạt",
+    "lines": [
+      "你每天几点起床？",
+      "我六点半起床。",
+      "早上你吃什么？",
+      "我吃面条。",
+      "你上午学什么？",
+      "我学汉语。"
+    ],
+    "translations": [
+      "Mỗi ngày bạn dậy lúc mấy giờ?",
+      "Tôi dậy lúc 6 giờ 30.",
+      "Buổi sáng bạn ăn gì?",
+      "Tôi ăn mì.",
+      "Buổi sáng bạn học gì?",
+      "Tôi học tiếng Trung."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-049-Q01",
+        "question": "Người trả lời thức dậy lúc mấy giờ?",
+        "answer": "6 giờ 30",
+        "options": [
+          "7 giờ",
+          "6 giờ 30",
+          "6 giờ",
+          "7 giờ 30"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-049-Q02",
+        "question": "Người đó ăn gì buổi sáng?",
+        "answer": "mì",
+        "options": [
+          "trứng",
+          "mì",
+          "bánh mì",
+          "cơm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-049-Q03",
+        "question": "Người đó học môn gì?",
+        "answer": "tiếng Trung",
+        "options": [
+          "tiếng Anh",
+          "âm nhạc",
+          "toán",
+          "tiếng Trung"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK1-050",
+    "title": "Bài 050 · Gọi món ở quán ăn",
+    "level": "Level 1 · Nhập môn",
+    "topic": "Ăn uống",
+    "lines": [
+      "你好，你想喝什么？",
+      "我想喝果汁。",
+      "你想吃什么？",
+      "我要包子。多少钱？",
+      "一共十五块钱。",
+      "好的，谢谢。"
+    ],
+    "translations": [
+      "Xin chào, bạn muốn uống gì?",
+      "Tôi muốn uống nước trái cây.",
+      "Bạn muốn ăn gì?",
+      "Tôi muốn bánh bao. Bao nhiêu tiền?",
+      "Tổng cộng 15 tệ.",
+      "Được rồi, cảm ơn."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK1-050-Q01",
+        "question": "Khách muốn uống gì?",
+        "answer": "nước trái cây",
+        "options": [
+          "trà",
+          "sữa",
+          "nước",
+          "nước trái cây"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-050-Q02",
+        "question": "Khách muốn ăn gì?",
+        "answer": "bánh bao",
+        "options": [
+          "mì",
+          "sủi cảo",
+          "bánh bao",
+          "cơm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK1-050-Q03",
+        "question": "Tổng cộng bao nhiêu tiền?",
+        "answer": "15 tệ",
+        "options": [
+          "10 tệ",
+          "12 tệ",
+          "20 tệ",
+          "15 tệ"
+        ]
+      }
+    ]
+  }
+]

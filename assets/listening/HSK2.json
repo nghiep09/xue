@@ -1,0 +1,3052 @@
+[
+  {
+    "id": "LISTEN-HSK2-001",
+    "title": "Bài 001 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共六个人。",
+      "你们几点到？",
+      "我们下午五点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张靠窗的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 6 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 5 giờ chiều.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn gần cửa sổ."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-001-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "6",
+        "options": [
+          "6",
+          "4",
+          "3",
+          "2"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-001-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "5 giờ chiều",
+        "options": [
+          "8 giờ tối",
+          "6 giờ chiều",
+          "5 giờ chiều",
+          "7 giờ tối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-001-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn gần cửa sổ",
+        "options": [
+          "bàn gần cửa sổ",
+          "bàn phía trong",
+          "bàn gần cửa ra vào",
+          "bàn bên ngoài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-002",
+    "title": "Bài 002 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想打篮球。",
+      "你准备哪天去？",
+      "星期三去。",
+      "你一个人去吗？",
+      "不，我和弟弟一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn chơi bóng rổ.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Tư.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng em trai."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-002-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "chơi bóng rổ",
+        "options": [
+          "đi leo núi",
+          "xem phim",
+          "chơi bóng rổ",
+          "đi bơi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-002-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Tư",
+        "options": [
+          "thứ Sáu",
+          "thứ Tư",
+          "thứ Năm",
+          "thứ Hai"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-002-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "em trai",
+        "options": [
+          "bạn học",
+          "đồng nghiệp",
+          "em trai",
+          "em gái"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-003",
+    "title": "Bài 003 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去银行。",
+      "它就在饭店后面。",
+      "从这里走要多久？",
+      "大概十五分钟。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến ngân hàng.",
+      "Nó nằm ngay phía sau nhà hàng.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 15 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-003-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "ngân hàng",
+        "options": [
+          "siêu thị",
+          "ngân hàng",
+          "thư viện",
+          "bưu điện"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-003-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "phía sau nhà hàng",
+        "options": [
+          "đối diện bệnh viện",
+          "cạnh trường học",
+          "phía đông công viên",
+          "phía sau nhà hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-003-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "15 phút",
+        "options": [
+          "20 phút",
+          "10 phút",
+          "40 phút",
+          "15 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-004",
+    "title": "Bài 004 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢蓝色的。",
+      "您平时穿什么号？",
+      "我穿大号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖一百块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu xanh lam.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ L.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 100 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-004-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu xanh lam",
+        "options": [
+          "màu xanh lam",
+          "màu đỏ",
+          "màu trắng",
+          "màu đen"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-004-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ L",
+        "options": [
+          "cỡ XL",
+          "cỡ S",
+          "cỡ L",
+          "cỡ M"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-004-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "100 tệ",
+        "options": [
+          "50 tệ",
+          "100 tệ",
+          "60 tệ",
+          "80 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-005",
+    "title": "Bài 005 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我头疼。",
+      "什么时候开始的？",
+      "从昨天中午开始的。",
+      "你打算请多长时间的假？",
+      "我想请半天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị đau đầu.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ trưa hôm qua.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ nửa ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-005-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "đau đầu",
+        "options": [
+          "ho",
+          "đau đầu",
+          "đau bụng",
+          "sốt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-005-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "trưa hôm qua",
+        "options": [
+          "sáng hôm nay",
+          "chiều hôm nay",
+          "tối hôm qua",
+          "trưa hôm qua"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-005-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "nửa ngày",
+        "options": [
+          "một ngày",
+          "nửa ngày",
+          "hai ngày",
+          "ba ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-006",
+    "title": "Bài 006 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是汉语课。",
+      "改到星期几？",
+      "改到星期五。",
+      "那天几点上课？",
+      "下午两点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp tiếng Trung.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Sáu.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 2 giờ chiều, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-006-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp tiếng Trung",
+        "options": [
+          "lớp tiếng Trung",
+          "lớp âm nhạc",
+          "lớp tin học",
+          "lớp tiếng Anh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-006-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Sáu",
+        "options": [
+          "thứ Sáu",
+          "thứ Hai",
+          "thứ Ba",
+          "thứ Tư"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-006-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "2 giờ chiều",
+        "options": [
+          "2 giờ chiều",
+          "11 giờ",
+          "8 giờ",
+          "10 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-007",
+    "title": "Bài 007 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间双人房。",
+      "您要住几晚？",
+      "住一晚。",
+      "还有别的需要吗？",
+      "请问这里有没有毛巾？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng đôi.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở một đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có khăn tắm không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-007-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng đôi",
+        "options": [
+          "một phòng đôi",
+          "một phòng giường lớn",
+          "một phòng gia đình",
+          "một phòng đơn"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-007-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "một đêm",
+        "options": [
+          "bốn đêm",
+          "một đêm",
+          "hai đêm",
+          "ba đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-007-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "khăn tắm",
+        "options": [
+          "khăn tắm",
+          "bữa sáng",
+          "Wi-Fi",
+          "chỗ đỗ xe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-008",
+    "title": "Bài 008 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共两个人。",
+      "你们几点到？",
+      "我们晚上八点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张外面的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 2 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 8 giờ tối.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn bên ngoài."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-008-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "2",
+        "options": [
+          "3",
+          "6",
+          "4",
+          "2"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-008-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "8 giờ tối",
+        "options": [
+          "6 giờ chiều",
+          "5 giờ chiều",
+          "8 giờ tối",
+          "7 giờ tối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-008-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn bên ngoài",
+        "options": [
+          "bàn gần cửa ra vào",
+          "bàn gần cửa sổ",
+          "bàn phía trong",
+          "bàn bên ngoài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-009",
+    "title": "Bài 009 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想看电影。",
+      "你准备哪天去？",
+      "星期二去。",
+      "你一个人去吗？",
+      "不，我和同学一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn xem phim.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Ba.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng bạn học."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-009-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "xem phim",
+        "options": [
+          "chơi bóng rổ",
+          "đi leo núi",
+          "đi bơi",
+          "xem phim"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-009-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Ba",
+        "options": [
+          "thứ Tư",
+          "thứ Hai",
+          "thứ Ba",
+          "thứ Năm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-009-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "bạn học",
+        "options": [
+          "bạn học",
+          "em gái",
+          "đồng nghiệp",
+          "em trai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-010",
+    "title": "Bài 010 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去超市。",
+      "它就在学校旁边。",
+      "从这里走要多久？",
+      "大概半个小时。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến siêu thị.",
+      "Nó nằm ngay cạnh trường học.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 30 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-010-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "siêu thị",
+        "options": [
+          "siêu thị",
+          "bưu điện",
+          "thư viện",
+          "ngân hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-010-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "cạnh trường học",
+        "options": [
+          "phía đông công viên",
+          "đối diện bệnh viện",
+          "phía sau nhà hàng",
+          "cạnh trường học"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-010-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "30 phút",
+        "options": [
+          "10 phút",
+          "40 phút",
+          "30 phút",
+          "1 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-011",
+    "title": "Bài 011 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢红色的。",
+      "您平时穿什么号？",
+      "我穿加大号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖八十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu đỏ.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ XL.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 80 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-011-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu đỏ",
+        "options": [
+          "màu đen",
+          "màu trắng",
+          "màu đỏ",
+          "màu xanh lam"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-011-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ XL",
+        "options": [
+          "cỡ XL",
+          "cỡ S",
+          "cỡ L",
+          "cỡ M"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-011-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "80 tệ",
+        "options": [
+          "60 tệ",
+          "100 tệ",
+          "80 tệ",
+          "50 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-012",
+    "title": "Bài 012 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我肚子疼。",
+      "什么时候开始的？",
+      "从今天早上开始的。",
+      "你打算请多长时间的假？",
+      "我想请三天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị đau bụng.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ sáng hôm nay.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ ba ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-012-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "đau bụng",
+        "options": [
+          "đau đầu",
+          "sốt",
+          "ho",
+          "đau bụng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-012-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "sáng hôm nay",
+        "options": [
+          "tối hôm qua",
+          "trưa hôm qua",
+          "chiều hôm nay",
+          "sáng hôm nay"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-012-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "ba ngày",
+        "options": [
+          "nửa ngày",
+          "hai ngày",
+          "một ngày",
+          "ba ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-013",
+    "title": "Bài 013 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是电脑课。",
+      "改到星期几？",
+      "改到星期三。",
+      "那天几点上课？",
+      "九点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp tin học.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Tư.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 9 giờ, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-013-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp tin học",
+        "options": [
+          "lớp tiếng Anh",
+          "lớp âm nhạc",
+          "lớp tin học",
+          "lớp tiếng Trung"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-013-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Tư",
+        "options": [
+          "thứ Năm",
+          "thứ Hai",
+          "thứ Tư",
+          "thứ Sáu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-013-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "9 giờ",
+        "options": [
+          "10 giờ",
+          "2 giờ chiều",
+          "9 giờ",
+          "11 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-014",
+    "title": "Bài 014 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间家庭房。",
+      "您要住几晚？",
+      "住两晚。",
+      "还有别的需要吗？",
+      "请问这里有没有早餐？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng gia đình.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở hai đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có bữa sáng không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-014-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng gia đình",
+        "options": [
+          "một phòng đơn",
+          "một phòng gia đình",
+          "một phòng giường lớn",
+          "một phòng đôi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-014-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "hai đêm",
+        "options": [
+          "bốn đêm",
+          "ba đêm",
+          "hai đêm",
+          "một đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-014-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "bữa sáng",
+        "options": [
+          "chỗ đỗ xe",
+          "Wi-Fi",
+          "khăn tắm",
+          "bữa sáng"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-015",
+    "title": "Bài 015 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共三个人。",
+      "你们几点到？",
+      "我们晚上七点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张里面的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 3 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 7 giờ tối.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn phía trong."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-015-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "3",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "6"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-015-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "7 giờ tối",
+        "options": [
+          "7 giờ tối",
+          "8 giờ tối",
+          "5 giờ chiều",
+          "6 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-015-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn phía trong",
+        "options": [
+          "bàn gần cửa sổ",
+          "bàn gần cửa ra vào",
+          "bàn phía trong",
+          "bàn bên ngoài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-016",
+    "title": "Bài 016 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想去爬山。",
+      "你准备哪天去？",
+      "星期六去。",
+      "你一个人去吗？",
+      "不，我和同事一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn đi leo núi.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Bảy.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng đồng nghiệp."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-016-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "đi leo núi",
+        "options": [
+          "đi leo núi",
+          "đi bơi",
+          "chơi bóng rổ",
+          "xem phim"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-016-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Bảy",
+        "options": [
+          "thứ Sáu",
+          "thứ Tư",
+          "thứ Hai",
+          "thứ Bảy"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-016-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "đồng nghiệp",
+        "options": [
+          "em gái",
+          "bạn học",
+          "đồng nghiệp",
+          "em trai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-017",
+    "title": "Bài 017 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去图书馆。",
+      "它就在医院对面。",
+      "从这里走要多久？",
+      "大概十分钟。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến thư viện.",
+      "Nó nằm ngay đối diện bệnh viện.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 10 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-017-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "thư viện",
+        "options": [
+          "ngân hàng",
+          "siêu thị",
+          "bưu điện",
+          "thư viện"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-017-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "đối diện bệnh viện",
+        "options": [
+          "phía sau nhà hàng",
+          "phía đông công viên",
+          "cạnh trường học",
+          "đối diện bệnh viện"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-017-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "10 phút",
+        "options": [
+          "10 phút",
+          "20 phút",
+          "40 phút",
+          "30 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-018",
+    "title": "Bài 018 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢白色的。",
+      "您平时穿什么号？",
+      "我穿中号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖六十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu trắng.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ M.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 60 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-018-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu trắng",
+        "options": [
+          "màu đen",
+          "màu đỏ",
+          "màu trắng",
+          "màu xanh lam"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-018-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ M",
+        "options": [
+          "cỡ L",
+          "cỡ S",
+          "cỡ M",
+          "cỡ XL"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-018-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "60 tệ",
+        "options": [
+          "50 tệ",
+          "100 tệ",
+          "60 tệ",
+          "80 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-019",
+    "title": "Bài 019 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我咳嗽。",
+      "什么时候开始的？",
+      "从今天下午开始的。",
+      "你打算请多长时间的假？",
+      "我想请一天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị ho.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ chiều hôm nay.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ một ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-019-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "ho",
+        "options": [
+          "ho",
+          "đau bụng",
+          "đau đầu",
+          "sốt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-019-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "chiều hôm nay",
+        "options": [
+          "trưa hôm qua",
+          "sáng hôm nay",
+          "tối hôm qua",
+          "chiều hôm nay"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-019-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "một ngày",
+        "options": [
+          "hai ngày",
+          "ba ngày",
+          "một ngày",
+          "nửa ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-020",
+    "title": "Bài 020 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是英语课。",
+      "改到星期几？",
+      "改到星期二。",
+      "那天几点上课？",
+      "八点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp tiếng Anh.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Ba.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 8 giờ, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-020-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp tiếng Anh",
+        "options": [
+          "lớp tiếng Trung",
+          "lớp tin học",
+          "lớp âm nhạc",
+          "lớp tiếng Anh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-020-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Ba",
+        "options": [
+          "thứ Hai",
+          "thứ Ba",
+          "thứ Bảy",
+          "thứ Tư"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-020-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "8 giờ",
+        "options": [
+          "3 giờ chiều",
+          "2 giờ chiều",
+          "10 giờ",
+          "8 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-021",
+    "title": "Bài 021 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间大床房。",
+      "您要住几晚？",
+      "住四晚。",
+      "还有别的需要吗？",
+      "请问这里有没有无线网？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng giường lớn.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở bốn đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có Wi-Fi không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-021-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng giường lớn",
+        "options": [
+          "một phòng giường lớn",
+          "một phòng gia đình",
+          "một phòng đôi",
+          "một phòng đơn"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-021-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "bốn đêm",
+        "options": [
+          "một đêm",
+          "ba đêm",
+          "bốn đêm",
+          "hai đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-021-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "Wi-Fi",
+        "options": [
+          "Wi-Fi",
+          "bữa sáng",
+          "khăn tắm",
+          "chỗ đỗ xe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-022",
+    "title": "Bài 022 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共四个人。",
+      "你们几点到？",
+      "我们下午六点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张门口的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 4 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 6 giờ chiều.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn gần cửa ra vào."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-022-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "4",
+        "options": [
+          "6",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-022-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "6 giờ chiều",
+        "options": [
+          "7 giờ tối",
+          "5 giờ chiều",
+          "6 giờ chiều",
+          "8 giờ tối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-022-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn gần cửa ra vào",
+        "options": [
+          "bàn phía trong",
+          "bàn gần cửa sổ",
+          "bàn gần cửa ra vào",
+          "bàn bên ngoài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-023",
+    "title": "Bài 023 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想去游泳。",
+      "你准备哪天去？",
+      "星期五去。",
+      "你一个人去吗？",
+      "不，我和妹妹一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn đi bơi.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Sáu.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng em gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-023-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "đi bơi",
+        "options": [
+          "đi leo núi",
+          "đi bơi",
+          "chơi bóng rổ",
+          "xem phim"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-023-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Sáu",
+        "options": [
+          "thứ Sáu",
+          "thứ Bảy",
+          "thứ Hai",
+          "thứ Tư"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-023-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "em gái",
+        "options": [
+          "em trai",
+          "em gái",
+          "đồng nghiệp",
+          "bạn học"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-024",
+    "title": "Bài 024 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去邮局。",
+      "它就在公园东边。",
+      "从这里走要多久？",
+      "大概一个小时。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến bưu điện.",
+      "Nó nằm ngay phía đông công viên.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 1 giờ.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-024-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "bưu điện",
+        "options": [
+          "ngân hàng",
+          "bưu điện",
+          "siêu thị",
+          "thư viện"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-024-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "phía đông công viên",
+        "options": [
+          "đối diện bệnh viện",
+          "cạnh trường học",
+          "phía đông công viên",
+          "phía sau nhà hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-024-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "1 giờ",
+        "options": [
+          "1 giờ",
+          "10 phút",
+          "30 phút",
+          "20 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-025",
+    "title": "Bài 025 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢黑色的。",
+      "您平时穿什么号？",
+      "我穿小号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖五十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu đen.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ S.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 50 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-025-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu đen",
+        "options": [
+          "màu đen",
+          "màu đỏ",
+          "màu xanh lam",
+          "màu trắng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-025-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ S",
+        "options": [
+          "cỡ L",
+          "cỡ S",
+          "cỡ M",
+          "cỡ XL"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-025-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "50 tệ",
+        "options": [
+          "80 tệ",
+          "60 tệ",
+          "50 tệ",
+          "100 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-026",
+    "title": "Bài 026 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我发烧。",
+      "什么时候开始的？",
+      "从昨天晚上开始的。",
+      "你打算请多长时间的假？",
+      "我想请两天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị sốt.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ tối hôm qua.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ hai ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-026-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "sốt",
+        "options": [
+          "ho",
+          "đau đầu",
+          "đau bụng",
+          "sốt"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-026-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "tối hôm qua",
+        "options": [
+          "tối hôm qua",
+          "sáng hôm nay",
+          "trưa hôm qua",
+          "chiều hôm nay"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-026-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "hai ngày",
+        "options": [
+          "một ngày",
+          "ba ngày",
+          "hai ngày",
+          "nửa ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-027",
+    "title": "Bài 027 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是音乐课。",
+      "改到星期几？",
+      "改到星期六。",
+      "那天几点上课？",
+      "十一点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp âm nhạc.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Bảy.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 11 giờ, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-027-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp âm nhạc",
+        "options": [
+          "lớp tin học",
+          "lớp tiếng Anh",
+          "lớp âm nhạc",
+          "lớp tiếng Trung"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-027-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Bảy",
+        "options": [
+          "thứ Bảy",
+          "thứ Ba",
+          "thứ Tư",
+          "thứ Sáu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-027-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "11 giờ",
+        "options": [
+          "11 giờ",
+          "3 giờ chiều",
+          "2 giờ chiều",
+          "8 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-028",
+    "title": "Bài 028 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间单人房。",
+      "您要住几晚？",
+      "住三晚。",
+      "还有别的需要吗？",
+      "请问这里有没有停车位？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng đơn.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở ba đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có chỗ đỗ xe không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-028-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng đơn",
+        "options": [
+          "một phòng gia đình",
+          "một phòng giường lớn",
+          "một phòng đơn",
+          "một phòng đôi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-028-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "ba đêm",
+        "options": [
+          "hai đêm",
+          "bốn đêm",
+          "ba đêm",
+          "một đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-028-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "chỗ đỗ xe",
+        "options": [
+          "bữa sáng",
+          "chỗ đỗ xe",
+          "khăn tắm",
+          "Wi-Fi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-029",
+    "title": "Bài 029 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共两个人。",
+      "你们几点到？",
+      "我们下午五点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张靠窗的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 2 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 5 giờ chiều.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn gần cửa sổ."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-029-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "2",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-029-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "5 giờ chiều",
+        "options": [
+          "8 giờ tối",
+          "5 giờ chiều",
+          "7 giờ tối",
+          "6 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-029-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn gần cửa sổ",
+        "options": [
+          "bàn bên ngoài",
+          "bàn gần cửa ra vào",
+          "bàn phía trong",
+          "bàn gần cửa sổ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-030",
+    "title": "Bài 030 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想去爬山。",
+      "你准备哪天去？",
+      "星期一去。",
+      "你一个人去吗？",
+      "不，我和妹妹一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn đi leo núi.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Hai.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng em gái."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-030-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "đi leo núi",
+        "options": [
+          "chơi bóng rổ",
+          "đi leo núi",
+          "xem phim",
+          "đi bơi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-030-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Hai",
+        "options": [
+          "thứ Ba",
+          "thứ Sáu",
+          "thứ Hai",
+          "thứ Năm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-030-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "em gái",
+        "options": [
+          "em trai",
+          "đồng nghiệp",
+          "em gái",
+          "bạn học"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-031",
+    "title": "Bài 031 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去邮局。",
+      "它就在公园东边。",
+      "从这里走要多久？",
+      "大概四十分钟。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến bưu điện.",
+      "Nó nằm ngay phía đông công viên.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 40 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-031-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "bưu điện",
+        "options": [
+          "thư viện",
+          "ngân hàng",
+          "bưu điện",
+          "siêu thị"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-031-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "phía đông công viên",
+        "options": [
+          "phía đông công viên",
+          "đối diện bệnh viện",
+          "cạnh trường học",
+          "phía sau nhà hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-031-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "40 phút",
+        "options": [
+          "20 phút",
+          "40 phút",
+          "1 giờ",
+          "15 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-032",
+    "title": "Bài 032 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢蓝色的。",
+      "您平时穿什么号？",
+      "我穿大号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖五十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu xanh lam.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ L.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 50 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-032-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu xanh lam",
+        "options": [
+          "màu xanh lam",
+          "màu đỏ",
+          "màu đen",
+          "màu trắng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-032-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ L",
+        "options": [
+          "cỡ XL",
+          "cỡ S",
+          "cỡ L",
+          "cỡ M"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-032-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "50 tệ",
+        "options": [
+          "50 tệ",
+          "80 tệ",
+          "60 tệ",
+          "100 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-033",
+    "title": "Bài 033 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我头疼。",
+      "什么时候开始的？",
+      "从今天下午开始的。",
+      "你打算请多长时间的假？",
+      "我想请三天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị đau đầu.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ chiều hôm nay.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ ba ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-033-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "đau đầu",
+        "options": [
+          "ho",
+          "sốt",
+          "đau bụng",
+          "đau đầu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-033-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "chiều hôm nay",
+        "options": [
+          "sáng hôm nay",
+          "trưa hôm qua",
+          "tối hôm qua",
+          "chiều hôm nay"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-033-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "ba ngày",
+        "options": [
+          "hai ngày",
+          "ba ngày",
+          "nửa ngày",
+          "một ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-034",
+    "title": "Bài 034 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是汉语课。",
+      "改到星期几？",
+      "改到星期一。",
+      "那天几点上课？",
+      "十点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp tiếng Trung.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Hai.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 10 giờ, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-034-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp tiếng Trung",
+        "options": [
+          "lớp âm nhạc",
+          "lớp tin học",
+          "lớp tiếng Anh",
+          "lớp tiếng Trung"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-034-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Hai",
+        "options": [
+          "thứ Sáu",
+          "thứ Hai",
+          "thứ Ba",
+          "thứ Tư"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-034-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "10 giờ",
+        "options": [
+          "10 giờ",
+          "3 giờ chiều",
+          "11 giờ",
+          "8 giờ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-035",
+    "title": "Bài 035 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间家庭房。",
+      "您要住几晚？",
+      "住四晚。",
+      "还有别的需要吗？",
+      "请问这里有没有毛巾？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng gia đình.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở bốn đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có khăn tắm không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-035-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng gia đình",
+        "options": [
+          "một phòng giường lớn",
+          "một phòng đơn",
+          "một phòng gia đình",
+          "một phòng đôi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-035-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "bốn đêm",
+        "options": [
+          "ba đêm",
+          "hai đêm",
+          "bốn đêm",
+          "một đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-035-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "khăn tắm",
+        "options": [
+          "bữa sáng",
+          "chỗ đỗ xe",
+          "Wi-Fi",
+          "khăn tắm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-036",
+    "title": "Bài 036 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共四个人。",
+      "你们几点到？",
+      "我们晚上八点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张外面的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 4 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 8 giờ tối.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn bên ngoài."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-036-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "4",
+        "options": [
+          "4",
+          "2",
+          "6",
+          "3"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-036-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "8 giờ tối",
+        "options": [
+          "6 giờ chiều",
+          "8 giờ tối",
+          "5 giờ chiều",
+          "7 giờ tối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-036-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn bên ngoài",
+        "options": [
+          "bàn gần cửa ra vào",
+          "bàn gần cửa sổ",
+          "bàn phía trong",
+          "bàn bên ngoài"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-037",
+    "title": "Bài 037 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想去游泳。",
+      "你准备哪天去？",
+      "星期四去。",
+      "你一个人去吗？",
+      "不，我和同学一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn đi bơi.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Năm.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng bạn học."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-037-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "đi bơi",
+        "options": [
+          "đi bơi",
+          "xem phim",
+          "chơi bóng rổ",
+          "đi leo núi"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-037-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Năm",
+        "options": [
+          "thứ Tư",
+          "thứ Năm",
+          "thứ Hai",
+          "thứ Ba"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-037-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "bạn học",
+        "options": [
+          "em gái",
+          "em trai",
+          "đồng nghiệp",
+          "bạn học"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-038",
+    "title": "Bài 038 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去图书馆。",
+      "它就在饭店后面。",
+      "从这里走要多久？",
+      "大概二十分钟。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến thư viện.",
+      "Nó nằm ngay phía sau nhà hàng.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 20 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-038-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "thư viện",
+        "options": [
+          "thư viện",
+          "siêu thị",
+          "bưu điện",
+          "ngân hàng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-038-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "phía sau nhà hàng",
+        "options": [
+          "phía đông công viên",
+          "đối diện bệnh viện",
+          "phía sau nhà hàng",
+          "cạnh trường học"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-038-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "20 phút",
+        "options": [
+          "30 phút",
+          "20 phút",
+          "1 giờ",
+          "40 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-039",
+    "title": "Bài 039 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢红色的。",
+      "您平时穿什么号？",
+      "我穿加大号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖六十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu đỏ.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ XL.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 60 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-039-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu đỏ",
+        "options": [
+          "màu trắng",
+          "màu đen",
+          "màu đỏ",
+          "màu xanh lam"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-039-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ XL",
+        "options": [
+          "cỡ S",
+          "cỡ M",
+          "cỡ XL",
+          "cỡ L"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-039-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "60 tệ",
+        "options": [
+          "60 tệ",
+          "50 tệ",
+          "100 tệ",
+          "80 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-040",
+    "title": "Bài 040 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我肚子疼。",
+      "什么时候开始的？",
+      "从今天早上开始的。",
+      "你打算请多长时间的假？",
+      "我想请半天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị đau bụng.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ sáng hôm nay.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ nửa ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-040-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "đau bụng",
+        "options": [
+          "sốt",
+          "đau bụng",
+          "ho",
+          "đau đầu"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-040-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "sáng hôm nay",
+        "options": [
+          "trưa hôm qua",
+          "chiều hôm nay",
+          "sáng hôm nay",
+          "tối hôm qua"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-040-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "nửa ngày",
+        "options": [
+          "một ngày",
+          "nửa ngày",
+          "hai ngày",
+          "ba ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-041",
+    "title": "Bài 041 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是音乐课。",
+      "改到星期几？",
+      "改到星期四。",
+      "那天几点上课？",
+      "下午三点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp âm nhạc.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Năm.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 3 giờ chiều, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-041-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp âm nhạc",
+        "options": [
+          "lớp tin học",
+          "lớp tiếng Trung",
+          "lớp âm nhạc",
+          "lớp tiếng Anh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-041-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Năm",
+        "options": [
+          "thứ Bảy",
+          "thứ Sáu",
+          "thứ Năm",
+          "thứ Ba"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-041-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "3 giờ chiều",
+        "options": [
+          "10 giờ",
+          "9 giờ",
+          "8 giờ",
+          "3 giờ chiều"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-042",
+    "title": "Bài 042 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间大床房。",
+      "您要住几晚？",
+      "住一晚。",
+      "还有别的需要吗？",
+      "请问这里有没有无线网？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng giường lớn.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở một đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có Wi-Fi không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-042-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng giường lớn",
+        "options": [
+          "một phòng giường lớn",
+          "một phòng đôi",
+          "một phòng gia đình",
+          "một phòng đơn"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-042-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "một đêm",
+        "options": [
+          "bốn đêm",
+          "một đêm",
+          "ba đêm",
+          "hai đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-042-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "Wi-Fi",
+        "options": [
+          "khăn tắm",
+          "bữa sáng",
+          "chỗ đỗ xe",
+          "Wi-Fi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-043",
+    "title": "Bài 043 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共三个人。",
+      "你们几点到？",
+      "我们下午六点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张里面的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 3 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 6 giờ chiều.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn phía trong."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-043-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "3",
+        "options": [
+          "6",
+          "2",
+          "4",
+          "3"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-043-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "6 giờ chiều",
+        "options": [
+          "6 giờ chiều",
+          "5 giờ chiều",
+          "7 giờ tối",
+          "8 giờ tối"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-043-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn phía trong",
+        "options": [
+          "bàn gần cửa ra vào",
+          "bàn phía trong",
+          "bàn bên ngoài",
+          "bàn gần cửa sổ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-044",
+    "title": "Bài 044 · Kế hoạch ngày nghỉ",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Giải trí",
+    "lines": [
+      "你这个星期有时间吗？",
+      "有，我想出去玩。",
+      "你想做什么？",
+      "我想打篮球。",
+      "你准备哪天去？",
+      "星期五去。",
+      "你一个人去吗？",
+      "不，我和同事一起去。"
+    ],
+    "translations": [
+      "Tuần này bạn có thời gian không?",
+      "Có, tôi muốn ra ngoài chơi.",
+      "Bạn muốn làm gì?",
+      "Tôi muốn chơi bóng rổ.",
+      "Bạn định đi ngày nào?",
+      "Đi vào thứ Sáu.",
+      "Bạn đi một mình à?",
+      "Không, tôi đi cùng đồng nghiệp."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-044-Q01",
+        "question": "Người trả lời muốn làm gì?",
+        "answer": "chơi bóng rổ",
+        "options": [
+          "chơi bóng rổ",
+          "đi bơi",
+          "đi leo núi",
+          "xem phim"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-044-Q02",
+        "question": "Người đó định đi ngày nào?",
+        "answer": "thứ Sáu",
+        "options": [
+          "thứ Sáu",
+          "thứ Hai",
+          "thứ Tư",
+          "thứ Bảy"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-044-Q03",
+        "question": "Người đó đi cùng ai?",
+        "answer": "đồng nghiệp",
+        "options": [
+          "em trai",
+          "em gái",
+          "đồng nghiệp",
+          "bạn học"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-045",
+    "title": "Bài 045 · Tìm đường đến địa điểm",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Hỏi đường",
+    "lines": [
+      "不好意思，我想问一下路。",
+      "没关系，你要去哪儿？",
+      "我想去超市。",
+      "它就在医院对面。",
+      "从这里走要多久？",
+      "大概十五分钟。",
+      "我明白了，非常感谢！",
+      "不用谢。"
+    ],
+    "translations": [
+      "Xin lỗi, tôi muốn hỏi đường một chút.",
+      "Không sao, bạn muốn đi đâu?",
+      "Tôi muốn đến siêu thị.",
+      "Nó nằm ngay đối diện bệnh viện.",
+      "Đi bộ từ đây mất bao lâu?",
+      "Khoảng 15 phút.",
+      "Tôi hiểu rồi, cảm ơn rất nhiều!",
+      "Không có gì."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-045-Q01",
+        "question": "Người hỏi muốn đến đâu?",
+        "answer": "siêu thị",
+        "options": [
+          "ngân hàng",
+          "siêu thị",
+          "bưu điện",
+          "thư viện"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-045-Q02",
+        "question": "Địa điểm nằm ở đâu?",
+        "answer": "đối diện bệnh viện",
+        "options": [
+          "phía sau nhà hàng",
+          "phía đông công viên",
+          "đối diện bệnh viện",
+          "cạnh trường học"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-045-Q03",
+        "question": "Đi bộ khoảng bao lâu?",
+        "answer": "15 phút",
+        "options": [
+          "30 phút",
+          "10 phút",
+          "1 giờ",
+          "15 phút"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-046",
+    "title": "Bài 046 · Mua quần áo",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Mua sắm",
+    "lines": [
+      "您想买一件什么颜色的衣服？",
+      "我喜欢黑色的。",
+      "您平时穿什么号？",
+      "我穿中号。",
+      "您可以去那边试一下。",
+      "这件很合适，多少钱？",
+      "现在卖八十块钱。",
+      "好，我就买这件。"
+    ],
+    "translations": [
+      "Bạn muốn mua quần áo màu gì?",
+      "Tôi thích màu đen.",
+      "Bạn thường mặc cỡ nào?",
+      "Tôi mặc cỡ M.",
+      "Bạn có thể sang bên kia thử.",
+      "Chiếc này rất vừa, bao nhiêu tiền?",
+      "Hiện bán 80 tệ.",
+      "Được, tôi lấy chiếc này."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-046-Q01",
+        "question": "Khách thích màu gì?",
+        "answer": "màu đen",
+        "options": [
+          "màu đỏ",
+          "màu trắng",
+          "màu xanh lam",
+          "màu đen"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-046-Q02",
+        "question": "Khách mặc cỡ nào?",
+        "answer": "cỡ M",
+        "options": [
+          "cỡ XL",
+          "cỡ L",
+          "cỡ S",
+          "cỡ M"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-046-Q03",
+        "question": "Giá quần áo bao nhiêu?",
+        "answer": "80 tệ",
+        "options": [
+          "80 tệ",
+          "100 tệ",
+          "50 tệ",
+          "60 tệ"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-047",
+    "title": "Bài 047 · Xin nghỉ vì không khỏe",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Sức khỏe",
+    "lines": [
+      "老师，我今天不太舒服。",
+      "你怎么了？",
+      "我咳嗽。",
+      "什么时候开始的？",
+      "从昨天中午开始的。",
+      "你打算请多长时间的假？",
+      "我想请两天假，先去医院。",
+      "好，注意休息，有消息告诉我。"
+    ],
+    "translations": [
+      "Thưa thầy/cô, hôm nay em không khỏe lắm.",
+      "Em sao vậy?",
+      "Em bị ho.",
+      "Bắt đầu từ lúc nào?",
+      "Bắt đầu từ trưa hôm qua.",
+      "Em định xin nghỉ bao lâu?",
+      "Em muốn xin nghỉ hai ngày, trước hết đi khám.",
+      "Được, chú ý nghỉ ngơi, có tin thì báo cho tôi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-047-Q01",
+        "question": "Người học bị làm sao?",
+        "answer": "ho",
+        "options": [
+          "sốt",
+          "ho",
+          "đau đầu",
+          "đau bụng"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-047-Q02",
+        "question": "Triệu chứng bắt đầu khi nào?",
+        "answer": "trưa hôm qua",
+        "options": [
+          "chiều hôm nay",
+          "sáng hôm nay",
+          "tối hôm qua",
+          "trưa hôm qua"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-047-Q03",
+        "question": "Người học muốn xin nghỉ bao lâu?",
+        "answer": "hai ngày",
+        "options": [
+          "hai ngày",
+          "ba ngày",
+          "một ngày",
+          "nửa ngày"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-048",
+    "title": "Bài 048 · Đổi giờ học",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Học tập",
+    "lines": [
+      "今天的课有变化吗？",
+      "有，老师今天不能来。",
+      "哪一门课要改时间？",
+      "是英语课。",
+      "改到星期几？",
+      "改到星期一。",
+      "那天几点上课？",
+      "下午两点开始，地点不变。"
+    ],
+    "translations": [
+      "Lớp học hôm nay có thay đổi gì không?",
+      "Có, hôm nay giáo viên không đến được.",
+      "Môn nào phải đổi giờ?",
+      "Là lớp tiếng Anh.",
+      "Đổi sang thứ mấy?",
+      "Đổi sang thứ Hai.",
+      "Hôm đó mấy giờ học?",
+      "Bắt đầu lúc 2 giờ chiều, địa điểm không đổi."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-048-Q01",
+        "question": "Lớp nào phải đổi lịch?",
+        "answer": "lớp tiếng Anh",
+        "options": [
+          "lớp tiếng Trung",
+          "lớp tin học",
+          "lớp âm nhạc",
+          "lớp tiếng Anh"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-048-Q02",
+        "question": "Lớp được đổi sang ngày nào?",
+        "answer": "thứ Hai",
+        "options": [
+          "thứ Hai",
+          "thứ Sáu",
+          "thứ Tư",
+          "thứ Ba"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-048-Q03",
+        "question": "Giờ bắt đầu mới là mấy giờ?",
+        "answer": "2 giờ chiều",
+        "options": [
+          "3 giờ chiều",
+          "8 giờ",
+          "9 giờ",
+          "2 giờ chiều"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-049",
+    "title": "Bài 049 · Khách sạn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Du lịch",
+    "lines": [
+      "您好，请问您需要什么？",
+      "我想住旅馆。",
+      "您想订什么房间？",
+      "我需要一间双人房。",
+      "您要住几晚？",
+      "住三晚。",
+      "还有别的需要吗？",
+      "请问这里有没有早餐？"
+    ],
+    "translations": [
+      "Xin chào, quý khách cần gì?",
+      "Tôi muốn ở khách sạn.",
+      "Quý khách muốn đặt phòng nào?",
+      "Tôi cần một phòng đôi.",
+      "Quý khách muốn ở mấy đêm?",
+      "Ở ba đêm.",
+      "Còn yêu cầu khác không?",
+      "Xin hỏi ở đây có bữa sáng không?"
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-049-Q01",
+        "question": "Khách muốn đặt loại phòng nào?",
+        "answer": "một phòng đôi",
+        "options": [
+          "một phòng giường lớn",
+          "một phòng đơn",
+          "một phòng đôi",
+          "một phòng gia đình"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-049-Q02",
+        "question": "Khách muốn ở bao nhiêu đêm?",
+        "answer": "ba đêm",
+        "options": [
+          "bốn đêm",
+          "ba đêm",
+          "một đêm",
+          "hai đêm"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-049-Q03",
+        "question": "Khách hỏi thêm về tiện ích gì?",
+        "answer": "bữa sáng",
+        "options": [
+          "chỗ đỗ xe",
+          "khăn tắm",
+          "bữa sáng",
+          "Wi-Fi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LISTEN-HSK2-050",
+    "title": "Bài 050 · Đặt bàn ăn",
+    "level": "Level 2 · Cơ bản",
+    "topic": "Ăn uống",
+    "lines": [
+      "您好，请问您要订桌吗？",
+      "是的，我们今天想在这儿吃饭。",
+      "请问有几位？",
+      "一共六个人。",
+      "你们几点到？",
+      "我们晚上七点到。",
+      "您想坐在哪儿？",
+      "请给我们留一张门口的桌子。"
+    ],
+    "translations": [
+      "Xin chào, quý khách muốn đặt bàn phải không?",
+      "Vâng, hôm nay chúng tôi muốn ăn ở đây.",
+      "Xin hỏi có mấy người?",
+      "Tổng cộng 6 người.",
+      "Mọi người đến lúc mấy giờ?",
+      "Chúng tôi đến lúc 7 giờ tối.",
+      "Quý khách muốn ngồi ở đâu?",
+      "Vui lòng giữ cho chúng tôi một bàn gần cửa ra vào."
+    ],
+    "questions": [
+      {
+        "id": "LISTEN-HSK2-050-Q01",
+        "question": "Khách đặt bàn cho bao nhiêu người?",
+        "answer": "6",
+        "options": [
+          "4",
+          "6",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-050-Q02",
+        "question": "Khách sẽ đến lúc mấy giờ?",
+        "answer": "7 giờ tối",
+        "options": [
+          "8 giờ tối",
+          "5 giờ chiều",
+          "7 giờ tối",
+          "6 giờ chiều"
+        ]
+      },
+      {
+        "id": "LISTEN-HSK2-050-Q03",
+        "question": "Khách muốn ngồi vị trí nào?",
+        "answer": "bàn gần cửa ra vào",
+        "options": [
+          "bàn phía trong",
+          "bàn bên ngoài",
+          "bàn gần cửa ra vào",
+          "bàn gần cửa sổ"
+        ]
+      }
+    ]
+  }
+]
