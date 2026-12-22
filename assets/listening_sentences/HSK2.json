@@ -1,0 +1,6832 @@
+[
+  {
+    "id": "LS-hsk2-a8e8fb2add27d5a9",
+    "han": "啊，原来是你！",
+    "vi": "À, hóa ra là bạn!",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ ，原来是你！",
+      "answer": "啊"
+    },
+    "tokens": [
+      "啊",
+      "原来",
+      "是",
+      "你"
+    ],
+    "source": "APPVOC-hsk2-001-ex1-zh_to_vi",
+    "options": [
+      "Tôi hiểu ý bạn rồi.",
+      "Mắt cô ấy rất to.",
+      "Bạn có thể vào rồi.",
+      "À, hóa ra là bạn!"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-df19064e84643a8a",
+    "han": "你的爱好是什么？",
+    "vi": "Sở thích của bạn là gì?",
+    "pinyin": "",
+    "fill": {
+      "question": "你的 ____ 是什么？",
+      "answer": "爱好"
+    },
+    "tokens": [
+      "你",
+      "的",
+      "爱好",
+      "是",
+      "什么"
+    ],
+    "source": "APPVOC-hsk2-002-ex1-zh_to_vi",
+    "options": [
+      "Bạn muốn uống gì?",
+      "Sở thích của bạn là gì?",
+      "Khi nào bạn về đến nhà?",
+      "Bạn thích màu gì?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-af7e71a2fb88bbbb",
+    "han": "你先回家吧。",
+    "vi": "Bạn về nhà trước đi.",
+    "pinyin": "",
+    "fill": {
+      "question": "你先回家 ____ 。",
+      "answer": "吧"
+    },
+    "tokens": [
+      "你",
+      "先",
+      "回家",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-003-ex2-zh_to_vi",
+    "options": [
+      "Bạn về nhà trước đi.",
+      "Bạn xuống trước đi.",
+      "Bạn có thể về nhà bây giờ.",
+      "Chúng tôi về nhà ăn Tết."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-2914d926290469d1",
+    "han": "这张纸很白。",
+    "vi": "Tờ giấy này rất trắng.",
+    "pinyin": "",
+    "fill": {
+      "question": "这张纸很 ____ 。",
+      "answer": "白"
+    },
+    "tokens": [
+      "这",
+      "张",
+      "纸",
+      "很",
+      "白"
+    ],
+    "source": "APPVOC-hsk2-004-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy chạy rất nhanh.",
+      "Tôi thích xe màu trắng.",
+      "Nhà tôi rất xa trường.",
+      "Tờ giấy này rất trắng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a9b2eefb2c21a5ad",
+    "han": "公司有三百个员工。",
+    "vi": "Công ty có 300 nhân viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "公司有三 ____ 个员工。",
+      "answer": "百"
+    },
+    "tokens": [
+      "公司",
+      "有",
+      "三",
+      "百",
+      "个",
+      "员工"
+    ],
+    "source": "APPVOC-hsk2-005-ex2-zh_to_vi",
+    "options": [
+      "Trước cổng công ty có một chiếc xe.",
+      "Trên cây có một con chim.",
+      "Công ty có 300 nhân viên.",
+      "Trên bàn có một cuốn sách."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d2091faeffdd21ba",
+    "han": "我喜欢白色的车。",
+    "vi": "Tôi thích xe màu trắng.",
+    "pinyin": "",
+    "fill": {
+      "question": "我喜欢 ____ 的车。",
+      "answer": "白色"
+    },
+    "tokens": [
+      "我",
+      "喜欢",
+      "白色",
+      "的",
+      "车"
+    ],
+    "source": "APPVOC-hsk2-006-ex1-zh_to_vi",
+    "options": [
+      "Bức tường này màu trắng.",
+      "Tôi rất thích bóng đá.",
+      "Tôi thích xe màu trắng.",
+      "Tôi thích uống trà xanh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-21ee1754d8f2d2b6",
+    "han": "我们班有二十个学生。",
+    "vi": "Lớp chúng tôi có hai mươi học sinh.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们 ____ 有二十个学生。",
+      "answer": "班"
+    },
+    "tokens": [
+      "我们",
+      "班",
+      "有",
+      "二十",
+      "个",
+      "学生"
+    ],
+    "source": "APPVOC-hsk2-007-ex1-zh_to_vi",
+    "options": [
+      "Chúng ta cùng học tiếng Trung nhé.",
+      "Lớp chúng tôi có hai mươi học sinh.",
+      "Tôi lên mạng học tiếng Trung mỗi ngày.",
+      "Tôi có một chuyện muốn nói với bạn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-580715f45ab09dd7",
+    "han": "你能帮我吗？",
+    "vi": "Bạn có thể giúp tôi không?",
+    "pinyin": "",
+    "fill": {
+      "question": "你能 ____ 我吗？",
+      "answer": "帮"
+    },
+    "tokens": [
+      "你",
+      "能",
+      "帮",
+      "我",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-008-ex1-zh_to_vi",
+    "options": [
+      "Bạn có nhớ tôi không?",
+      "Bạn có thể giúp tôi không?",
+      "Bạn muốn uống trà sữa không?",
+      "Tại sao bạn không đến?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8e6492b07661c873",
+    "han": "谢谢你来帮忙。",
+    "vi": "Cảm ơn bạn đã đến giúp đỡ.",
+    "pinyin": "",
+    "fill": {
+      "question": "谢谢你来 ____ 。",
+      "answer": "帮忙"
+    },
+    "tokens": [
+      "谢谢",
+      "你",
+      "来",
+      "帮忙"
+    ],
+    "source": "APPVOC-hsk2-009-ex1-zh_to_vi",
+    "options": [
+      "Thầy giáo thường giúp đỡ tôi.",
+      "Cảm ơn bạn đã đến giúp đỡ.",
+      "Chúc bạn sinh nhật vui vẻ!",
+      "Tôi đã đến Bắc Kinh hai lần."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-064d05412cc2d282",
+    "han": "老师经常帮助我。",
+    "vi": "Thầy giáo thường giúp đỡ tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "老师经常 ____ 我。",
+      "answer": "帮助"
+    },
+    "tokens": [
+      "老师",
+      "经常",
+      "帮助",
+      "我"
+    ],
+    "source": "APPVOC-hsk2-010-ex1-zh_to_vi",
+    "options": [
+      "Đôi khi tôi đi xe buýt đi làm.",
+      "Tôi rất thích quyển sách này.",
+      "Thầy giáo thường giúp đỡ tôi.",
+      "Tôi thường đến công viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c9e61659d0a16847",
+    "han": "我买了一包茶。",
+    "vi": "Tôi đã mua một gói trà.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了一 ____ 茶。",
+      "answer": "包"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "一",
+      "包",
+      "茶"
+    ],
+    "source": "APPVOC-hsk2-011-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích uống trà nhất.",
+      "Tôi đã mua một gói trà.",
+      "Tôi đã mua một chiếc quần.",
+      "Tôi đã tiêu một trăm tệ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5ccbd1d664c30384",
+    "han": "爸爸每天看报纸。",
+    "vi": "Bố đọc báo mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "爸爸每天看 ____ 。",
+      "answer": "报纸"
+    },
+    "tokens": [
+      "爸爸",
+      "每天",
+      "看",
+      "报纸"
+    ],
+    "source": "APPVOC-hsk2-012-ex1-zh_to_vi",
+    "options": [
+      "Bố rất bận công việc.",
+      "Tôi tập thể dục mỗi ngày.",
+      "Bố đọc báo mỗi ngày.",
+      "Tôi uống cà phê mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9e7900dba409614f",
+    "han": "我买了新本子。",
+    "vi": "Tôi đã mua vở mới.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了新 ____ 。",
+      "answer": "本子"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "新",
+      "本子"
+    ],
+    "source": "APPVOC-hsk2-013-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua giày màu đỏ.",
+      "Tôi đã mua hai vé.",
+      "Tôi đã mua vở mới.",
+      "Tôi thích bóng rổ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fb71b1e8e747a771",
+    "han": "我比他高。",
+    "vi": "Tôi cao hơn anh ấy.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 他高。",
+      "answer": "比"
+    },
+    "tokens": [
+      "我",
+      "比",
+      "他",
+      "高"
+    ],
+    "source": "APPVOC-hsk2-014-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy ngồi phía sau tôi.",
+      "Anh ấy rất cao.",
+      "Tôi cao hơn anh ấy.",
+      "Tôi đi cùng anh ấy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-db8d3daccc4813dd",
+    "han": "我没有笔。",
+    "vi": "Tôi không có bút.",
+    "pinyin": "",
+    "fill": {
+      "question": "我没有 ____ 。",
+      "answer": "笔"
+    },
+    "tokens": [
+      "我",
+      "没有",
+      "笔"
+    ],
+    "source": "APPVOC-hsk2-015-ex1-zh_to_vi",
+    "options": [
+      "Hãy ngồi cạnh tôi.",
+      "Tôi có một câu hỏi.",
+      "Tôi không ăn thịt.",
+      "Tôi không có bút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-1823d3c541017b92",
+    "han": "别在这里吸烟。",
+    "vi": "Đừng hút thuốc ở đây.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 在这里吸烟。",
+      "answer": "别"
+    },
+    "tokens": [
+      "别",
+      "在",
+      "这里",
+      "吸烟"
+    ],
+    "source": "APPVOC-hsk2-016-ex1-zh_to_vi",
+    "options": [
+      "Ngân hàng ở bên trái.",
+      "Đừng hút thuốc ở đây.",
+      "Hãy qua đây một chút.",
+      "Xin đừng làm như vậy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-781d44fad8e4a05f",
+    "han": "我们住在这家宾馆。",
+    "vi": "Chúng tôi ở khách sạn này.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们住在这家 ____ 。",
+      "answer": "宾馆"
+    },
+    "tokens": [
+      "我们",
+      "住",
+      "在",
+      "这",
+      "家",
+      "宾馆"
+    ],
+    "source": "APPVOC-hsk2-017-ex1-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có mười nữ sinh.",
+      "Chúng tôi ở khách sạn này.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Tôi rất thích quyển sách này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f38824c6f17f345f",
+    "han": "这家饭馆不错。",
+    "vi": "Quán ăn này khá tốt.",
+    "pinyin": "",
+    "fill": {
+      "question": "这家饭馆 ____ 。",
+      "answer": "不错"
+    },
+    "tokens": [
+      "这",
+      "家",
+      "饭馆",
+      "不错"
+    ],
+    "source": "APPVOC-hsk2-018-ex1-zh_to_vi",
+    "options": [
+      "Tôi không ăn thịt.",
+      "Chiếc quần này rất dài.",
+      "Tôi đã ăn cơm rồi.",
+      "Quán ăn này khá tốt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-30b4684d05c94ae1",
+    "han": "不好意思，我来晚了。",
+    "vi": "Xin lỗi, tôi đến muộn.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ ，我来晚了。",
+      "answer": "不好意思"
+    },
+    "tokens": [
+      "不好意思",
+      "我",
+      "来",
+      "晚",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-019-ex1-zh_to_vi",
+    "options": [
+      "Nhà tôi rất xa trường.",
+      "Tôi đi xe buýt đến trường.",
+      "Ngày mai tôi lại đến.",
+      "Xin lỗi, tôi đến muộn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b359cf57a0753d52",
+    "han": "这条路很长。",
+    "vi": "Con đường này rất dài.",
+    "pinyin": "",
+    "fill": {
+      "question": "这条路很 ____ 。",
+      "answer": "长"
+    },
+    "tokens": [
+      "这",
+      "条",
+      "路",
+      "很",
+      "长"
+    ],
+    "source": "APPVOC-hsk2-020-ex1-zh_to_vi",
+    "options": [
+      "Tôi rất thích bóng đá.",
+      "Câu hỏi này rất khó.",
+      "Tiết học này rất thú vị.",
+      "Con đường này rất dài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-28ceb2e73c07214c",
+    "han": "我喜欢唱歌。",
+    "vi": "Tôi thích hát.",
+    "pinyin": "",
+    "fill": {
+      "question": "我喜欢 ____ 。",
+      "answer": "唱歌"
+    },
+    "tokens": [
+      "我",
+      "喜欢",
+      "唱歌"
+    ],
+    "source": "APPVOC-hsk2-021-ex1-zh_to_vi",
+    "options": [
+      "Tôi biết bơi.",
+      "Tôi thích hát.",
+      "Tôi sẽ đến ngay.",
+      "Tôi tự nấu cơm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-bb4a81700e6e235c",
+    "han": "车站在学校旁边。",
+    "vi": "Bến xe ở cạnh trường học.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 在学校旁边。",
+      "answer": "车站"
+    },
+    "tokens": [
+      "车站",
+      "在",
+      "学校",
+      "旁边"
+    ],
+    "source": "APPVOC-hsk2-022-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích xe màu trắng.",
+      "Bến xe ở cạnh trường học.",
+      "Trường cách bến xe hai kilômét.",
+      "Chúng tôi ở khách sạn này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-629f82bb84662dfa",
+    "han": "他出了房间。",
+    "vi": "Anh ấy ra khỏi phòng.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 了房间。",
+      "answer": "出"
+    },
+    "tokens": [
+      "他",
+      "出",
+      "了",
+      "房间"
+    ],
+    "source": "APPVOC-hsk2-023-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy thích hát từ nhỏ.",
+      "Anh ấy ra khỏi phòng.",
+      "Anh ấy chạy rất nhanh.",
+      "Tôi có một căn phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-26f5c6279b235873",
+    "han": "她穿了一件白色的衣服。",
+    "vi": "Cô ấy mặc một chiếc áo màu trắng.",
+    "pinyin": "",
+    "fill": {
+      "question": "她 ____ 了一件白色的衣服。",
+      "answer": "穿"
+    },
+    "tokens": [
+      "她",
+      "穿",
+      "了",
+      "一",
+      "件",
+      "白色",
+      "的",
+      "衣服"
+    ],
+    "source": "APPVOC-hsk2-024-ex2-zh_to_vi",
+    "options": [
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Anh ấy đưa cho giáo viên một quyển sách.",
+      "Trước cổng công ty có một chiếc xe."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-48fcb07ffd6c9cce",
+    "han": "房间里有两张床。",
+    "vi": "Trong phòng có hai chiếc giường.",
+    "pinyin": "",
+    "fill": {
+      "question": "房间里有两张 ____ 。",
+      "answer": "床"
+    },
+    "tokens": [
+      "房间",
+      "里",
+      "有",
+      "两",
+      "张",
+      "床"
+    ],
+    "source": "APPVOC-hsk2-025-ex1-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có hai mươi học sinh.",
+      "Chiếc giường này rất thoải mái.",
+      "Trước cổng công ty có một chiếc xe.",
+      "Trong phòng có hai chiếc giường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c293e9551a8d9469",
+    "han": "他明年想出国。",
+    "vi": "Năm sau anh ấy muốn ra nước ngoài.",
+    "pinyin": "",
+    "fill": {
+      "question": "他明年想 ____ 。",
+      "answer": "出国"
+    },
+    "tokens": [
+      "他",
+      "明年",
+      "想",
+      "出国"
+    ],
+    "source": "APPVOC-hsk2-026-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy làm việc ở nước ngoài.",
+      "Anh ấy bơi một lát dưới sông.",
+      "Năm sau anh ấy muốn ra nước ngoài.",
+      "Anh ấy chơi bóng rổ mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7a813dd143a9f550",
+    "han": "请你出来一下。",
+    "vi": "Bạn vui lòng ra đây một chút.",
+    "pinyin": "",
+    "fill": {
+      "question": "请你 ____ 一下。",
+      "answer": "出来"
+    },
+    "tokens": [
+      "请",
+      "你",
+      "出来",
+      "一下"
+    ],
+    "source": "APPVOC-hsk2-027-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng đi xuống từ tầng trên.",
+      "Vui lòng ghi họ tên của bạn.",
+      "Vui lòng viết bằng bút chì.",
+      "Bạn vui lòng ra đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-70b3586162083708",
+    "han": "我每天七点出门。",
+    "vi": "Tôi ra khỏi nhà lúc bảy giờ mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天七点 ____ 。",
+      "answer": "出门"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "七点",
+      "出门"
+    ],
+    "source": "APPVOC-hsk2-028-ex1-zh_to_vi",
+    "options": [
+      "Tôi ra khỏi nhà lúc bảy giờ mỗi ngày.",
+      "Tôi muốn đi nhưng không có thời gian.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Vì hôm nay trời mưa nên tôi không ra ngoài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-67a875f85fe81b99",
+    "han": "我想出去走走。",
+    "vi": "Tôi muốn ra ngoài đi dạo.",
+    "pinyin": "",
+    "fill": {
+      "question": "我想 ____ 走走。",
+      "answer": "出去"
+    },
+    "tokens": [
+      "我",
+      "想",
+      "出去",
+      "走走"
+    ],
+    "source": "APPVOC-hsk2-029-ex1-zh_to_vi",
+    "options": [
+      "Tôi muốn ra ngoài đi dạo.",
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Tôi muốn uống hồng trà.",
+      "Tôi đi xe buýt đến trường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ec2647ecea48a81d",
+    "han": "这个词是什么意思？",
+    "vi": "Từ này có nghĩa gì?",
+    "pinyin": "",
+    "fill": {
+      "question": "这个 ____ 是什么意思？",
+      "answer": "词"
+    },
+    "tokens": [
+      "这个",
+      "词",
+      "是",
+      "什么",
+      "意思"
+    ],
+    "source": "APPVOC-hsk2-030-ex1-zh_to_vi",
+    "options": [
+      "Bạn thích màu gì?",
+      "Bạn muốn uống gì?",
+      "Từ này có nghĩa gì?",
+      "Bạn có nhớ tôi không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-618d4bdfc7090ca7",
+    "han": "我去过两次北京。",
+    "vi": "Tôi đã đến Bắc Kinh hai lần.",
+    "pinyin": "",
+    "fill": {
+      "question": "我去过两 ____ 北京。",
+      "answer": "次"
+    },
+    "tokens": [
+      "我",
+      "去",
+      "过",
+      "两",
+      "次",
+      "北京"
+    ],
+    "source": "APPVOC-hsk2-031-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua hai vé máy bay.",
+      "Tôi đã từng đến Trung Quốc.",
+      "Tuần sau tôi đi Bắc Kinh.",
+      "Tôi đã đến Bắc Kinh hai lần."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e6e2cb9aa3b657e7",
+    "han": "我从河内来。",
+    "vi": "Tôi đến từ Hà Nội.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 河内来。",
+      "answer": "从"
+    },
+    "tokens": [
+      "我",
+      "从",
+      "河内",
+      "来"
+    ],
+    "source": "APPVOC-hsk2-032-ex1-zh_to_vi",
+    "options": [
+      "Tôi đến từ Hà Nội.",
+      "Xin lỗi, tôi đến muộn.",
+      "Hãy ngồi cạnh tôi.",
+      "Tôi đã ăn cơm rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e18d83661be6423d",
+    "han": "她从小就爱唱歌。",
+    "vi": "Cô ấy thích hát từ nhỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "她 ____ 就爱唱歌。",
+      "answer": "从小"
+    },
+    "tokens": [
+      "她",
+      "从小",
+      "就",
+      "爱",
+      "唱歌"
+    ],
+    "source": "APPVOC-hsk2-033-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy thích hát từ nhỏ.",
+      "Cô ấy có hai người con.",
+      "Mắt cô ấy rất to.",
+      "Cô ấy thích hoa màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-53202cd3de203c5c",
+    "han": "这个答案是错的。",
+    "vi": "Đáp án này sai.",
+    "pinyin": "",
+    "fill": {
+      "question": "这个答案是 ____ 的。",
+      "answer": "错"
+    },
+    "tokens": [
+      "这个",
+      "答案",
+      "是",
+      "错",
+      "的"
+    ],
+    "source": "APPVOC-hsk2-034-ex1-zh_to_vi",
+    "options": [
+      "Món này ngon thật.",
+      "Quả táo rất đỏ.",
+      "Đáp án này sai.",
+      "Tối nay có phim."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-76f7dfc739ace41b",
+    "han": "我要打电话。",
+    "vi": "Tôi cần gọi điện thoại.",
+    "pinyin": "",
+    "fill": {
+      "question": "我要 ____ 电话。",
+      "answer": "打"
+    },
+    "tokens": [
+      "我",
+      "要",
+      "打",
+      "电话"
+    ],
+    "source": "APPVOC-hsk2-035-ex1-zh_to_vi",
+    "options": [
+      "Tôi cần gọi điện thoại.",
+      "Tôi đã làm xong bài tập.",
+      "Tôi muốn uống hồng trà.",
+      "Tôi đã mua một gói trà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0fce56137378cfc6",
+    "han": "谢谢大家的帮助。",
+    "vi": "Cảm ơn sự giúp đỡ của mọi người.",
+    "pinyin": "",
+    "fill": {
+      "question": "谢谢 ____ 的帮助。",
+      "answer": "大家"
+    },
+    "tokens": [
+      "谢谢",
+      "大家",
+      "的",
+      "帮助"
+    ],
+    "source": "APPVOC-hsk2-036-ex3-zh_to_vi",
+    "options": [
+      "Cảm ơn sự giúp đỡ của mọi người.",
+      "Tôi không có thời gian xem phim.",
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Nhân viên phục vụ, cho tôi nước."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a9fe0b4764b66409",
+    "han": "他每天打篮球。",
+    "vi": "Anh ấy chơi bóng rổ mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "他每天 ____ 。",
+      "answer": "打篮球"
+    },
+    "tokens": [
+      "他",
+      "每天",
+      "打篮球"
+    ],
+    "source": "APPVOC-hsk2-037-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Anh ấy chơi bóng rổ mỗi ngày.",
+      "Anh ấy uống sữa mỗi sáng.",
+      "Anh ấy làm việc ở nước ngoài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-810b64c970f28188",
+    "han": "我们打车去机场。",
+    "vi": "Chúng tôi bắt taxi đến sân bay.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们 ____ 去机场。",
+      "answer": "打车"
+    },
+    "tokens": [
+      "我们",
+      "打车",
+      "去",
+      "机场"
+    ],
+    "source": "APPVOC-hsk2-038-ex1-zh_to_vi",
+    "options": [
+      "Chúng tôi bắt taxi đến sân bay.",
+      "Chúng ta đến quán ăn dùng bữa.",
+      "Đôi khi tôi đi xe buýt đi làm.",
+      "Chúng tôi ở khách sạn này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-36401c19e262fe6d",
+    "han": "请打开窗户。",
+    "vi": "Hãy mở cửa sổ.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 窗户。",
+      "answer": "打开"
+    },
+    "tokens": [
+      "请",
+      "打开",
+      "窗户"
+    ],
+    "source": "APPVOC-hsk2-039-ex1-zh_to_vi",
+    "options": [
+      "Tôi đợi bạn ở cửa.",
+      "Hãy ngồi cạnh tôi.",
+      "Hãy đợi một giờ.",
+      "Hãy mở cửa sổ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4f273dbb33b33015",
+    "han": "我想去，但没有时间。",
+    "vi": "Tôi muốn đi nhưng không có thời gian.",
+    "pinyin": "",
+    "fill": {
+      "question": "我想去， ____ 没有时间。",
+      "answer": "但"
+    },
+    "tokens": [
+      "我",
+      "想",
+      "去",
+      "但",
+      "没有",
+      "时间"
+    ],
+    "source": "APPVOC-hsk2-040-ex1-zh_to_vi",
+    "options": [
+      "Chúng tôi muốn đi du lịch Trung Quốc.",
+      "Tôi muốn đi nhưng không có thời gian.",
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Tôi biết viết nhưng không biết đọc."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-60ee940142481cb4",
+    "han": "我会写，但是不会读。",
+    "vi": "Tôi biết viết nhưng không biết đọc.",
+    "pinyin": "",
+    "fill": {
+      "question": "我会写， ____ 不会读。",
+      "answer": "但是"
+    },
+    "tokens": [
+      "我",
+      "会",
+      "写",
+      "但是",
+      "不会",
+      "读"
+    ],
+    "source": "APPVOC-hsk2-041-ex1-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có năm giáo viên nam.",
+      "Vì hôm nay trời mưa nên tôi không ra ngoài.",
+      "Tôi biết viết nhưng không biết đọc.",
+      "Lớp chúng tôi có hai mươi học sinh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0fb23ab8e171e4d5",
+    "han": "你什么时候到家？",
+    "vi": "Khi nào bạn về đến nhà?",
+    "pinyin": "",
+    "fill": {
+      "question": "你什么时候 ____ 家？",
+      "answer": "到"
+    },
+    "tokens": [
+      "你",
+      "什么",
+      "时候",
+      "到",
+      "家"
+    ],
+    "source": "APPVOC-hsk2-042-ex2-zh_to_vi",
+    "options": [
+      "Khi nào bạn quay về?",
+      "Tại sao bạn không đến?",
+      "Sở thích của bạn là gì?",
+      "Khi nào bạn về đến nhà?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-786fd537b779ba65",
+    "han": "他跑得很快。",
+    "vi": "Anh ấy chạy rất nhanh.",
+    "pinyin": "",
+    "fill": {
+      "question": "他跑 ____ 很快。",
+      "answer": "得"
+    },
+    "tokens": [
+      "他",
+      "跑",
+      "得",
+      "很",
+      "快"
+    ],
+    "source": "APPVOC-hsk2-043-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy đang đá bóng.",
+      "Tôi cao hơn anh ấy.",
+      "Anh ấy chạy rất nhanh.",
+      "Tôi rất thích bóng đá."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5d68218e08fa6437",
+    "han": "她高兴地笑了。",
+    "vi": "Cô ấy vui vẻ mỉm cười.",
+    "pinyin": "",
+    "fill": {
+      "question": "她高兴 ____ 笑了。",
+      "answer": "地"
+    },
+    "tokens": [
+      "她",
+      "高兴",
+      "地",
+      "笑",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-044-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy vui vẻ mỉm cười.",
+      "Cô ấy dạy tôi tiếng Trung.",
+      "Cô ấy thích túi màu đen.",
+      "Vui lòng nhấn nút này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b46374e8e2684e1f",
+    "han": "我在门口等你。",
+    "vi": "Tôi đợi bạn ở cửa.",
+    "pinyin": "",
+    "fill": {
+      "question": "我在门口 ____ 你。",
+      "answer": "等"
+    },
+    "tokens": [
+      "我",
+      "在",
+      "门口",
+      "等",
+      "你"
+    ],
+    "source": "APPVOC-hsk2-045-ex1-zh_to_vi",
+    "options": [
+      "Tôi hiểu ý bạn rồi.",
+      "Tôi sống ở tầng năm.",
+      "Hãy đợi tôi một lát.",
+      "Tôi đợi bạn ở cửa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-001cf066938332e1",
+    "han": "弟弟在房间里学习。",
+    "vi": "Em trai đang học trong phòng.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 在房间里学习。",
+      "answer": "弟弟"
+    },
+    "tokens": [
+      "弟弟",
+      "在",
+      "房间",
+      "里",
+      "学习"
+    ],
+    "source": "APPVOC-hsk2-046-ex2-zh_to_vi",
+    "options": [
+      "Trong cặp có ba cuốn sách.",
+      "Các em nhỏ cười rất vui vẻ.",
+      "Em trai tôi thích đá bóng.",
+      "Em trai đang học trong phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9237a6fe31e05a9c",
+    "han": "他是第一名。",
+    "vi": "Anh ấy đứng thứ nhất.",
+    "pinyin": "",
+    "fill": {
+      "question": "他是 ____ 名。",
+      "answer": "第一"
+    },
+    "tokens": [
+      "他",
+      "是",
+      "第一",
+      "名"
+    ],
+    "source": "APPVOC-hsk2-047-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy đang đá bóng.",
+      "Anh ấy đã vào phòng học.",
+      "Anh ấy có vóc dáng cao.",
+      "Anh ấy đứng thứ nhất."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-87943ab88c4e3b71",
+    "han": "请点这个按钮。",
+    "vi": "Vui lòng nhấn nút này.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 这个按钮。",
+      "answer": "点"
+    },
+    "tokens": [
+      "请",
+      "点",
+      "这个",
+      "按钮"
+    ],
+    "source": "APPVOC-hsk2-048-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng nhấn nút này.",
+      "Tờ giấy này rất trắng.",
+      "Vui lòng đừng cử động.",
+      "Vui lòng lên đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5eccc842201522db",
+    "han": "我坐地铁上班。",
+    "vi": "Tôi đi tàu điện ngầm đi làm.",
+    "pinyin": "",
+    "fill": {
+      "question": "我坐 ____ 上班。",
+      "answer": "地铁"
+    },
+    "tokens": [
+      "我",
+      "坐",
+      "地铁",
+      "上班"
+    ],
+    "source": "APPVOC-hsk2-049-ex1-zh_to_vi",
+    "options": [
+      "Tôi muốn ra ngoài đi dạo.",
+      "Tôi đi tàu điện ngầm đi làm.",
+      "Đôi khi tôi đi xe buýt đi làm.",
+      "Tôi đi xe buýt đến trường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-94cd20160d860201",
+    "han": "请不要动。",
+    "vi": "Vui lòng đừng cử động.",
+    "pinyin": "",
+    "fill": {
+      "question": "请不要 ____ 。",
+      "answer": "动"
+    },
+    "tokens": [
+      "请",
+      "不要",
+      "动"
+    ],
+    "source": "APPVOC-hsk2-050-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy vui vẻ mỉm cười.",
+      "Vui lòng đứng dậy.",
+      "Vui lòng nhấn nút này.",
+      "Vui lòng đừng cử động."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6b26a6b499f5212d",
+    "han": "我听懂了。",
+    "vi": "Tôi đã nghe hiểu.",
+    "pinyin": "",
+    "fill": {
+      "question": "我听 ____ 了。",
+      "answer": "懂"
+    },
+    "tokens": [
+      "我",
+      "听",
+      "懂",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-051-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã nghe hiểu.",
+      "Tóc tôi rất đen.",
+      "Tôi sẽ đến ngay.",
+      "Tôi không có bút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a7be29ed63f2230c",
+    "han": "他对我很好。",
+    "vi": "Anh ấy đối xử với tôi rất tốt.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 我很好。",
+      "answer": "对"
+    },
+    "tokens": [
+      "他",
+      "对",
+      "我",
+      "很",
+      "好"
+    ],
+    "source": "APPVOC-hsk2-052-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy đối xử với tôi rất tốt.",
+      "Anh ấy chạy rất nhanh.",
+      "Anh ấy bơi một lát dưới sông.",
+      "Tôi rất thích quyển sách này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0bff5a0b5b83521a",
+    "han": "他在房间里看书。",
+    "vi": "Anh ấy đọc sách trong phòng.",
+    "pinyin": "",
+    "fill": {
+      "question": "他在 ____ 里看书。",
+      "answer": "房间"
+    },
+    "tokens": [
+      "他",
+      "在",
+      "房间",
+      "里",
+      "看书"
+    ],
+    "source": "APPVOC-hsk2-053-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy bơi một lát dưới sông.",
+      "Anh ấy đọc sách trong phòng.",
+      "Em trai đang học trong phòng.",
+      "Anh ấy ra khỏi phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c53436c9745b40bf",
+    "han": "我们去饭馆吃饭。",
+    "vi": "Chúng ta đến quán ăn dùng bữa.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们去 ____ 吃饭。",
+      "answer": "饭馆"
+    },
+    "tokens": [
+      "我们",
+      "去",
+      "饭馆",
+      "吃饭"
+    ],
+    "source": "APPVOC-hsk2-054-ex1-zh_to_vi",
+    "options": [
+      "Chúng ta đến quán ăn dùng bữa.",
+      "Tôi đã đến Bắc Kinh hai lần.",
+      "Chúng tôi bắt taxi đến sân bay.",
+      "Mẹ bị ốm, cần đến bệnh viện."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-2057a316fbc4935a",
+    "han": "鸟在天上飞。",
+    "vi": "Chim bay trên trời.",
+    "pinyin": "",
+    "fill": {
+      "question": "鸟在天上 ____ 。",
+      "answer": "飞"
+    },
+    "tokens": [
+      "鸟",
+      "在",
+      "天上",
+      "飞"
+    ],
+    "source": "APPVOC-hsk2-055-ex1-zh_to_vi",
+    "options": [
+      "Hôm nay trời âm u.",
+      "Chim bay trên trời.",
+      "Hôm nay trời nắng.",
+      "Vé máy bay rất đắt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-db98e45d11ec61b1",
+    "han": "我非常喜欢这本书。",
+    "vi": "Tôi rất thích quyển sách này.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 喜欢这本书。",
+      "answer": "非常"
+    },
+    "tokens": [
+      "我",
+      "非常",
+      "喜欢",
+      "这本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-056-ex2-zh_to_vi",
+    "options": [
+      "Tôi tặng bạn một cuốn sách.",
+      "Tôi rất thích quyển sách này.",
+      "Vị này là giáo viên của tôi.",
+      "Tôi đã mua sách trên mạng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-20defdaec4a1ece2",
+    "han": "服务员，请给我水。",
+    "vi": "Nhân viên phục vụ, cho tôi nước.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ ，请给我水。",
+      "answer": "服务员"
+    },
+    "tokens": [
+      "服务员",
+      "请",
+      "给",
+      "我",
+      "水"
+    ],
+    "source": "APPVOC-hsk2-057-ex1-zh_to_vi",
+    "options": [
+      "Khi đi làm hãy đeo thẻ nhân viên.",
+      "Hãy lấy cho tôi một cốc nước.",
+      "Nhân viên phục vụ, cho tôi nước.",
+      "Vị này là giáo viên của tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8b5cad9630ee6196",
+    "han": "他的个子很高。",
+    "vi": "Anh ấy rất cao.",
+    "pinyin": "",
+    "fill": {
+      "question": "他的个子很 ____ 。",
+      "answer": "高"
+    },
+    "tokens": [
+      "他",
+      "的",
+      "个子",
+      "很",
+      "高"
+    ],
+    "source": "APPVOC-hsk2-058-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi cùng anh ấy.",
+      "Anh ấy rất cao.",
+      "Anh ấy có vóc dáng cao.",
+      "Đáp án này sai."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7965846e46305653",
+    "han": "请告诉我你的名字。",
+    "vi": "Hãy cho tôi biết tên bạn.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 我你的名字。",
+      "answer": "告诉"
+    },
+    "tokens": [
+      "请",
+      "告诉",
+      "我",
+      "你",
+      "的",
+      "名字"
+    ],
+    "source": "APPVOC-hsk2-059-ex1-zh_to_vi",
+    "options": [
+      "Hãy cho tôi biết tên bạn.",
+      "Tôi tặng bạn một cuốn sách.",
+      "Anh trai mua sách cho tôi.",
+      "Hãy đợi tôi một lát."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f9b59b082de4798c",
+    "han": "我弟弟在读高中。",
+    "vi": "Em trai tôi đang học cấp ba.",
+    "pinyin": "",
+    "fill": {
+      "question": "我弟弟在读 ____ 。",
+      "answer": "高中"
+    },
+    "tokens": [
+      "我",
+      "弟弟",
+      "在",
+      "读",
+      "高中"
+    ],
+    "source": "APPVOC-hsk2-060-ex1-zh_to_vi",
+    "options": [
+      "Tôi đang trên đường rồi.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Em trai tôi đang học cấp ba.",
+      "Tôi đang chuẩn bị thi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3ea97d32eb9eb8b7",
+    "han": "哥哥给我买了书。",
+    "vi": "Anh trai mua sách cho tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 给我买了书。",
+      "answer": "哥哥"
+    },
+    "tokens": [
+      "哥哥",
+      "给",
+      "我",
+      "买",
+      "了",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-061-ex2-zh_to_vi",
+    "options": [
+      "Tôi tặng bạn một cuốn sách.",
+      "Tôi đã mua một chiếc quần.",
+      "Tôi đã mua giày màu đỏ.",
+      "Anh trai mua sách cho tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-2f99fdd76a20af4c",
+    "han": "他给老师一本书。",
+    "vi": "Anh ấy đưa cho giáo viên một quyển sách.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 老师一本书。",
+      "answer": "给"
+    },
+    "tokens": [
+      "他",
+      "给",
+      "老师",
+      "一本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-062-ex3-zh_to_vi",
+    "options": [
+      "Anh ấy đưa cho giáo viên một quyển sách.",
+      "Anh ấy cũng thích học tiếng Trung.",
+      "Anh trai mua sách cho tôi.",
+      "Anh ấy bơi một lát dưới sông."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b56c0de32328297a",
+    "han": "我跟他一起去。",
+    "vi": "Tôi đi cùng anh ấy.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 他一起去。",
+      "answer": "跟"
+    },
+    "tokens": [
+      "我",
+      "跟",
+      "他",
+      "一起",
+      "去"
+    ],
+    "source": "APPVOC-hsk2-063-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy ra khỏi phòng.",
+      "Anh ấy có vóc dáng cao.",
+      "Anh ấy ngồi phía sau tôi.",
+      "Tôi đi cùng anh ấy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8e689aea9c839417",
+    "han": "他个子很高。",
+    "vi": "Anh ấy có vóc dáng cao.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 很高。",
+      "answer": "个子"
+    },
+    "tokens": [
+      "他",
+      "个子",
+      "很",
+      "高"
+    ],
+    "source": "APPVOC-hsk2-064-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy đang đá bóng.",
+      "Anh ấy chạy rất nhanh.",
+      "Anh ấy có vóc dáng cao.",
+      "Tôi cao hơn anh ấy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0b659f322f0b51c0",
+    "han": "我坐公共汽车去学校。",
+    "vi": "Tôi đi xe buýt đến trường.",
+    "pinyin": "",
+    "fill": {
+      "question": "我坐 ____ 去学校。",
+      "answer": "公共汽车"
+    },
+    "tokens": [
+      "我",
+      "坐",
+      "公共汽车",
+      "去",
+      "学校"
+    ],
+    "source": "APPVOC-hsk2-065-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi xe buýt đến trường.",
+      "Chúng tôi bắt taxi đến sân bay.",
+      "Nhà tôi rất xa trường.",
+      "Tôi đã từng đến Trung Quốc."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5a16d90d5a61c2ff",
+    "han": "公交车站在前面。",
+    "vi": "Trạm xe buýt ở phía trước.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 站在前面。",
+      "answer": "公交车"
+    },
+    "tokens": [
+      "公交车",
+      "站",
+      "在",
+      "前面"
+    ],
+    "source": "APPVOC-hsk2-066-ex1-zh_to_vi",
+    "options": [
+      "Nhà thuốc ở cạnh bệnh viện.",
+      "Trạm xe buýt ở phía trước.",
+      "Chúng tôi ở khách sạn này.",
+      "Em gái đang học ở trường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a358d86164fd978f",
+    "han": "公司离我家很近。",
+    "vi": "Công ty rất gần nhà tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 离我家很近。",
+      "answer": "公司"
+    },
+    "tokens": [
+      "公司",
+      "离",
+      "我家",
+      "很",
+      "近"
+    ],
+    "source": "APPVOC-hsk2-067-ex2-zh_to_vi",
+    "options": [
+      "Hồi nhỏ tôi rất thích vẽ.",
+      "Tôi thường đến công viên.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Công ty rất gần nhà tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0fc96c1c811fcb04",
+    "han": "飞机票很贵。",
+    "vi": "Vé máy bay rất đắt.",
+    "pinyin": "",
+    "fill": {
+      "question": "飞机票很 ____ 。",
+      "answer": "贵"
+    },
+    "tokens": [
+      "飞机票",
+      "很",
+      "贵"
+    ],
+    "source": "APPVOC-hsk2-068-ex2-zh_to_vi",
+    "options": [
+      "Tôi rất đau đầu.",
+      "Tôi đã mua hai vé máy bay.",
+      "Vé máy bay rất đắt.",
+      "Tôi đợi bạn ở sân bay."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b0802beef6ac9dc3",
+    "han": "我去过中国。",
+    "vi": "Tôi đã từng đến Trung Quốc.",
+    "pinyin": "",
+    "fill": {
+      "question": "我去 ____ 中国。",
+      "answer": "过"
+    },
+    "tokens": [
+      "我",
+      "去",
+      "过",
+      "中国"
+    ],
+    "source": "APPVOC-hsk2-069-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã từng đến Trung Quốc.",
+      "Tôi đã mua một chiếc quần.",
+      "Ngày mai tôi thi tiếng Trung.",
+      "Cô ấy dạy tôi tiếng Trung."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-cbccbc3beec0f34c",
+    "han": "请小心过马路。",
+    "vi": "Hãy cẩn thận khi qua đường.",
+    "pinyin": "",
+    "fill": {
+      "question": "请小心 ____ 马路。",
+      "answer": "过"
+    },
+    "tokens": [
+      "请",
+      "小心",
+      "过",
+      "马路"
+    ],
+    "source": "APPVOC-hsk2-070-ex1-zh_to_vi",
+    "options": [
+      "Hãy cẩn thận khi qua đường.",
+      "Hãy qua đây một chút.",
+      "Hãy đợi tôi bên ngoài lớp học.",
+      "Khi đi làm hãy đeo thẻ nhân viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d76ee689ec60342d",
+    "han": "请过来一下。",
+    "vi": "Hãy qua đây một chút.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 一下。",
+      "answer": "过来"
+    },
+    "tokens": [
+      "请",
+      "过来",
+      "一下"
+    ],
+    "source": "APPVOC-hsk2-071-ex1-zh_to_vi",
+    "options": [
+      "Hãy qua đây một chút.",
+      "Tôi có một căn phòng.",
+      "Đừng hút thuốc ở đây.",
+      "Vui lòng lên đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-aadd40b2c4da2688",
+    "han": "我们回家过年。",
+    "vi": "Chúng tôi về nhà ăn Tết.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们回家 ____ 。",
+      "answer": "过年"
+    },
+    "tokens": [
+      "我们",
+      "回家",
+      "过年"
+    ],
+    "source": "APPVOC-hsk2-072-ex1-zh_to_vi",
+    "options": [
+      "Nhà tôi rất xa trường.",
+      "Chúng tôi về nhà ăn Tết.",
+      "Chúng tôi ở khách sạn này.",
+      "Tôi đang ăn cơm ở nhà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c2b89694e6330d10",
+    "han": "我还有两本书。",
+    "vi": "Tôi còn hai quyển sách.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 有两本书。",
+      "answer": "还"
+    },
+    "tokens": [
+      "我",
+      "还",
+      "有",
+      "两本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-073-ex2-zh_to_vi",
+    "options": [
+      "Tôi đã mua hai vé.",
+      "Tôi còn hai quyển sách.",
+      "Cho tôi hai cốc trà.",
+      "Tôi rất thích quyển sách này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3c6a2db1984f4f38",
+    "han": "时间过得很快，一年又过去了。",
+    "vi": "Thời gian trôi rất nhanh, một năm nữa đã qua.",
+    "pinyin": "",
+    "fill": {
+      "question": "时间过得很快，一年又 ____ 了。",
+      "answer": "过去"
+    },
+    "tokens": [
+      "时间",
+      "过",
+      "得",
+      "很",
+      "快",
+      "一年",
+      "又",
+      "过去",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-074-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy đưa cho giáo viên một quyển sách.",
+      "Thời gian trôi rất nhanh, một năm nữa đã qua.",
+      "Một trăm linh năm cộng hai bằng một trăm linh bảy.",
+      "Anh ấy tốt nghiệp đại học năm ngoái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-2aa971566bf21a7f",
+    "han": "她有两个孩子。",
+    "vi": "Cô ấy có hai người con.",
+    "pinyin": "",
+    "fill": {
+      "question": "她有两个 ____ 。",
+      "answer": "孩子"
+    },
+    "tokens": [
+      "她",
+      "有",
+      "两个",
+      "孩子"
+    ],
+    "source": "APPVOC-hsk2-075-ex2-zh_to_vi",
+    "options": [
+      "Cô ấy có hai người con.",
+      "Cô ấy thích túi màu đen.",
+      "Cô ấy thích hát từ nhỏ.",
+      "Cô ấy thích hoa màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e471649a50227595",
+    "han": "你喝茶还是咖啡？",
+    "vi": "Bạn uống trà hay cà phê?",
+    "pinyin": "",
+    "fill": {
+      "question": "你喝茶 ____ 咖啡？",
+      "answer": "还是"
+    },
+    "tokens": [
+      "你",
+      "喝",
+      "茶",
+      "还是",
+      "咖啡"
+    ],
+    "source": "APPVOC-hsk2-076-ex1-zh_to_vi",
+    "options": [
+      "Bạn uống thuốc chưa?",
+      "Bạn muốn uống trà sữa không?",
+      "Bạn uống trà hay cà phê?",
+      "Sở thích của bạn là gì?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-268bd8dc279026e4",
+    "han": "这个包子真好吃。",
+    "vi": "Chiếc bánh bao này ngon thật.",
+    "pinyin": "",
+    "fill": {
+      "question": "这个包子真 ____ 。",
+      "answer": "好吃"
+    },
+    "tokens": [
+      "这个",
+      "包子",
+      "真",
+      "好吃"
+    ],
+    "source": "APPVOC-hsk2-077-ex2-zh_to_vi",
+    "options": [
+      "Chiếc xe này rất nhanh.",
+      "Chiếc bánh bao này ngon thật.",
+      "Chiếc giường này rất thoải mái.",
+      "Món này ngon thật."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ecfc7c2f4625adb5",
+    "han": "我的头发很黑。",
+    "vi": "Tóc tôi rất đen.",
+    "pinyin": "",
+    "fill": {
+      "question": "我的头发很 ____ 。",
+      "answer": "黑"
+    },
+    "tokens": [
+      "我",
+      "的",
+      "头发",
+      "很",
+      "黑"
+    ],
+    "source": "APPVOC-hsk2-078-ex1-zh_to_vi",
+    "options": [
+      "Tóc tôi rất đen.",
+      "Tôi thích ăn cá.",
+      "Tôi rất đau đầu.",
+      "Anh ấy rất cao."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-63c328800d0258ac",
+    "han": "她喜欢黑色的包。",
+    "vi": "Cô ấy thích túi màu đen.",
+    "pinyin": "",
+    "fill": {
+      "question": "她喜欢 ____ 的包。",
+      "answer": "黑色"
+    },
+    "tokens": [
+      "她",
+      "喜欢",
+      "黑色",
+      "的",
+      "包"
+    ],
+    "source": "APPVOC-hsk2-079-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy thích hoa màu đỏ.",
+      "Cô ấy vui vẻ mỉm cười.",
+      "Cô ấy dạy tôi tiếng Trung.",
+      "Cô ấy thích túi màu đen."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-659b14aa4f1ea420",
+    "han": "苹果很红。",
+    "vi": "Quả táo rất đỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "苹果很 ____ 。",
+      "answer": "红"
+    },
+    "tokens": [
+      "苹果",
+      "很",
+      "红"
+    ],
+    "source": "APPVOC-hsk2-080-ex1-zh_to_vi",
+    "options": [
+      "Quả táo rất đỏ.",
+      "Vé máy bay rất đắt.",
+      "Đáp án này sai.",
+      "Tôi rất đau đầu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ae843de00dadb62f",
+    "han": "我想喝红茶。",
+    "vi": "Tôi muốn uống hồng trà.",
+    "pinyin": "",
+    "fill": {
+      "question": "我想喝 ____ 。",
+      "answer": "红茶"
+    },
+    "tokens": [
+      "我",
+      "想",
+      "喝",
+      "红茶"
+    ],
+    "source": "APPVOC-hsk2-081-ex1-zh_to_vi",
+    "options": [
+      "Tôi muốn uống hồng trà.",
+      "Cho tôi hai cốc trà.",
+      "Tôi đã mua một gói trà.",
+      "Tôi thích uống trà nhất."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-992a57d3329a49b0",
+    "han": "我买了红色的鞋。",
+    "vi": "Tôi đã mua giày màu đỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了 ____ 的鞋。",
+      "answer": "红色"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "红色",
+      "的",
+      "鞋"
+    ],
+    "source": "APPVOC-hsk2-082-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua vở mới.",
+      "Tôi đã mua giày màu đỏ.",
+      "Tôi đã mua hai vé máy bay.",
+      "Tôi đã mua sách trên mạng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-dd5c6b5a12d51d27",
+    "han": "他坐在我后面。",
+    "vi": "Anh ấy ngồi phía sau tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "他坐在我 ____ 。",
+      "answer": "后面"
+    },
+    "tokens": [
+      "他",
+      "坐",
+      "在",
+      "我",
+      "后面"
+    ],
+    "source": "APPVOC-hsk2-083-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy ngồi phía sau tôi.",
+      "Anh ấy đã vào phòng học.",
+      "Anh ấy đối xử với tôi rất tốt.",
+      "Tôi đi cùng anh ấy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f567a7df951bbf1c",
+    "han": "墙上有一幅画。",
+    "vi": "Trên tường có một bức tranh.",
+    "pinyin": "",
+    "fill": {
+      "question": "墙上有一幅 ____ 。",
+      "answer": "画"
+    },
+    "tokens": [
+      "墙上",
+      "有",
+      "一",
+      "幅",
+      "画"
+    ],
+    "source": "APPVOC-hsk2-084-ex1-zh_to_vi",
+    "options": [
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Bức tường này màu trắng.",
+      "Lớp chúng tôi có mười nữ sinh.",
+      "Trên tường có một bức tranh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5deb2379d5a9f97b",
+    "han": "我花了一百元。",
+    "vi": "Tôi đã tiêu một trăm tệ.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 了一百元。",
+      "answer": "花"
+    },
+    "tokens": [
+      "我",
+      "花",
+      "了",
+      "一百",
+      "元"
+    ],
+    "source": "APPVOC-hsk2-085-ex1-zh_to_vi",
+    "options": [
+      "Hãy đợi tôi một lát.",
+      "Tôi đã tiêu một trăm tệ.",
+      "Tôi đã mua hai vé máy bay.",
+      "Tôi đã mua một gói trà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-24c864673e538ed8",
+    "han": "她喜欢红色的花。",
+    "vi": "Cô ấy thích hoa màu đỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "她喜欢红色的 ____ 。",
+      "answer": "花"
+    },
+    "tokens": [
+      "她",
+      "喜欢",
+      "红色",
+      "的",
+      "花"
+    ],
+    "source": "APPVOC-hsk2-086-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy thích túi màu đen.",
+      "Cô ấy thích hoa màu đỏ.",
+      "Cô ấy rất thích nhảy múa.",
+      "Tôi thích xe màu trắng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e8a2d56d18c87455",
+    "han": "我的手机坏了。",
+    "vi": "Điện thoại của tôi hỏng rồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我的手机 ____ 了。",
+      "answer": "坏"
+    },
+    "tokens": [
+      "我",
+      "的",
+      "手机",
+      "坏",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-087-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng ghi họ tên của bạn.",
+      "Tôi tặng bạn một cuốn sách.",
+      "Mùa hè tôi thích ăn dưa hấu.",
+      "Điện thoại của tôi hỏng rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0dead97752a13c32",
+    "han": "你什么时候回来？",
+    "vi": "Khi nào bạn quay về?",
+    "pinyin": "",
+    "fill": {
+      "question": "你什么时候 ____ ？",
+      "answer": "回来"
+    },
+    "tokens": [
+      "你",
+      "什么",
+      "时候",
+      "回来"
+    ],
+    "source": "APPVOC-hsk2-088-ex1-zh_to_vi",
+    "options": [
+      "Bạn có nhớ tôi không?",
+      "Bạn uống thuốc chưa?",
+      "Khi nào bạn về đến nhà?",
+      "Khi nào bạn quay về?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6c9357ab2451e35b",
+    "han": "我明天回去。",
+    "vi": "Ngày mai tôi quay về.",
+    "pinyin": "",
+    "fill": {
+      "question": "我明天 ____ 。",
+      "answer": "回去"
+    },
+    "tokens": [
+      "我",
+      "明天",
+      "回去"
+    ],
+    "source": "APPVOC-hsk2-089-ex1-zh_to_vi",
+    "options": [
+      "Tôi hy vọng ngày mai không mưa.",
+      "Tôi uống cà phê mỗi ngày.",
+      "Tôi chạy bộ mỗi sáng.",
+      "Ngày mai tôi quay về."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4f12eafb794abcad",
+    "han": "火车站离这里不远。",
+    "vi": "Ga tàu hỏa không xa đây.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 离这里不远。",
+      "answer": "火车站"
+    },
+    "tokens": [
+      "火车站",
+      "离",
+      "这里",
+      "不远"
+    ],
+    "source": "APPVOC-hsk2-090-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng lên đây một chút.",
+      "Đừng hút thuốc ở đây.",
+      "Tôi đi tàu điện ngầm đi làm.",
+      "Ga tàu hỏa không xa đây."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-121bad6a56d21ab7",
+    "han": "这件事很重要。",
+    "vi": "Việc này rất quan trọng.",
+    "pinyin": "",
+    "fill": {
+      "question": "这 ____ 事很重要。",
+      "answer": "件"
+    },
+    "tokens": [
+      "这",
+      "件",
+      "事",
+      "很",
+      "重要"
+    ],
+    "source": "APPVOC-hsk2-091-ex2-zh_to_vi",
+    "options": [
+      "Con đường này rất dài.",
+      "Bộ phim này rất nhàm chán.",
+      "Chiếc xe này rất nhanh.",
+      "Việc này rất quan trọng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-85e4a36071c54f92",
+    "han": "我有一间房。",
+    "vi": "Tôi có một căn phòng.",
+    "pinyin": "",
+    "fill": {
+      "question": "我有一 ____ 房。",
+      "answer": "间"
+    },
+    "tokens": [
+      "我",
+      "有",
+      "一",
+      "间",
+      "房"
+    ],
+    "source": "APPVOC-hsk2-092-ex1-zh_to_vi",
+    "options": [
+      "Tôi có một căn phòng.",
+      "Tôi có một câu hỏi.",
+      "Trên cây có một con chim.",
+      "Hãy qua đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0b163a8acfbc82c6",
+    "han": "她教我汉语。",
+    "vi": "Cô ấy dạy tôi tiếng Trung.",
+    "pinyin": "",
+    "fill": {
+      "question": "她 ____ 我汉语。",
+      "answer": "教"
+    },
+    "tokens": [
+      "她",
+      "教",
+      "我",
+      "汉语"
+    ],
+    "source": "APPVOC-hsk2-093-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy thích túi màu đen.",
+      "Cô ấy thích hát từ nhỏ.",
+      "Cô ấy dạy tôi tiếng Trung.",
+      "Cô ấy thích hoa màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fd8f8cad6d59e424",
+    "han": "学生都在教室里。",
+    "vi": "Học sinh đều ở trong phòng học.",
+    "pinyin": "",
+    "fill": {
+      "question": "学生都在 ____ 里。",
+      "answer": "教室"
+    },
+    "tokens": [
+      "学生",
+      "都",
+      "在",
+      "教室",
+      "里"
+    ],
+    "source": "APPVOC-hsk2-094-ex1-zh_to_vi",
+    "options": [
+      "Em trai đang học trong phòng.",
+      "Trong phòng có hai chiếc giường.",
+      "Anh ấy đọc sách trong phòng.",
+      "Học sinh đều ở trong phòng học."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-cf96a44a21c320f0",
+    "han": "我在机场等你。",
+    "vi": "Tôi đợi bạn ở sân bay.",
+    "pinyin": "",
+    "fill": {
+      "question": "我在 ____ 等你。",
+      "answer": "机场"
+    },
+    "tokens": [
+      "我",
+      "在",
+      "机场",
+      "等",
+      "你"
+    ],
+    "source": "APPVOC-hsk2-095-ex1-zh_to_vi",
+    "options": [
+      "Tôi đợi bạn ở sân bay.",
+      "Hãy cho tôi biết tên bạn.",
+      "Tôi sống ở tầng năm.",
+      "Hãy đợi tôi một lát."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-52d39ebdaf3050b4",
+    "han": "请买十个鸡蛋。",
+    "vi": "Hãy mua mười quả trứng gà.",
+    "pinyin": "",
+    "fill": {
+      "question": "请买十个 ____ 。",
+      "answer": "鸡蛋"
+    },
+    "tokens": [
+      "请",
+      "买",
+      "十个",
+      "鸡蛋"
+    ],
+    "source": "APPVOC-hsk2-096-ex2-zh_to_vi",
+    "options": [
+      "Em trai tôi thích đá bóng.",
+      "Anh trai mua sách cho tôi.",
+      "Hãy cẩn thận khi qua đường.",
+      "Hãy mua mười quả trứng gà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4b2321ca5664a5b2",
+    "han": "你记得我吗？",
+    "vi": "Bạn có nhớ tôi không?",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 我吗？",
+      "answer": "记得"
+    },
+    "tokens": [
+      "你",
+      "记得",
+      "我",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-097-ex1-zh_to_vi",
+    "options": [
+      "Tại sao bạn không đến?",
+      "Bạn có nhớ tôi không?",
+      "Bạn uống thuốc chưa?",
+      "Bạn có thể giúp tôi không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e27596da004c8e9c",
+    "han": "我姐姐是老师。",
+    "vi": "Chị gái tôi là giáo viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 是老师。",
+      "answer": "姐姐"
+    },
+    "tokens": [
+      "我",
+      "姐姐",
+      "是",
+      "老师"
+    ],
+    "source": "APPVOC-hsk2-098-ex1-zh_to_vi",
+    "options": [
+      "Vị này là giáo viên của tôi.",
+      "Công ty có 300 nhân viên.",
+      "Chị gái tôi là giáo viên.",
+      "Hôm nay là sinh nhật tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-dd7969b34e06f4c3",
+    "han": "请介绍一下自己。",
+    "vi": "Hãy giới thiệu bản thân một chút.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 一下自己。",
+      "answer": "介绍"
+    },
+    "tokens": [
+      "请",
+      "介绍",
+      "一下",
+      "自己"
+    ],
+    "source": "APPVOC-hsk2-099-ex1-zh_to_vi",
+    "options": [
+      "Hãy giới thiệu bản thân một chút.",
+      "Vui lòng lên đây một chút.",
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Chiếc xe này giá một trăm nghìn tệ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d11b293bc4a0f1f1",
+    "han": "我家离公司很近。",
+    "vi": "Nhà tôi rất gần công ty.",
+    "pinyin": "",
+    "fill": {
+      "question": "我家离公司很 ____ 。",
+      "answer": "近"
+    },
+    "tokens": [
+      "我",
+      "家",
+      "离",
+      "公司",
+      "很",
+      "近"
+    ],
+    "source": "APPVOC-hsk2-100-ex1-zh_to_vi",
+    "options": [
+      "Tôi đang ăn cơm ở nhà.",
+      "Nhà tôi rất gần công ty.",
+      "Hồi nhỏ tôi rất thích vẽ.",
+      "Hôm nay tôi rất mệt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-918ded9df0110748",
+    "han": "他进了教室。",
+    "vi": "Anh ấy đã vào phòng học.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 了教室。",
+      "answer": "进"
+    },
+    "tokens": [
+      "他",
+      "进",
+      "了",
+      "教室"
+    ],
+    "source": "APPVOC-hsk2-101-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy có vóc dáng cao.",
+      "Anh ấy đã vào phòng học.",
+      "Anh ấy uống sữa mỗi sáng.",
+      "Anh ấy đọc sách trong phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3d75bded166bd724",
+    "han": "我经常去公园。",
+    "vi": "Tôi thường đến công viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 去公园。",
+      "answer": "经常"
+    },
+    "tokens": [
+      "我",
+      "经常",
+      "去",
+      "公园"
+    ],
+    "source": "APPVOC-hsk2-102-ex1-zh_to_vi",
+    "options": [
+      "Tôi thường đến công viên.",
+      "Chị gái tôi là giáo viên.",
+      "Công ty có hai nhân viên mới đến.",
+      "Ngày mai tôi lại đến."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b25b74dd112caa51",
+    "han": "请进来坐。",
+    "vi": "Mời vào ngồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 坐。",
+      "answer": "进来"
+    },
+    "tokens": [
+      "请",
+      "进来",
+      "坐"
+    ],
+    "source": "APPVOC-hsk2-103-ex1-zh_to_vi",
+    "options": [
+      "Mời vào ngồi.",
+      "Tôi biết bơi.",
+      "Tôi thích hát.",
+      "Cửa đang mở."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-de0534eb1216ed29",
+    "han": "你可以进去了。",
+    "vi": "Bạn có thể vào rồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "你可以 ____ 了。",
+      "answer": "进去"
+    },
+    "tokens": [
+      "你",
+      "可以",
+      "进去",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-104-ex1-zh_to_vi",
+    "options": [
+      "Ngày mai có kỳ thi.",
+      "Bạn xuống trước đi.",
+      "Bạn có thể vào rồi.",
+      "Bạn có thể về nhà bây giờ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d4fac33a01a9a625",
+    "han": "我买了两张机票。",
+    "vi": "Tôi đã mua hai vé máy bay.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了两张 ____ 。",
+      "answer": "机票"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "两",
+      "张",
+      "机票"
+    ],
+    "source": "APPVOC-hsk2-105-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua hai vé máy bay.",
+      "Tôi đã mua một chiếc quần.",
+      "Tôi đã mua giày màu đỏ.",
+      "Tôi đã mua một gói trà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d0711e84b1ef30a5",
+    "han": "我马上就来。",
+    "vi": "Tôi sẽ đến ngay.",
+    "pinyin": "",
+    "fill": {
+      "question": "我马上 ____ 来。",
+      "answer": "就"
+    },
+    "tokens": [
+      "我",
+      "马上",
+      "就",
+      "来"
+    ],
+    "source": "APPVOC-hsk2-106-ex1-zh_to_vi",
+    "options": [
+      "Tôi đến từ Hà Nội.",
+      "Tôi tự nấu cơm.",
+      "Tôi thích ăn cá.",
+      "Tôi sẽ đến ngay."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-db438cf29cb54106",
+    "han": "我们住在这家酒店。",
+    "vi": "Chúng tôi ở khách sạn này.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们住在这家 ____ 。",
+      "answer": "酒店"
+    },
+    "tokens": [
+      "我们",
+      "住",
+      "在",
+      "这",
+      "家",
+      "酒店"
+    ],
+    "source": "APPVOC-hsk2-107-ex1-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có mười nữ sinh.",
+      "Tôi không biết con đường này.",
+      "Chúng tôi ở khách sạn này.",
+      "Tôi đang ăn cơm ở nhà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-15a9ced085ed83b9",
+    "han": "你觉得这部电影怎么样？",
+    "vi": "Bạn thấy bộ phim này thế nào?",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 这部电影怎么样？",
+      "answer": "觉得"
+    },
+    "tokens": [
+      "你",
+      "觉得",
+      "这部",
+      "电影",
+      "怎么样"
+    ],
+    "source": "APPVOC-hsk2-108-ex2-zh_to_vi",
+    "options": [
+      "Gần đây sức khỏe bạn thế nào?",
+      "Sao bộ quần áo này đắt thế?",
+      "Bạn thấy bộ phim này thế nào?",
+      "Khi nào bạn về đến nhà?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-09c6c753c77cf93a",
+    "han": "我每天喝咖啡。",
+    "vi": "Tôi uống cà phê mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天喝 ____ 。",
+      "answer": "咖啡"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "喝",
+      "咖啡"
+    ],
+    "source": "APPVOC-hsk2-109-ex1-zh_to_vi",
+    "options": [
+      "Tôi muốn uống hồng trà.",
+      "Anh ấy uống sữa mỗi sáng.",
+      "Tôi thích uống trà xanh.",
+      "Tôi uống cà phê mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f1a5fd04d3f9f9bc",
+    "han": "会议九点开始。",
+    "vi": "Cuộc họp bắt đầu lúc chín giờ.",
+    "pinyin": "",
+    "fill": {
+      "question": "会议九点 ____ 。",
+      "answer": "开始"
+    },
+    "tokens": [
+      "会议",
+      "九点",
+      "开始"
+    ],
+    "source": "APPVOC-hsk2-110-ex1-zh_to_vi",
+    "options": [
+      "Cuộc họp bắt đầu lúc chín giờ.",
+      "Hãy đợi tôi bên ngoài lớp học.",
+      "Chúng ta đến quán ăn dùng bữa.",
+      "Bộ phim sắp bắt đầu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-1ebf428803f5b7d6",
+    "han": "学校下周开学。",
+    "vi": "Trường khai giảng tuần sau.",
+    "pinyin": "",
+    "fill": {
+      "question": "学校下周 ____ 。",
+      "answer": "开学"
+    },
+    "tokens": [
+      "学校",
+      "下周",
+      "开学"
+    ],
+    "source": "APPVOC-hsk2-111-ex1-zh_to_vi",
+    "options": [
+      "Trường cách bến xe hai kilômét.",
+      "Em gái đang học ở trường.",
+      "Trường khai giảng tuần sau.",
+      "Tôi đi xe buýt đến trường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-778f5de5c365cc50",
+    "han": "我明天考汉语。",
+    "vi": "Ngày mai tôi thi tiếng Trung.",
+    "pinyin": "",
+    "fill": {
+      "question": "我明天 ____ 汉语。",
+      "answer": "考"
+    },
+    "tokens": [
+      "我",
+      "明天",
+      "考",
+      "汉语"
+    ],
+    "source": "APPVOC-hsk2-112-ex1-zh_to_vi",
+    "options": [
+      "Chúng ta cùng học tiếng Trung nhé.",
+      "Ngày mai tôi thi tiếng Trung.",
+      "Tôi tập thể dục mỗi ngày.",
+      "Cô ấy dạy tôi tiếng Trung."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-dccf86ee4f7c18fe",
+    "han": "明天有考试。",
+    "vi": "Ngày mai có kỳ thi.",
+    "pinyin": "",
+    "fill": {
+      "question": "明天有 ____ 。",
+      "answer": "考试"
+    },
+    "tokens": [
+      "明天",
+      "有",
+      "考试"
+    ],
+    "source": "APPVOC-hsk2-113-ex1-zh_to_vi",
+    "options": [
+      "Ngày mai tôi quay về.",
+      "Tối nay có phim.",
+      "Trong túi có tiền.",
+      "Ngày mai có kỳ thi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-56fd23b10d784ea9",
+    "han": "这节课很有意思。",
+    "vi": "Tiết học này rất thú vị.",
+    "pinyin": "",
+    "fill": {
+      "question": "这节 ____ 很有意思。",
+      "answer": "课"
+    },
+    "tokens": [
+      "这节",
+      "课",
+      "很",
+      "有意思"
+    ],
+    "source": "APPVOC-hsk2-114-ex2-zh_to_vi",
+    "options": [
+      "Cuốn sách này rất thú vị.",
+      "Chiếc quần này rất dài.",
+      "Tiết học này rất thú vị.",
+      "Chiếc xe này rất nhanh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-43aa8457a6f7f690",
+    "han": "明天可能下雨。",
+    "vi": "Ngày mai có thể mưa.",
+    "pinyin": "",
+    "fill": {
+      "question": "明天 ____ 下雨。",
+      "answer": "可能"
+    },
+    "tokens": [
+      "明天",
+      "可能",
+      "下雨"
+    ],
+    "source": "APPVOC-hsk2-115-ex1-zh_to_vi",
+    "options": [
+      "Tôi có một căn phòng.",
+      "Ngày mai tôi quay về.",
+      "Ngày mai có thể mưa.",
+      "Ngày mai có kỳ thi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c4167f6758f6fd22",
+    "han": "你可以现在回家。",
+    "vi": "Bạn có thể về nhà bây giờ.",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 现在回家。",
+      "answer": "可以"
+    },
+    "tokens": [
+      "你",
+      "可以",
+      "现在",
+      "回家"
+    ],
+    "source": "APPVOC-hsk2-116-ex2-zh_to_vi",
+    "options": [
+      "Trên cây có một con chim.",
+      "Công ty có 300 nhân viên.",
+      "Nhà thuốc ở cạnh bệnh viện.",
+      "Bạn có thể về nhà bây giờ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-cd6ec69ad91c0654",
+    "han": "这辆车很快。",
+    "vi": "Chiếc xe này rất nhanh.",
+    "pinyin": "",
+    "fill": {
+      "question": "这辆车很 ____ 。",
+      "answer": "快"
+    },
+    "tokens": [
+      "这",
+      "辆",
+      "车",
+      "很",
+      "快"
+    ],
+    "source": "APPVOC-hsk2-117-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy chạy rất nhanh.",
+      "Tiết học này rất thú vị.",
+      "Chiếc xe này rất nhanh.",
+      "Con đường này rất dài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-90c45c81e0fd9207",
+    "han": "祝你生日快乐！",
+    "vi": "Chúc bạn sinh nhật vui vẻ!",
+    "pinyin": "",
+    "fill": {
+      "question": "祝你生日 ____ ！",
+      "answer": "快乐"
+    },
+    "tokens": [
+      "祝",
+      "你",
+      "生日",
+      "快乐"
+    ],
+    "source": "APPVOC-hsk2-118-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng ghi họ tên của bạn.",
+      "Cảm ơn bạn đã đến giúp đỡ.",
+      "Chúc bạn sinh nhật vui vẻ!",
+      "Bạn có thể về nhà bây giờ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c6c0b6f88f2c4e2d",
+    "han": "电影快要开始了。",
+    "vi": "Bộ phim sắp bắt đầu.",
+    "pinyin": "",
+    "fill": {
+      "question": "电影 ____ 开始了。",
+      "answer": "快要"
+    },
+    "tokens": [
+      "电影",
+      "快要",
+      "开始",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-119-ex1-zh_to_vi",
+    "options": [
+      "Hôm nay tôi rất mệt.",
+      "Đầu tôi hơi đau.",
+      "Quán ăn này khá tốt.",
+      "Bộ phim sắp bắt đầu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9390301dc3f4badd",
+    "han": "这条裤子很长。",
+    "vi": "Chiếc quần này rất dài.",
+    "pinyin": "",
+    "fill": {
+      "question": "这条 ____ 很长。",
+      "answer": "裤子"
+    },
+    "tokens": [
+      "这",
+      "条",
+      "裤子",
+      "很",
+      "长"
+    ],
+    "source": "APPVOC-hsk2-120-ex1-zh_to_vi",
+    "options": [
+      "Cuốn sách này rất thú vị.",
+      "Việc này rất quan trọng.",
+      "Chiếc xe này rất nhanh.",
+      "Chiếc quần này rất dài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5b7c1378862fdb85",
+    "han": "我喜欢篮球。",
+    "vi": "Tôi thích bóng rổ.",
+    "pinyin": "",
+    "fill": {
+      "question": "我喜欢 ____ 。",
+      "answer": "篮球"
+    },
+    "tokens": [
+      "我",
+      "喜欢",
+      "篮球"
+    ],
+    "source": "APPVOC-hsk2-121-ex1-zh_to_vi",
+    "options": [
+      "Tôi đến từ Hà Nội.",
+      "Tôi rất thích bóng đá.",
+      "Tôi thích bóng rổ.",
+      "Tôi đã mua vở mới."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0f1cdf00f2efa66b",
+    "han": "我今天很累。",
+    "vi": "Hôm nay tôi rất mệt.",
+    "pinyin": "",
+    "fill": {
+      "question": "我今天很 ____ 。",
+      "answer": "累"
+    },
+    "tokens": [
+      "我",
+      "今天",
+      "很",
+      "累"
+    ],
+    "source": "APPVOC-hsk2-122-ex1-zh_to_vi",
+    "options": [
+      "Cho tôi hai cốc trà.",
+      "Tóc tôi rất đen.",
+      "Hãy đợi tôi một lát.",
+      "Hôm nay tôi rất mệt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7736e7fbe2dd045e",
+    "han": "学校离车站有两公里。",
+    "vi": "Trường cách bến xe hai kilômét.",
+    "pinyin": "",
+    "fill": {
+      "question": "学校 ____ 车站有两公里。",
+      "answer": "离"
+    },
+    "tokens": [
+      "学校",
+      "离",
+      "车站",
+      "有",
+      "两",
+      "公里"
+    ],
+    "source": "APPVOC-hsk2-123-ex2-zh_to_vi",
+    "options": [
+      "Trường cách bến xe hai kilômét.",
+      "Đôi khi tôi đi xe buýt đi làm.",
+      "Trước cổng công ty có một chiếc xe.",
+      "Trường khai giảng tuần sau."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a34f45f018be6e14",
+    "han": "请给我两杯茶。",
+    "vi": "Cho tôi hai cốc trà.",
+    "pinyin": "",
+    "fill": {
+      "question": "请给我 ____ 杯茶。",
+      "answer": "两"
+    },
+    "tokens": [
+      "请",
+      "给",
+      "我",
+      "两",
+      "杯",
+      "茶"
+    ],
+    "source": "APPVOC-hsk2-124-ex2-zh_to_vi",
+    "options": [
+      "Cho tôi hai cốc trà.",
+      "Tôi thích uống trà xanh.",
+      "Tôi muốn uống hồng trà.",
+      "Tôi sống ở tầng năm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-67ed5126279920bb",
+    "han": "包里面有钱。",
+    "vi": "Trong túi có tiền.",
+    "pinyin": "",
+    "fill": {
+      "question": "包 ____ 有钱。",
+      "answer": "里面"
+    },
+    "tokens": [
+      "包",
+      "里面",
+      "有",
+      "钱"
+    ],
+    "source": "APPVOC-hsk2-125-ex1-zh_to_vi",
+    "options": [
+      "Ngày mai có thể mưa.",
+      "Trong túi có tiền.",
+      "Bạn có thể vào rồi.",
+      "Ngày mai có kỳ thi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0ba6910206636bc7",
+    "han": "一百零五加二等于一百零七。",
+    "vi": "Một trăm linh năm cộng hai bằng một trăm linh bảy.",
+    "pinyin": "",
+    "fill": {
+      "question": "一百零五加二 ____ 一百零七。",
+      "answer": "等于"
+    },
+    "tokens": [
+      "一百",
+      "零",
+      "五",
+      "加",
+      "二",
+      "等于",
+      "一百",
+      "零",
+      "七"
+    ],
+    "source": "APPVOC-hsk2-126-ex2-zh_to_vi",
+    "options": [
+      "Bà nội tôi năm nay bảy mươi tuổi.",
+      "Anh ấy đang cầm một cuốn sách trong tay.",
+      "Một trăm linh năm cộng hai bằng một trăm linh bảy.",
+      "Anh ấy đưa cho giáo viên một quyển sách."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e6502e708aa84d55",
+    "han": "我住在五楼。",
+    "vi": "Tôi sống ở tầng năm.",
+    "pinyin": "",
+    "fill": {
+      "question": "我住在五 ____ 。",
+      "answer": "楼"
+    },
+    "tokens": [
+      "我",
+      "住",
+      "在",
+      "五",
+      "楼"
+    ],
+    "source": "APPVOC-hsk2-127-ex1-zh_to_vi",
+    "options": [
+      "Tôi sống ở tầng năm.",
+      "Tôi đợi bạn ở cửa.",
+      "Hôm nay tôi rất mệt.",
+      "Tôi đang ăn cơm ở nhà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b40288145e28a89f",
+    "han": "我不认识这条路。",
+    "vi": "Tôi không biết con đường này.",
+    "pinyin": "",
+    "fill": {
+      "question": "我不认识这条 ____ 。",
+      "answer": "路"
+    },
+    "tokens": [
+      "我",
+      "不",
+      "认识",
+      "这",
+      "条",
+      "路"
+    ],
+    "source": "APPVOC-hsk2-128-ex2-zh_to_vi",
+    "options": [
+      "Tôi hy vọng ngày mai không mưa.",
+      "Tôi không biết con đường này.",
+      "Vị này là giáo viên của tôi.",
+      "Tôi rất thích quyển sách này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7d9f52c67134c47e",
+    "han": "我喜欢喝绿茶。",
+    "vi": "Tôi thích uống trà xanh.",
+    "pinyin": "",
+    "fill": {
+      "question": "我喜欢喝 ____ 。",
+      "answer": "绿茶"
+    },
+    "tokens": [
+      "我",
+      "喜欢",
+      "喝",
+      "绿茶"
+    ],
+    "source": "APPVOC-hsk2-129-ex1-zh_to_vi",
+    "options": [
+      "Cho tôi hai cốc trà.",
+      "Tôi thích uống trà xanh.",
+      "Tôi đã mua một gói trà.",
+      "Tôi muốn uống hồng trà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9014dce3046fcc1a",
+    "han": "她明年大学毕业。",
+    "vi": "Năm sau cô ấy tốt nghiệp đại học.",
+    "pinyin": "",
+    "fill": {
+      "question": "她 ____ 大学毕业。",
+      "answer": "明年"
+    },
+    "tokens": [
+      "她",
+      "明年",
+      "大学",
+      "毕业"
+    ],
+    "source": "APPVOC-hsk2-130-ex2-zh_to_vi",
+    "options": [
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Anh ấy đối xử với tôi rất tốt.",
+      "Năm sau cô ấy tốt nghiệp đại học.",
+      "Cô ấy dạy tôi tiếng Trung."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-61cfc116eb547b79",
+    "han": "我在路上了。",
+    "vi": "Tôi đang trên đường rồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我在 ____ 了。",
+      "answer": "路上"
+    },
+    "tokens": [
+      "我",
+      "在",
+      "路上",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-131-ex1-zh_to_vi",
+    "options": [
+      "Tôi đang chuẩn bị thi.",
+      "Tôi đang trên đường rồi.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Em trai tôi đang học cấp ba."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a5799f609f64a02d",
+    "han": "我们想去中国旅游。",
+    "vi": "Chúng tôi muốn đi du lịch Trung Quốc.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们想去中国 ____ 。",
+      "answer": "旅游"
+    },
+    "tokens": [
+      "我们",
+      "想",
+      "去",
+      "中国",
+      "旅游"
+    ],
+    "source": "APPVOC-hsk2-132-ex1-zh_to_vi",
+    "options": [
+      "Tôi muốn đi nhưng không có thời gian.",
+      "Chúng tôi muốn đi du lịch Trung Quốc.",
+      "Tôi đã từng đến Trung Quốc.",
+      "Lớp chúng tôi có năm giáo viên nam."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5c7c0ee9040a2b4d",
+    "han": "他想卖旧手机。",
+    "vi": "Anh ấy muốn bán điện thoại cũ.",
+    "pinyin": "",
+    "fill": {
+      "question": "他想 ____ 旧手机。",
+      "answer": "卖"
+    },
+    "tokens": [
+      "他",
+      "想",
+      "卖",
+      "旧",
+      "手机"
+    ],
+    "source": "APPVOC-hsk2-133-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy muốn bán điện thoại cũ.",
+      "Anh ấy bơi một lát dưới sông.",
+      "Anh ấy ngồi phía sau tôi.",
+      "Anh ấy đọc sách trong phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0ecc79db47df9563",
+    "han": "请说慢一点儿。",
+    "vi": "Vui lòng nói chậm hơn một chút.",
+    "pinyin": "",
+    "fill": {
+      "question": "请说 ____ 一点儿。",
+      "answer": "慢"
+    },
+    "tokens": [
+      "请",
+      "说",
+      "慢",
+      "一点儿"
+    ],
+    "source": "APPVOC-hsk2-134-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng viết bằng bút chì.",
+      "Bạn vui lòng ra đây một chút.",
+      "Vui lòng nói chậm hơn một chút.",
+      "Vui lòng lên đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a1f8584149c921c3",
+    "han": "爸爸工作很忙。",
+    "vi": "Bố rất bận công việc.",
+    "pinyin": "",
+    "fill": {
+      "question": "爸爸工作很 ____ 。",
+      "answer": "忙"
+    },
+    "tokens": [
+      "爸爸",
+      "工作",
+      "很",
+      "忙"
+    ],
+    "source": "APPVOC-hsk2-135-ex2-zh_to_vi",
+    "options": [
+      "Hôm nay tôi rất mệt.",
+      "Bố rất bận công việc.",
+      "Tôi rất thích bóng đá.",
+      "Con đường này rất dài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-631fae456a1b5227",
+    "han": "我每天都学习。",
+    "vi": "Tôi học mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 天都学习。",
+      "answer": "每"
+    },
+    "tokens": [
+      "我",
+      "每",
+      "天",
+      "都",
+      "学习"
+    ],
+    "source": "APPVOC-hsk2-136-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã ăn cơm rồi.",
+      "Ngày mai tôi lại đến.",
+      "Tôi học mỗi ngày.",
+      "Tôi đã mua hai vé."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fa436810fa9f2938",
+    "han": "这部电影很没意思。",
+    "vi": "Bộ phim này rất nhàm chán.",
+    "pinyin": "",
+    "fill": {
+      "question": "这部电影很 ____ 。",
+      "answer": "没意思"
+    },
+    "tokens": [
+      "这",
+      "部",
+      "电影",
+      "很",
+      "没意思"
+    ],
+    "source": "APPVOC-hsk2-137-ex1-zh_to_vi",
+    "options": [
+      "Chúng tôi ở khách sạn này.",
+      "Bộ phim này rất nhàm chán.",
+      "Tiết học này rất thú vị.",
+      "Cô ấy rất thích nhảy múa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3a7e0073725637c4",
+    "han": "妹妹在学校学习。",
+    "vi": "Em gái đang học ở trường.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 在学校学习。",
+      "answer": "妹妹"
+    },
+    "tokens": [
+      "妹妹",
+      "在",
+      "学校",
+      "学习"
+    ],
+    "source": "APPVOC-hsk2-138-ex2-zh_to_vi",
+    "options": [
+      "Tôi đang trên đường rồi.",
+      "Tôi đi xe buýt đến trường.",
+      "Em gái đang học ở trường.",
+      "Cậu bé kia là em trai tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ff21a3cf578851bd",
+    "han": "门是开着的。",
+    "vi": "Cửa đang mở.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 是开着的。",
+      "answer": "门"
+    },
+    "tokens": [
+      "门",
+      "是",
+      "开",
+      "着",
+      "的"
+    ],
+    "source": "APPVOC-hsk2-139-ex2-zh_to_vi",
+    "options": [
+      "Cửa đang mở.",
+      "Hãy mở cửa sổ.",
+      "Mời vào ngồi.",
+      "Họ đang họp."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5469d1eb6e9ce14b",
+    "han": "公司门口有一辆车。",
+    "vi": "Trước cổng công ty có một chiếc xe.",
+    "pinyin": "",
+    "fill": {
+      "question": "公司 ____ 有一辆车。",
+      "answer": "门口"
+    },
+    "tokens": [
+      "公司",
+      "门口",
+      "有",
+      "一",
+      "辆",
+      "车"
+    ],
+    "source": "APPVOC-hsk2-140-ex2-zh_to_vi",
+    "options": [
+      "Chiếc xe này giá một trăm nghìn tệ.",
+      "Trước cổng công ty có một chiếc xe.",
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Tôi có một chuyện muốn nói với bạn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8db62f4067dd9b6d",
+    "han": "门票多少钱？",
+    "vi": "Vé vào cửa bao nhiêu tiền?",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 多少钱？",
+      "answer": "门票"
+    },
+    "tokens": [
+      "门票",
+      "多少",
+      "钱"
+    ],
+    "source": "APPVOC-hsk2-141-ex1-zh_to_vi",
+    "options": [
+      "Xin hỏi nhà vệ sinh ở đâu?",
+      "Sao bộ quần áo này đắt thế?",
+      "Bạn có thể giúp tôi không?",
+      "Vé vào cửa bao nhiêu tiền?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-206f3df46fbaa867",
+    "han": "这面墙是白色的。",
+    "vi": "Bức tường này màu trắng.",
+    "pinyin": "",
+    "fill": {
+      "question": "这 ____ 墙是白色的。",
+      "answer": "面"
+    },
+    "tokens": [
+      "这",
+      "面",
+      "墙",
+      "是",
+      "白色",
+      "的"
+    ],
+    "source": "APPVOC-hsk2-142-ex1-zh_to_vi",
+    "options": [
+      "Bức tường này màu trắng.",
+      "Cô ấy thích túi màu đen.",
+      "Quyển sách này còn mới.",
+      "Cuốn sách này rất thú vị."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a39e4affdf68738d",
+    "han": "我中午吃面条。",
+    "vi": "Buổi trưa tôi ăn mì.",
+    "pinyin": "",
+    "fill": {
+      "question": "我中午吃 ____ 。",
+      "answer": "面条"
+    },
+    "tokens": [
+      "我",
+      "中午",
+      "吃",
+      "面条"
+    ],
+    "source": "APPVOC-hsk2-143-ex1-zh_to_vi",
+    "options": [
+      "Buổi trưa tôi ăn mì.",
+      "Tôi đã ăn cơm rồi.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Chúng tôi về nhà ăn Tết."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-da4ce090be5fbf41",
+    "han": "公司来了两名新员工。",
+    "vi": "Công ty có hai nhân viên mới đến.",
+    "pinyin": "",
+    "fill": {
+      "question": "公司来了两 ____ 新员工。",
+      "answer": "名"
+    },
+    "tokens": [
+      "公司",
+      "来",
+      "了",
+      "两",
+      "名",
+      "新",
+      "员工"
+    ],
+    "source": "APPVOC-hsk2-144-ex1-zh_to_vi",
+    "options": [
+      "Công ty có hai nhân viên mới đến.",
+      "Tôi thường đến công viên.",
+      "Lớp chúng tôi có hai mươi học sinh.",
+      "Trong công viên có nhiều trẻ nhỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e652d781ec72bd67",
+    "han": "请拿一杯水给我。",
+    "vi": "Hãy lấy cho tôi một cốc nước.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 一杯水给我。",
+      "answer": "拿"
+    },
+    "tokens": [
+      "请",
+      "拿",
+      "一",
+      "杯",
+      "水",
+      "给",
+      "我"
+    ],
+    "source": "APPVOC-hsk2-145-ex1-zh_to_vi",
+    "options": [
+      "Hãy đợi tôi một lát.",
+      "Hãy giới thiệu bản thân một chút.",
+      "Nhân viên phục vụ, cho tôi nước.",
+      "Hãy lấy cho tôi một cốc nước."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6089a8b4efcf5599",
+    "han": "你想喝奶茶吗？",
+    "vi": "Bạn muốn uống trà sữa không?",
+    "pinyin": "",
+    "fill": {
+      "question": "你想喝 ____ 吗？",
+      "answer": "奶茶"
+    },
+    "tokens": [
+      "你",
+      "想",
+      "喝",
+      "奶茶",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-146-ex1-zh_to_vi",
+    "options": [
+      "Bạn có thể giúp tôi không?",
+      "Bạn biết trường học ở đâu không?",
+      "Bạn muốn uống trà sữa không?",
+      "Bạn uống trà hay cà phê?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b4f38357c5fda09a",
+    "han": "我奶奶今年七十岁。",
+    "vi": "Bà nội tôi năm nay bảy mươi tuổi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 今年七十岁。",
+      "answer": "奶奶"
+    },
+    "tokens": [
+      "我",
+      "奶奶",
+      "今年",
+      "七十",
+      "岁"
+    ],
+    "source": "APPVOC-hsk2-147-ex1-zh_to_vi",
+    "options": [
+      "Bà nội tôi năm nay bảy mươi tuổi.",
+      "Lớp chúng tôi có năm giáo viên nam.",
+      "Năm sau anh ấy muốn ra nước ngoài.",
+      "Tôi muốn xem qua quyển sách này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9ecb78d3abdcb839",
+    "han": "这件衣服怎么那么贵？",
+    "vi": "Sao bộ quần áo này đắt thế?",
+    "pinyin": "",
+    "fill": {
+      "question": "这件衣服怎么 ____ 贵？",
+      "answer": "那么"
+    },
+    "tokens": [
+      "这",
+      "件",
+      "衣服",
+      "怎么",
+      "那么",
+      "贵"
+    ],
+    "source": "APPVOC-hsk2-148-ex1-zh_to_vi",
+    "options": [
+      "Gần đây sức khỏe bạn thế nào?",
+      "Bạn thấy bộ phim này thế nào?",
+      "Sao hôm nay lạnh thế?",
+      "Sao bộ quần áo này đắt thế?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d5185cb8d4337ca7",
+    "han": "我们班有五个男老师。",
+    "vi": "Lớp chúng tôi có năm giáo viên nam.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们班有五个 ____ 老师。",
+      "answer": "男"
+    },
+    "tokens": [
+      "我们",
+      "班",
+      "有",
+      "五个",
+      "男",
+      "老师"
+    ],
+    "source": "APPVOC-hsk2-149-ex2-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có năm giáo viên nam.",
+      "Lớp chúng tôi có hai mươi học sinh.",
+      "Tôi ngồi trước mặt giáo viên.",
+      "Cuối tuần chúng tôi đi công viên chơi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c445386d32626dd6",
+    "han": "那个男孩儿是我弟弟。",
+    "vi": "Cậu bé kia là em trai tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "那个 ____ 是我弟弟。",
+      "answer": "男孩儿"
+    },
+    "tokens": [
+      "那个",
+      "男孩儿",
+      "是",
+      "我",
+      "弟弟"
+    ],
+    "source": "APPVOC-hsk2-150-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua hai vé máy bay.",
+      "Cậu bé kia là em trai tôi.",
+      "Em trai tôi đang học cấp ba.",
+      "Hôm nay là sinh nhật tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-54db6c389899e7ea",
+    "han": "请不要那样说话。",
+    "vi": "Xin đừng nói như thế.",
+    "pinyin": "",
+    "fill": {
+      "question": "请不要 ____ 说话。",
+      "answer": "那样"
+    },
+    "tokens": [
+      "请",
+      "不要",
+      "那样",
+      "说话"
+    ],
+    "source": "APPVOC-hsk2-151-ex1-zh_to_vi",
+    "options": [
+      "Xin đừng nói như thế.",
+      "Xin đừng làm như vậy.",
+      "Vui lòng đừng cử động.",
+      "Đừng hút thuốc ở đây."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a36c308c41f4d129",
+    "han": "树上有一只鸟。",
+    "vi": "Trên cây có một con chim.",
+    "pinyin": "",
+    "fill": {
+      "question": "树上有一只 ____ 。",
+      "answer": "鸟"
+    },
+    "tokens": [
+      "树上",
+      "有",
+      "一",
+      "只",
+      "鸟"
+    ],
+    "source": "APPVOC-hsk2-152-ex1-zh_to_vi",
+    "options": [
+      "Dưới bàn có một quả bóng.",
+      "Trên cây có một con chim.",
+      "Trẻ con thích chơi tuyết.",
+      "Tôi đang trên đường rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-74b150dce5844293",
+    "han": "谢谢您的帮助。",
+    "vi": "Cảm ơn sự giúp đỡ của ông/bà.",
+    "pinyin": "",
+    "fill": {
+      "question": "谢谢 ____ 的帮助。",
+      "answer": "您"
+    },
+    "tokens": [
+      "谢谢",
+      "您",
+      "的",
+      "帮助"
+    ],
+    "source": "APPVOC-hsk2-153-ex3-zh_to_vi",
+    "options": [
+      "Vị này là giáo viên của tôi.",
+      "Cảm ơn sự giúp đỡ của ông/bà.",
+      "Anh ấy bơi một lát dưới sông.",
+      "Vui lòng đi về phía bên trái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f773ee08e425366d",
+    "han": "请给我一杯牛奶。",
+    "vi": "Cho tôi một cốc sữa.",
+    "pinyin": "",
+    "fill": {
+      "question": "请给我一杯 ____ 。",
+      "answer": "牛奶"
+    },
+    "tokens": [
+      "请",
+      "给",
+      "我",
+      "一杯",
+      "牛奶"
+    ],
+    "source": "APPVOC-hsk2-154-ex2-zh_to_vi",
+    "options": [
+      "Tôi đã tiêu một trăm tệ.",
+      "Cho tôi hai cốc trà.",
+      "Cho tôi một cốc sữa.",
+      "Hãy lấy cho tôi một cốc nước."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f43626136018873c",
+    "han": "我们班有十个女学生。",
+    "vi": "Lớp chúng tôi có mười nữ sinh.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们班有十个 ____ 学生。",
+      "answer": "女"
+    },
+    "tokens": [
+      "我们",
+      "班",
+      "有",
+      "十个",
+      "女",
+      "学生"
+    ],
+    "source": "APPVOC-hsk2-155-ex2-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có mười nữ sinh.",
+      "Hãy đợi tôi bên ngoài lớp học.",
+      "Chúng tôi ở khách sạn này.",
+      "Lớp chúng tôi có năm giáo viên nam."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-aca34814287db53f",
+    "han": "那个女孩儿是谁？",
+    "vi": "Cô bé kia là ai?",
+    "pinyin": "",
+    "fill": {
+      "question": "那个 ____ 是谁？",
+      "answer": "女孩儿"
+    },
+    "tokens": [
+      "那个",
+      "女孩儿",
+      "是",
+      "谁"
+    ],
+    "source": "APPVOC-hsk2-156-ex1-zh_to_vi",
+    "options": [
+      "Bạn muốn uống gì?",
+      "Bạn đi làm ở đâu?",
+      "Bạn muốn tìm ai?",
+      "Cô bé kia là ai?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-16819d8d9050bd4c",
+    "han": "请坐在我旁边。",
+    "vi": "Hãy ngồi cạnh tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "请坐在我 ____ 。",
+      "answer": "旁边"
+    },
+    "tokens": [
+      "请",
+      "坐",
+      "在",
+      "我",
+      "旁边"
+    ],
+    "source": "APPVOC-hsk2-157-ex1-zh_to_vi",
+    "options": [
+      "Hãy hỏi giáo viên.",
+      "Tôi thích bóng rổ.",
+      "Hãy ngồi cạnh tôi.",
+      "Hãy đợi tôi một lát."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-baf77c421a63736f",
+    "han": "孩子在外面跑。",
+    "vi": "Đứa trẻ đang chạy bên ngoài.",
+    "pinyin": "",
+    "fill": {
+      "question": "孩子在外面 ____ 。",
+      "answer": "跑"
+    },
+    "tokens": [
+      "孩子",
+      "在",
+      "外面",
+      "跑"
+    ],
+    "source": "APPVOC-hsk2-158-ex1-zh_to_vi",
+    "options": [
+      "Em trai tôi đang học cấp ba.",
+      "Đứa trẻ đang chạy bên ngoài.",
+      "Em trai đang học trong phòng.",
+      "Bên ngoài đang mưa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-04faba4740214023",
+    "han": "我每天早上跑步。",
+    "vi": "Tôi chạy bộ mỗi sáng.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天早上 ____ 。",
+      "answer": "跑步"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "早上",
+      "跑步"
+    ],
+    "source": "APPVOC-hsk2-159-ex1-zh_to_vi",
+    "options": [
+      "Tôi học mỗi ngày.",
+      "Tôi chạy bộ mỗi sáng.",
+      "Tôi uống cà phê mỗi ngày.",
+      "Tôi tập thể dục mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c65b79580b1bbd5f",
+    "han": "这家店的水果比较便宜。",
+    "vi": "Trái cây ở cửa hàng này khá rẻ.",
+    "pinyin": "",
+    "fill": {
+      "question": "这家店的水果比较 ____ 。",
+      "answer": "便宜"
+    },
+    "tokens": [
+      "这家",
+      "店",
+      "的",
+      "水果",
+      "比较",
+      "便宜"
+    ],
+    "source": "APPVOC-hsk2-160-ex2-zh_to_vi",
+    "options": [
+      "Chúng tôi ở khách sạn này.",
+      "Học sinh đều ở trong phòng học.",
+      "Trái cây ở cửa hàng này khá rẻ.",
+      "Chiếc giường này rất thoải mái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7ca5c44b27e235b0",
+    "han": "我买了两张票。",
+    "vi": "Tôi đã mua hai vé.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了两张 ____ 。",
+      "answer": "票"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "两",
+      "张",
+      "票"
+    ],
+    "source": "APPVOC-hsk2-161-ex1-zh_to_vi",
+    "options": [
+      "Tôi đến từ Hà Nội.",
+      "Tôi đã nghe hiểu.",
+      "Tôi đã mua hai vé.",
+      "Tôi đã mua giày màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3deb315dd57f0268",
+    "han": "这台电脑三千元。",
+    "vi": "Máy tính này giá ba nghìn tệ.",
+    "pinyin": "",
+    "fill": {
+      "question": "这台电脑三 ____ 元。",
+      "answer": "千"
+    },
+    "tokens": [
+      "这",
+      "台",
+      "电脑",
+      "三",
+      "千",
+      "元"
+    ],
+    "source": "APPVOC-hsk2-162-ex1-zh_to_vi",
+    "options": [
+      "Chiếc xe này giá một trăm nghìn tệ.",
+      "Chiếc giường này rất thoải mái.",
+      "Máy tính này giá ba nghìn tệ.",
+      "Trái cây ở cửa hàng này khá rẻ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-355443ff2e281a02",
+    "han": "请用铅笔写。",
+    "vi": "Vui lòng viết bằng bút chì.",
+    "pinyin": "",
+    "fill": {
+      "question": "请用 ____ 写。",
+      "answer": "铅笔"
+    },
+    "tokens": [
+      "请",
+      "用",
+      "铅笔",
+      "写"
+    ],
+    "source": "APPVOC-hsk2-163-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng đi về phía bên trái.",
+      "Vui lòng nói chậm hơn một chút.",
+      "Vui lòng rửa tay trước.",
+      "Vui lòng viết bằng bút chì."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-55559c4463ba2299",
+    "han": "我坐在老师前面。",
+    "vi": "Tôi ngồi trước mặt giáo viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "我坐在老师 ____ 。",
+      "answer": "前面"
+    },
+    "tokens": [
+      "我",
+      "坐",
+      "在",
+      "老师",
+      "前面"
+    ],
+    "source": "APPVOC-hsk2-164-ex2-zh_to_vi",
+    "options": [
+      "Nhân viên phục vụ, cho tôi nước.",
+      "Ngày mai tôi thi tiếng Trung.",
+      "Tôi ngồi trước mặt giáo viên.",
+      "Chị gái tôi là giáo viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a49577e8e60dc977",
+    "han": "你明天几点起床？",
+    "vi": "Ngày mai bạn thức dậy lúc mấy giờ?",
+    "pinyin": "",
+    "fill": {
+      "question": "你明天几点 ____ ？",
+      "answer": "起床"
+    },
+    "tokens": [
+      "你",
+      "明天",
+      "几点",
+      "起床"
+    ],
+    "source": "APPVOC-hsk2-165-ex3-zh_to_vi",
+    "options": [
+      "Bạn và anh ấy đều họ Lý phải không?",
+      "Bạn biết trường học ở đâu không?",
+      "Ngày mai bạn thức dậy lúc mấy giờ?",
+      "Gần đây sức khỏe bạn thế nào?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e6943af419da82f7",
+    "han": "请站起来。",
+    "vi": "Vui lòng đứng dậy.",
+    "pinyin": "",
+    "fill": {
+      "question": "请站 ____ 。",
+      "answer": "起来"
+    },
+    "tokens": [
+      "请",
+      "站",
+      "起来"
+    ],
+    "source": "APPVOC-hsk2-166-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng đừng cử động.",
+      "Vui lòng đứng dậy.",
+      "Anh ấy đứng thứ nhất.",
+      "Hôm nay trời âm u."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fe483e232cbaf675",
+    "han": "今天是晴天。",
+    "vi": "Hôm nay trời nắng.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 是晴天。",
+      "answer": "今天"
+    },
+    "tokens": [
+      "今天",
+      "是",
+      "晴天"
+    ],
+    "source": "APPVOC-hsk2-167-ex1-zh_to_vi",
+    "options": [
+      "Hôm nay trời âm u.",
+      "Hôm nay trời nắng.",
+      "Chim bay trên trời.",
+      "Tối nay có phim."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5d056357e909973a",
+    "han": "桌子下面有一个球。",
+    "vi": "Dưới bàn có một quả bóng.",
+    "pinyin": "",
+    "fill": {
+      "question": "桌子下面有一个 ____ 。",
+      "answer": "球"
+    },
+    "tokens": [
+      "桌子",
+      "下面",
+      "有",
+      "一个",
+      "球"
+    ],
+    "source": "APPVOC-hsk2-168-ex1-zh_to_vi",
+    "options": [
+      "Tôi có một câu hỏi.",
+      "Dưới bàn có một quả bóng.",
+      "Trên bàn có một cuốn sách.",
+      "Tôi có một căn phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e95837f699af6611",
+    "han": "我妻子在医院工作。",
+    "vi": "Vợ tôi làm việc ở bệnh viện.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 在医院工作。",
+      "answer": "妻子"
+    },
+    "tokens": [
+      "我",
+      "妻子",
+      "在",
+      "医院",
+      "工作"
+    ],
+    "source": "APPVOC-hsk2-169-ex1-zh_to_vi",
+    "options": [
+      "Vợ tôi làm việc ở bệnh viện.",
+      "Chồng cô ấy làm việc ở công ty.",
+      "Anh ấy làm việc ở nước ngoài.",
+      "Nhà thuốc ở cạnh bệnh viện."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a1dcaddd76da48c4",
+    "han": "他去年大学毕业。",
+    "vi": "Anh ấy tốt nghiệp đại học năm ngoái.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 大学毕业。",
+      "answer": "去年"
+    },
+    "tokens": [
+      "他",
+      "去年",
+      "大学",
+      "毕业"
+    ],
+    "source": "APPVOC-hsk2-170-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy tốt nghiệp đại học năm ngoái.",
+      "Anh ấy cũng thích học tiếng Trung.",
+      "Anh ấy đọc sách trong phòng.",
+      "Anh ấy đối xử với tôi rất tốt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a40f7245bb3be561",
+    "han": "请让我进去。",
+    "vi": "Xin cho tôi vào.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 我进去。",
+      "answer": "让"
+    },
+    "tokens": [
+      "请",
+      "让",
+      "我",
+      "进去"
+    ],
+    "source": "APPVOC-hsk2-171-ex1-zh_to_vi",
+    "options": [
+      "Cho tôi một cốc sữa.",
+      "Cho tôi hai cốc trà.",
+      "Xin cho tôi vào.",
+      "Tôi rất đau đầu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d83777f74212a0ae",
+    "han": "今天是十月一日。",
+    "vi": "Hôm nay là ngày 1 tháng 10.",
+    "pinyin": "",
+    "fill": {
+      "question": "今天是十月一 ____ 。",
+      "answer": "日"
+    },
+    "tokens": [
+      "今天",
+      "是",
+      "十",
+      "月",
+      "一",
+      "日"
+    ],
+    "source": "APPVOC-hsk2-172-ex1-zh_to_vi",
+    "options": [
+      "Vị này là giáo viên của tôi.",
+      "Hôm nay là ngày 1 tháng 10.",
+      "Hôm nay tôi rất mệt.",
+      "Hôm nay trời nắng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6cd1a5dc8d8c31c9",
+    "han": "我不吃肉。",
+    "vi": "Tôi không ăn thịt.",
+    "pinyin": "",
+    "fill": {
+      "question": "我不吃 ____ 。",
+      "answer": "肉"
+    },
+    "tokens": [
+      "我",
+      "不",
+      "吃",
+      "肉"
+    ],
+    "source": "APPVOC-hsk2-173-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã ăn cơm rồi.",
+      "Tôi hiểu ý bạn rồi.",
+      "Tôi cao hơn anh ấy.",
+      "Tôi không ăn thịt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e0f92ffd61cc71c6",
+    "han": "你在哪里上班？",
+    "vi": "Bạn đi làm ở đâu?",
+    "pinyin": "",
+    "fill": {
+      "question": "你在哪里 ____ ？",
+      "answer": "上班"
+    },
+    "tokens": [
+      "你",
+      "在",
+      "哪里",
+      "上班"
+    ],
+    "source": "APPVOC-hsk2-174-ex3-zh_to_vi",
+    "options": [
+      "Bạn thích màu gì?",
+      "Bạn đi làm ở đâu?",
+      "Bạn muốn tìm ai?",
+      "Bạn muốn uống gì?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fd83b7d47faef45c",
+    "han": "我和朋友去商场。",
+    "vi": "Tôi cùng bạn đi trung tâm thương mại.",
+    "pinyin": "",
+    "fill": {
+      "question": "我和朋友去 ____ 。",
+      "answer": "商场"
+    },
+    "tokens": [
+      "我",
+      "和",
+      "朋友",
+      "去",
+      "商场"
+    ],
+    "source": "APPVOC-hsk2-175-ex1-zh_to_vi",
+    "options": [
+      "Chúng tôi muốn đi du lịch Trung Quốc.",
+      "Tôi lên mạng học tiếng Trung mỗi ngày.",
+      "Chúng ta cùng học tiếng Trung nhé.",
+      "Tôi cùng bạn đi trung tâm thương mại."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-38d3c5b36c12f1bb",
+    "han": "请上来一下。",
+    "vi": "Vui lòng lên đây một chút.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 一下。",
+      "answer": "上来"
+    },
+    "tokens": [
+      "请",
+      "上来",
+      "一下"
+    ],
+    "source": "APPVOC-hsk2-176-ex1-zh_to_vi",
+    "options": [
+      "Trên bàn có một cuốn sách.",
+      "Vui lòng nói chậm hơn một chút.",
+      "Vui lòng lên đây một chút.",
+      "Tôi đã mua một chiếc quần."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-1687009476b6057d",
+    "han": "桌子上面有一本书。",
+    "vi": "Trên bàn có một cuốn sách.",
+    "pinyin": "",
+    "fill": {
+      "question": "桌子 ____ 有一本书。",
+      "answer": "上面"
+    },
+    "tokens": [
+      "桌子",
+      "上面",
+      "有",
+      "一",
+      "本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-177-ex1-zh_to_vi",
+    "options": [
+      "Tôi tặng bạn một cuốn sách.",
+      "Trong cặp có ba cuốn sách.",
+      "Cuốn sách này rất thú vị.",
+      "Trên bàn có một cuốn sách."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-64ec01c8e691d66c",
+    "han": "你先上去吧。",
+    "vi": "Bạn lên trước đi.",
+    "pinyin": "",
+    "fill": {
+      "question": "你先 ____ 吧。",
+      "answer": "上去"
+    },
+    "tokens": [
+      "你",
+      "先",
+      "上去",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-178-ex1-zh_to_vi",
+    "options": [
+      "Bạn lên trước đi.",
+      "Tôi hiểu ý bạn rồi.",
+      "Tôi không có bút.",
+      "Vui lòng rẽ trái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-97de80f4f5b1545e",
+    "han": "我每天上网学汉语。",
+    "vi": "Tôi lên mạng học tiếng Trung mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天 ____ 学汉语。",
+      "answer": "上网"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "上网",
+      "学",
+      "汉语"
+    ],
+    "source": "APPVOC-hsk2-179-ex1-zh_to_vi",
+    "options": [
+      "Chúng ta cùng học tiếng Trung nhé.",
+      "Tôi lên mạng học tiếng Trung mỗi ngày.",
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Anh ấy cũng thích học tiếng Trung."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f0486d0fa1cbf2a7",
+    "han": "妈妈生病了，要去医院。",
+    "vi": "Mẹ bị ốm, cần đến bệnh viện.",
+    "pinyin": "",
+    "fill": {
+      "question": "妈妈 ____ 了，要去医院。",
+      "answer": "生病"
+    },
+    "tokens": [
+      "妈妈",
+      "生病",
+      "了",
+      "要",
+      "去",
+      "医院"
+    ],
+    "source": "APPVOC-hsk2-180-ex2-zh_to_vi",
+    "options": [
+      "Mẹ bị ốm, cần đến bệnh viện.",
+      "Tôi đã từng đến Trung Quốc.",
+      "Nhà thuốc ở cạnh bệnh viện.",
+      "Xin lỗi, tôi đến muộn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-fc681ac6879863d7",
+    "han": "今天是我的生日。",
+    "vi": "Hôm nay là sinh nhật tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "今天是我的 ____ 。",
+      "answer": "生日"
+    },
+    "tokens": [
+      "今天",
+      "是",
+      "我",
+      "的",
+      "生日"
+    ],
+    "source": "APPVOC-hsk2-181-ex1-zh_to_vi",
+    "options": [
+      "Hôm nay là sinh nhật tôi.",
+      "Tôi uống cà phê mỗi ngày.",
+      "Hãy cho tôi biết tên bạn.",
+      "Tôi thường đến công viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-60a948beef64ff68",
+    "han": "你最近身体怎么样？",
+    "vi": "Gần đây sức khỏe bạn thế nào?",
+    "pinyin": "",
+    "fill": {
+      "question": "你最近 ____ 怎么样？",
+      "answer": "身体"
+    },
+    "tokens": [
+      "你",
+      "最近",
+      "身体",
+      "怎么样"
+    ],
+    "source": "APPVOC-hsk2-182-ex1-zh_to_vi",
+    "options": [
+      "Gần đây sức khỏe bạn thế nào?",
+      "Khi nào bạn về đến nhà?",
+      "Bạn thấy bộ phim này thế nào?",
+      "Bạn đã từng ăn thịt dê chưa?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7c8b869f704187e0",
+    "han": "上班时请戴好工作证。",
+    "vi": "Khi đi làm hãy đeo thẻ nhân viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "上班 ____ 请戴好工作证。",
+      "answer": "时"
+    },
+    "tokens": [
+      "上班",
+      "时",
+      "请",
+      "戴",
+      "好",
+      "工作证"
+    ],
+    "source": "APPVOC-hsk2-183-ex1-zh_to_vi",
+    "options": [
+      "Hãy cẩn thận khi qua đường.",
+      "Khi đi làm hãy đeo thẻ nhân viên.",
+      "Nhân viên phục vụ, cho tôi nước.",
+      "Cuối tuần chúng tôi đi công viên chơi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-66192039338e6f65",
+    "han": "我没有时间看电影。",
+    "vi": "Tôi không có thời gian xem phim.",
+    "pinyin": "",
+    "fill": {
+      "question": "我没有 ____ 看电影。",
+      "answer": "时间"
+    },
+    "tokens": [
+      "我",
+      "没有",
+      "时间",
+      "看电影"
+    ],
+    "source": "APPVOC-hsk2-184-ex2-zh_to_vi",
+    "options": [
+      "Tôi không có thời gian xem phim.",
+      "Lớp chúng tôi có năm giáo viên nam.",
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Lớp chúng tôi có mười nữ sinh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a4500613ddb9e78a",
+    "han": "我有一件事情要告诉你。",
+    "vi": "Tôi có một chuyện muốn nói với bạn.",
+    "pinyin": "",
+    "fill": {
+      "question": "我有一件 ____ 要告诉你。",
+      "answer": "事情"
+    },
+    "tokens": [
+      "我",
+      "有",
+      "一",
+      "件",
+      "事情",
+      "要",
+      "告诉",
+      "你"
+    ],
+    "source": "APPVOC-hsk2-185-ex1-zh_to_vi",
+    "options": [
+      "Chúng tôi muốn đi du lịch Trung Quốc.",
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Tôi cùng bạn đi trung tâm thương mại."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-38bede3892ed2fad",
+    "han": "请先洗手。",
+    "vi": "Vui lòng rửa tay trước.",
+    "pinyin": "",
+    "fill": {
+      "question": "请先洗 ____ 。",
+      "answer": "手"
+    },
+    "tokens": [
+      "请",
+      "先",
+      "洗",
+      "手"
+    ],
+    "source": "APPVOC-hsk2-186-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng ghi họ tên của bạn.",
+      "Vui lòng nói nhỏ.",
+      "Vui lòng rửa tay trước.",
+      "Vui lòng nhấn nút này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7f2a7b4fed4dcd1c",
+    "han": "我买了一块手表。",
+    "vi": "Tôi đã mua một chiếc đồng hồ đeo tay.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了一块 ____ 。",
+      "answer": "手表"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "一",
+      "块",
+      "手表"
+    ],
+    "source": "APPVOC-hsk2-187-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua sách trên mạng.",
+      "Tôi đã mua một gói trà.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Tôi có một chuyện muốn nói với bạn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b1437053e3ad28a6",
+    "han": "他买了一个新手机。",
+    "vi": "Anh ấy đã mua một chiếc điện thoại mới.",
+    "pinyin": "",
+    "fill": {
+      "question": "他买了一个新 ____ 。",
+      "answer": "手机"
+    },
+    "tokens": [
+      "他",
+      "买",
+      "了",
+      "一个",
+      "新",
+      "手机"
+    ],
+    "source": "APPVOC-hsk2-188-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy đang cầm một cuốn sách trong tay.",
+      "Cô ấy mặc một chiếc áo màu trắng.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Anh ấy đã mua một chiếc điện thoại mới."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b6411ed94a4b92ca",
+    "han": "书包里有三本书。",
+    "vi": "Trong cặp có ba cuốn sách.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 里有三本书。",
+      "answer": "书包"
+    },
+    "tokens": [
+      "书包",
+      "里",
+      "有",
+      "三",
+      "本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-189-ex1-zh_to_vi",
+    "options": [
+      "Bạn có thể về nhà bây giờ.",
+      "Trong cặp có ba cuốn sách.",
+      "Tôi tặng bạn một cuốn sách.",
+      "Anh ấy đọc sách trong phòng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b38b73ddc4e31b99",
+    "han": "这张床很舒服。",
+    "vi": "Chiếc giường này rất thoải mái.",
+    "pinyin": "",
+    "fill": {
+      "question": "这张床很 ____ 。",
+      "answer": "舒服"
+    },
+    "tokens": [
+      "这",
+      "张",
+      "床",
+      "很",
+      "舒服"
+    ],
+    "source": "APPVOC-hsk2-190-ex1-zh_to_vi",
+    "options": [
+      "Chiếc giường này rất thoải mái.",
+      "Tôi muốn xem qua quyển sách này.",
+      "Trái cây ở cửa hàng này khá rẻ.",
+      "Bộ phim này rất nhàm chán."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9b6ef2be02ce1994",
+    "han": "请小声说话。",
+    "vi": "Vui lòng nói nhỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "请小声 ____ 。",
+      "answer": "说话"
+    },
+    "tokens": [
+      "请",
+      "小声",
+      "说话"
+    ],
+    "source": "APPVOC-hsk2-191-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng nói nhỏ.",
+      "Vui lòng rẽ phải.",
+      "Vui lòng nhấn nút này.",
+      "Tôi học mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c07c1b6a654c0695",
+    "han": "我送你一本书。",
+    "vi": "Tôi tặng bạn một cuốn sách.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 你一本书。",
+      "answer": "送"
+    },
+    "tokens": [
+      "我",
+      "送",
+      "你",
+      "一",
+      "本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-192-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua sách trên mạng.",
+      "Tôi tặng bạn một cuốn sách.",
+      "Cuốn sách này rất thú vị.",
+      "Tôi đã mua một chiếc quần."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-2ba8a70282f4a428",
+    "han": "虽然今天下雨，但是我还是去上班。",
+    "vi": "Mặc dù hôm nay trời mưa nhưng tôi vẫn đi làm.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 今天下雨，但是我还是去上班。",
+      "answer": "虽然"
+    },
+    "tokens": [
+      "虽然",
+      "今天",
+      "下雨",
+      "但是",
+      "我",
+      "还是",
+      "去",
+      "上班"
+    ],
+    "source": "APPVOC-hsk2-193-ex1-zh_to_vi",
+    "options": [
+      "Cuối tuần chúng tôi đi công viên chơi.",
+      "Bà nội tôi năm nay bảy mươi tuổi.",
+      "Mặc dù hôm nay trời mưa nhưng tôi vẫn đi làm.",
+      "Đôi khi tôi đi xe buýt đi làm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8a55d43052793d1c",
+    "han": "它正在喝水。",
+    "vi": "Nó đang uống nước.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 正在喝水。",
+      "answer": "它"
+    },
+    "tokens": [
+      "它",
+      "正在",
+      "喝",
+      "水"
+    ],
+    "source": "APPVOC-hsk2-194-ex2-zh_to_vi",
+    "options": [
+      "Nó đang uống nước.",
+      "Anh ấy đang đá bóng.",
+      "Hãy hỏi giáo viên.",
+      "Tôi đã mua vở mới."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e3719bacd114697c",
+    "han": "我的头很疼。",
+    "vi": "Tôi rất đau đầu.",
+    "pinyin": "",
+    "fill": {
+      "question": "我的头很 ____ 。",
+      "answer": "疼"
+    },
+    "tokens": [
+      "我",
+      "的",
+      "头",
+      "很",
+      "疼"
+    ],
+    "source": "APPVOC-hsk2-195-ex1-zh_to_vi",
+    "options": [
+      "Tôi học mỗi ngày.",
+      "Tóc tôi rất đen.",
+      "Đầu tôi hơi đau.",
+      "Tôi rất đau đầu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3ddd53fcf0a904a3",
+    "han": "这道题很难。",
+    "vi": "Câu hỏi này rất khó.",
+    "pinyin": "",
+    "fill": {
+      "question": "这道 ____ 很难。",
+      "answer": "题"
+    },
+    "tokens": [
+      "这",
+      "道",
+      "题",
+      "很",
+      "难"
+    ],
+    "source": "APPVOC-hsk2-196-ex1-zh_to_vi",
+    "options": [
+      "Hôm nay tôi rất mệt.",
+      "Chiếc xe này rất nhanh.",
+      "Quán ăn này khá tốt.",
+      "Câu hỏi này rất khó."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-0c2bac7f46580c23",
+    "han": "他正在踢球。",
+    "vi": "Anh ấy đang đá bóng.",
+    "pinyin": "",
+    "fill": {
+      "question": "他正在 ____ 球。",
+      "answer": "踢"
+    },
+    "tokens": [
+      "他",
+      "正在",
+      "踢",
+      "球"
+    ],
+    "source": "APPVOC-hsk2-197-ex1-zh_to_vi",
+    "options": [
+      "Tôi cao hơn anh ấy.",
+      "Tôi đi cùng anh ấy.",
+      "Anh ấy đang đá bóng.",
+      "Anh ấy đứng thứ nhất."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a102f898b456a6e3",
+    "han": "我弟弟喜欢踢足球。",
+    "vi": "Em trai tôi thích đá bóng.",
+    "pinyin": "",
+    "fill": {
+      "question": "我弟弟喜欢 ____ 。",
+      "answer": "踢足球"
+    },
+    "tokens": [
+      "我",
+      "弟弟",
+      "喜欢",
+      "踢足球"
+    ],
+    "source": "APPVOC-hsk2-198-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích uống trà xanh.",
+      "Cậu bé kia là em trai tôi.",
+      "Em trai tôi đang học cấp ba.",
+      "Em trai tôi thích đá bóng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f46cf1ef5da861b0",
+    "han": "我买了一条裤子。",
+    "vi": "Tôi đã mua một chiếc quần.",
+    "pinyin": "",
+    "fill": {
+      "question": "我买了一 ____ 裤子。",
+      "answer": "条"
+    },
+    "tokens": [
+      "我",
+      "买",
+      "了",
+      "一",
+      "条",
+      "裤子"
+    ],
+    "source": "APPVOC-hsk2-199-ex1-zh_to_vi",
+    "options": [
+      "Tôi đã mua hai vé máy bay.",
+      "Tôi đã mua một gói trà.",
+      "Tôi đã mua sách trên mạng.",
+      "Tôi đã mua một chiếc quần."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8faedb03829a59a0",
+    "han": "她很喜欢跳舞。",
+    "vi": "Cô ấy rất thích nhảy múa.",
+    "pinyin": "",
+    "fill": {
+      "question": "她很喜欢 ____ 。",
+      "answer": "跳舞"
+    },
+    "tokens": [
+      "她",
+      "很",
+      "喜欢",
+      "跳舞"
+    ],
+    "source": "APPVOC-hsk2-200-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy rất thích nhảy múa.",
+      "Hồi nhỏ tôi rất thích vẽ.",
+      "Cô ấy thích hát từ nhỏ.",
+      "Cô ấy thích hoa màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4246167fc516b5ed",
+    "han": "我的头有点儿疼。",
+    "vi": "Đầu tôi hơi đau.",
+    "pinyin": "",
+    "fill": {
+      "question": "我的 ____ 有点儿疼。",
+      "answer": "头"
+    },
+    "tokens": [
+      "我",
+      "的",
+      "头",
+      "有点儿",
+      "疼"
+    ],
+    "source": "APPVOC-hsk2-201-ex1-zh_to_vi",
+    "options": [
+      "Tóc tôi rất đen.",
+      "Đầu tôi hơi đau.",
+      "Tôi rất đau đầu.",
+      "Tôi tự nấu cơm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f506c2b4ec2ce42c",
+    "han": "请在教室外等我。",
+    "vi": "Hãy đợi tôi bên ngoài lớp học.",
+    "pinyin": "",
+    "fill": {
+      "question": "请在教室 ____ 等我。",
+      "answer": "外"
+    },
+    "tokens": [
+      "请",
+      "在",
+      "教室",
+      "外",
+      "等",
+      "我"
+    ],
+    "source": "APPVOC-hsk2-202-ex2-zh_to_vi",
+    "options": [
+      "Hãy đợi tôi một lát.",
+      "Em trai tôi đang học cấp ba.",
+      "Hãy cho tôi biết tên bạn.",
+      "Hãy đợi tôi bên ngoài lớp học."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f47c7849a408f67b",
+    "han": "他在外国工作。",
+    "vi": "Anh ấy làm việc ở nước ngoài.",
+    "pinyin": "",
+    "fill": {
+      "question": "他在 ____ 工作。",
+      "answer": "外国"
+    },
+    "tokens": [
+      "他",
+      "在",
+      "外国",
+      "工作"
+    ],
+    "source": "APPVOC-hsk2-203-ex1-zh_to_vi",
+    "options": [
+      "Năm sau anh ấy muốn ra nước ngoài.",
+      "Anh ấy muốn bán điện thoại cũ.",
+      "Vợ tôi làm việc ở bệnh viện.",
+      "Anh ấy làm việc ở nước ngoài."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-adb627146d74fed9",
+    "han": "外面正在下雨。",
+    "vi": "Bên ngoài đang mưa.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 正在下雨。",
+      "answer": "外面"
+    },
+    "tokens": [
+      "外面",
+      "正在",
+      "下雨"
+    ],
+    "source": "APPVOC-hsk2-204-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy đang đá bóng.",
+      "Nó đang uống nước.",
+      "Ngày mai có thể mưa.",
+      "Bên ngoài đang mưa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6824c10fab16315b",
+    "han": "我做完作业了。",
+    "vi": "Tôi đã làm xong bài tập.",
+    "pinyin": "",
+    "fill": {
+      "question": "我做 ____ 作业了。",
+      "answer": "完"
+    },
+    "tokens": [
+      "我",
+      "做",
+      "完",
+      "作业",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-205-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Tôi đã làm xong bài tập.",
+      "Tôi đã tiêu một trăm tệ.",
+      "Tôi đã mua giày màu đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ba4de4f68d0d1f8a",
+    "han": "我们周末去公园玩。",
+    "vi": "Cuối tuần chúng tôi đi công viên chơi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们周末去公园 ____ 。",
+      "answer": "玩"
+    },
+    "tokens": [
+      "我们",
+      "周末",
+      "去",
+      "公园",
+      "玩"
+    ],
+    "source": "APPVOC-hsk2-206-ex2-zh_to_vi",
+    "options": [
+      "Công ty có hai nhân viên mới đến.",
+      "Cuối tuần chúng tôi đi công viên chơi.",
+      "Tuần sau tôi đi Bắc Kinh.",
+      "Trong công viên có nhiều trẻ nhỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4a3ed34320738590",
+    "han": "这辆车十万元。",
+    "vi": "Chiếc xe này giá một trăm nghìn tệ.",
+    "pinyin": "",
+    "fill": {
+      "question": "这辆车十 ____ 元。",
+      "answer": "万"
+    },
+    "tokens": [
+      "这",
+      "辆",
+      "车",
+      "十",
+      "万",
+      "元"
+    ],
+    "source": "APPVOC-hsk2-207-ex1-zh_to_vi",
+    "options": [
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Chiếc xe này giá một trăm nghìn tệ.",
+      "Anh ấy đã mua một chiếc điện thoại mới.",
+      "Hãy giới thiệu bản thân một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-ad64a4a6ca82907a",
+    "han": "我忘了带钱。",
+    "vi": "Tôi quên mang tiền.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 了带钱。",
+      "answer": "忘"
+    },
+    "tokens": [
+      "我",
+      "忘",
+      "了",
+      "带",
+      "钱"
+    ],
+    "source": "APPVOC-hsk2-208-ex1-zh_to_vi",
+    "options": [
+      "Tôi quên mang tiền.",
+      "Tôi hiểu ý bạn rồi.",
+      "Tôi có một câu hỏi.",
+      "Tôi cao hơn anh ấy."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d8d18b165ec88495",
+    "han": "请往左边走。",
+    "vi": "Vui lòng đi về phía bên trái.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 左边走。",
+      "answer": "往"
+    },
+    "tokens": [
+      "请",
+      "往",
+      "左边",
+      "走"
+    ],
+    "source": "APPVOC-hsk2-209-ex1-zh_to_vi",
+    "options": [
+      "Đứa trẻ đang chạy bên ngoài.",
+      "Tôi đi tàu điện ngầm đi làm.",
+      "Vui lòng đừng cử động.",
+      "Vui lòng đi về phía bên trái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e10ed77c6aa8898b",
+    "han": "我在网上买了书。",
+    "vi": "Tôi đã mua sách trên mạng.",
+    "pinyin": "",
+    "fill": {
+      "question": "我在 ____ 买了书。",
+      "answer": "网上"
+    },
+    "tokens": [
+      "我",
+      "在",
+      "网上",
+      "买",
+      "了",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-210-ex1-zh_to_vi",
+    "options": [
+      "Tôi tặng bạn một cuốn sách.",
+      "Tôi đã mua sách trên mạng.",
+      "Tôi đã từng đến Trung Quốc.",
+      "Trên bàn có một cuốn sách."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b774e87c08415350",
+    "han": "今天晚上有电影。",
+    "vi": "Tối nay có phim.",
+    "pinyin": "",
+    "fill": {
+      "question": "今天 ____ 有电影。",
+      "answer": "晚上"
+    },
+    "tokens": [
+      "今天",
+      "晚上",
+      "有",
+      "电影"
+    ],
+    "source": "APPVOC-hsk2-211-ex2-zh_to_vi",
+    "options": [
+      "Trong túi có tiền.",
+      "Hôm nay trời nắng.",
+      "Tối nay có phim.",
+      "Tôi không có bút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-34ddfa0a47524a8b",
+    "han": "这位是我的老师。",
+    "vi": "Vị này là giáo viên của tôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "这 ____ 是我的老师。",
+      "answer": "位"
+    },
+    "tokens": [
+      "这",
+      "位",
+      "是",
+      "我",
+      "的",
+      "老师"
+    ],
+    "source": "APPVOC-hsk2-212-ex1-zh_to_vi",
+    "options": [
+      "Chị gái tôi là giáo viên.",
+      "Cậu bé kia là em trai tôi.",
+      "Vị này là giáo viên của tôi.",
+      "Tôi không biết con đường này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-bdd024cd98beb593",
+    "han": "你为什么没来？",
+    "vi": "Tại sao bạn không đến?",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 没来？",
+      "answer": "为什么"
+    },
+    "tokens": [
+      "你",
+      "为什么",
+      "没",
+      "来"
+    ],
+    "source": "APPVOC-hsk2-213-ex1-zh_to_vi",
+    "options": [
+      "Tại sao bạn không đến?",
+      "Bạn có nhớ tôi không?",
+      "Bạn có thể giúp tôi không?",
+      "Khi nào bạn về đến nhà?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7a3e0cb29cbe502e",
+    "han": "请问老师。",
+    "vi": "Hãy hỏi giáo viên.",
+    "pinyin": "",
+    "fill": {
+      "question": "请 ____ 老师。",
+      "answer": "问"
+    },
+    "tokens": [
+      "请",
+      "问",
+      "老师"
+    ],
+    "source": "APPVOC-hsk2-214-ex2-zh_to_vi",
+    "options": [
+      "Hãy hỏi giáo viên.",
+      "Hãy đợi tôi một lát.",
+      "Hãy ngồi cạnh tôi.",
+      "Hãy qua đây một chút."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a9d6c62bda06f899",
+    "han": "我有一个问题。",
+    "vi": "Tôi có một câu hỏi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我有一个 ____ 。",
+      "answer": "问题"
+    },
+    "tokens": [
+      "我",
+      "有",
+      "一个",
+      "问题"
+    ],
+    "source": "APPVOC-hsk2-215-ex2-zh_to_vi",
+    "options": [
+      "Tôi đã mua một gói trà.",
+      "Câu hỏi này rất khó.",
+      "Tôi có một câu hỏi.",
+      "Hãy đợi tôi một lát."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f8e08d56ce8bcacd",
+    "han": "我正在洗衣服。",
+    "vi": "Tôi đang giặt quần áo.",
+    "pinyin": "",
+    "fill": {
+      "question": "我正在 ____ 衣服。",
+      "answer": "洗"
+    },
+    "tokens": [
+      "我",
+      "正在",
+      "洗",
+      "衣服"
+    ],
+    "source": "APPVOC-hsk2-216-ex1-zh_to_vi",
+    "options": [
+      "Chiếc quần này rất dài.",
+      "Tôi đang giặt quần áo.",
+      "Tôi đang trên đường rồi.",
+      "Nhà tôi rất xa trường."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d20dab6a0213a842",
+    "han": "请从楼上下来。",
+    "vi": "Vui lòng đi xuống từ tầng trên.",
+    "pinyin": "",
+    "fill": {
+      "question": "请从楼上 ____ 。",
+      "answer": "下来"
+    },
+    "tokens": [
+      "请",
+      "从",
+      "楼上",
+      "下来"
+    ],
+    "source": "APPVOC-hsk2-217-ex1-zh_to_vi",
+    "options": [
+      "Trên tường có một bức tranh.",
+      "Vui lòng đi xuống từ tầng trên.",
+      "Vui lòng lên đây một chút.",
+      "Vui lòng nhấn nút này."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-61e88cbca9eeb8fd",
+    "han": "猫在桌子下面。",
+    "vi": "Con mèo ở dưới bàn.",
+    "pinyin": "",
+    "fill": {
+      "question": "猫在桌子 ____ 。",
+      "answer": "下面"
+    },
+    "tokens": [
+      "猫",
+      "在",
+      "桌子",
+      "下面"
+    ],
+    "source": "APPVOC-hsk2-218-ex1-zh_to_vi",
+    "options": [
+      "Con mèo ở dưới bàn.",
+      "Tôi đợi bạn ở sân bay.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Tôi đợi bạn ở cửa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f72ddba5296ca6f7",
+    "han": "孩子们笑得很开心。",
+    "vi": "Các em nhỏ cười rất vui vẻ.",
+    "pinyin": "",
+    "fill": {
+      "question": "孩子们 ____ 得很开心。",
+      "answer": "笑"
+    },
+    "tokens": [
+      "孩子们",
+      "笑",
+      "得",
+      "很",
+      "开心"
+    ],
+    "source": "APPVOC-hsk2-219-ex2-zh_to_vi",
+    "options": [
+      "Các em nhỏ cười rất vui vẻ.",
+      "Cô ấy vui vẻ mỉm cười.",
+      "Em trai tôi thích đá bóng.",
+      "Cậu bé kia là em trai tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-28ac2b64edb94078",
+    "han": "公园里有很多小孩儿。",
+    "vi": "Trong công viên có nhiều trẻ nhỏ.",
+    "pinyin": "",
+    "fill": {
+      "question": "公园里有很多 ____ 。",
+      "answer": "小孩儿"
+    },
+    "tokens": [
+      "公园",
+      "里",
+      "有",
+      "很多",
+      "小孩儿"
+    ],
+    "source": "APPVOC-hsk2-220-ex1-zh_to_vi",
+    "options": [
+      "Tôi không có thời gian xem phim.",
+      "Tôi thường đến công viên.",
+      "Trong công viên có nhiều trẻ nhỏ.",
+      "Khi đi làm hãy đeo thẻ nhân viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-38e563572ebda6bb",
+    "han": "请等一个小时。",
+    "vi": "Hãy đợi một giờ.",
+    "pinyin": "",
+    "fill": {
+      "question": "请等一个 ____ 。",
+      "answer": "小时"
+    },
+    "tokens": [
+      "请",
+      "等",
+      "一个",
+      "小时"
+    ],
+    "source": "APPVOC-hsk2-221-ex2-zh_to_vi",
+    "options": [
+      "Hãy hỏi giáo viên.",
+      "Hãy đợi một giờ.",
+      "Hãy đợi tôi một lát.",
+      "Tôi đợi bạn ở cửa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4921d03cf4ddc9dc",
+    "han": "我小时候很喜欢画画。",
+    "vi": "Hồi nhỏ tôi rất thích vẽ.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 很喜欢画画。",
+      "answer": "小时候"
+    },
+    "tokens": [
+      "我",
+      "小时候",
+      "很",
+      "喜欢",
+      "画画"
+    ],
+    "source": "APPVOC-hsk2-222-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích uống trà nhất.",
+      "Tôi thích xe màu trắng.",
+      "Em trai tôi thích đá bóng.",
+      "Hồi nhỏ tôi rất thích vẽ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-de4e43fe021c570c",
+    "han": "你先下去吧。",
+    "vi": "Bạn xuống trước đi.",
+    "pinyin": "",
+    "fill": {
+      "question": "你先 ____ 吧。",
+      "answer": "下去"
+    },
+    "tokens": [
+      "你",
+      "先",
+      "下去",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-223-ex1-zh_to_vi",
+    "options": [
+      "Bạn về nhà trước đi.",
+      "Tôi hiểu ý bạn rồi.",
+      "Bạn có thể vào rồi.",
+      "Bạn xuống trước đi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-55785f3c8de3ad98",
+    "han": "夏天我喜欢吃西瓜。",
+    "vi": "Mùa hè tôi thích ăn dưa hấu.",
+    "pinyin": "",
+    "fill": {
+      "question": "夏天我喜欢吃 ____ 。",
+      "answer": "西瓜"
+    },
+    "tokens": [
+      "夏天",
+      "我",
+      "喜欢",
+      "吃",
+      "西瓜"
+    ],
+    "source": "APPVOC-hsk2-224-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích uống trà xanh.",
+      "Tôi thích ăn cá.",
+      "Em trai tôi thích đá bóng.",
+      "Mùa hè tôi thích ăn dưa hấu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-946a43ff1f898075",
+    "han": "这本书是新的。",
+    "vi": "Quyển sách này còn mới.",
+    "pinyin": "",
+    "fill": {
+      "question": "这本书是 ____ 的。",
+      "answer": "新"
+    },
+    "tokens": [
+      "这本",
+      "书",
+      "是",
+      "新",
+      "的"
+    ],
+    "source": "APPVOC-hsk2-225-ex2-zh_to_vi",
+    "options": [
+      "Vui lòng nhấn nút này.",
+      "Quyển sách này còn mới.",
+      "Tôi muốn xem qua quyển sách này.",
+      "Cuốn sách này rất thú vị."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-39e08fbe7da5f68c",
+    "han": "你和他都姓李吗？",
+    "vi": "Bạn và anh ấy đều họ Lý phải không?",
+    "pinyin": "",
+    "fill": {
+      "question": "你和他都 ____ 李吗？",
+      "answer": "姓"
+    },
+    "tokens": [
+      "你",
+      "和",
+      "他",
+      "都",
+      "姓",
+      "李",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-226-ex3-zh_to_vi",
+    "options": [
+      "Bạn muốn uống trà sữa không?",
+      "Bạn biết trường học ở đâu không?",
+      "Ngày mai bạn thức dậy lúc mấy giờ?",
+      "Bạn và anh ấy đều họ Lý phải không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-e2610251950aebb7",
+    "han": "请写下你的姓名。",
+    "vi": "Vui lòng ghi họ tên của bạn.",
+    "pinyin": "",
+    "fill": {
+      "question": "请写下你的 ____ 。",
+      "answer": "姓名"
+    },
+    "tokens": [
+      "请",
+      "写",
+      "下",
+      "你",
+      "的",
+      "姓名"
+    ],
+    "source": "APPVOC-hsk2-227-ex1-zh_to_vi",
+    "options": [
+      "Hãy cho tôi biết tên bạn.",
+      "Vui lòng lên đây một chút.",
+      "Vui lòng đi xuống từ tầng trên.",
+      "Vui lòng ghi họ tên của bạn."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-322f4b32590178fe",
+    "han": "请问洗手间在哪儿？",
+    "vi": "Xin hỏi nhà vệ sinh ở đâu?",
+    "pinyin": "",
+    "fill": {
+      "question": "请问 ____ 在哪儿？",
+      "answer": "洗手间"
+    },
+    "tokens": [
+      "请问",
+      "洗手间",
+      "在",
+      "哪儿"
+    ],
+    "source": "APPVOC-hsk2-228-ex1-zh_to_vi",
+    "options": [
+      "Trạm tiếp theo là ở đâu?",
+      "Xin hỏi nhà vệ sinh ở đâu?",
+      "Khi nào bạn về đến nhà?",
+      "Bạn biết trường học ở đâu không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-89bf0de1302ecadb",
+    "han": "你今天好好休息吧。",
+    "vi": "Hôm nay bạn hãy nghỉ ngơi cho tốt nhé.",
+    "pinyin": "",
+    "fill": {
+      "question": "你今天好好 ____ 吧。",
+      "answer": "休息"
+    },
+    "tokens": [
+      "你",
+      "今天",
+      "好好",
+      "休息",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-229-ex2-zh_to_vi",
+    "options": [
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Hôm nay bạn hãy nghỉ ngơi cho tốt nhé.",
+      "Hôm nay là ngày 1 tháng 10.",
+      "Mặc dù hôm nay trời mưa nhưng tôi vẫn đi làm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-136926136d679777",
+    "han": "我希望明天不下雨。",
+    "vi": "Tôi hy vọng ngày mai không mưa.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 明天不下雨。",
+      "answer": "希望"
+    },
+    "tokens": [
+      "我",
+      "希望",
+      "明天",
+      "不",
+      "下雨"
+    ],
+    "source": "APPVOC-hsk2-230-ex1-zh_to_vi",
+    "options": [
+      "Tôi không có thời gian xem phim.",
+      "Ngày mai có thể mưa.",
+      "Ngày mai tôi lại đến.",
+      "Tôi hy vọng ngày mai không mưa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-da41287e7b62c527",
+    "han": "孩子喜欢玩雪。",
+    "vi": "Trẻ con thích chơi tuyết.",
+    "pinyin": "",
+    "fill": {
+      "question": "孩子喜欢玩 ____ 。",
+      "answer": "雪"
+    },
+    "tokens": [
+      "孩子",
+      "喜欢",
+      "玩",
+      "雪"
+    ],
+    "source": "APPVOC-hsk2-231-ex2-zh_to_vi",
+    "options": [
+      "Cô ấy thích hát từ nhỏ.",
+      "Tôi thích uống trà nhất.",
+      "Trẻ con thích chơi tuyết.",
+      "Hồi nhỏ tôi rất thích vẽ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-75b966f2a80c5b24",
+    "han": "你吃过羊肉吗？",
+    "vi": "Bạn đã từng ăn thịt dê chưa?",
+    "pinyin": "",
+    "fill": {
+      "question": "你吃过 ____ 吗？",
+      "answer": "羊肉"
+    },
+    "tokens": [
+      "你",
+      "吃",
+      "过",
+      "羊肉",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-232-ex1-zh_to_vi",
+    "options": [
+      "Gần đây sức khỏe bạn thế nào?",
+      "Bạn thấy bộ phim này thế nào?",
+      "Bạn đã từng ăn thịt dê chưa?",
+      "Bạn muốn uống trà sữa không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-98e73d76aee8ff37",
+    "han": "她的眼睛很大。",
+    "vi": "Mắt cô ấy rất to.",
+    "pinyin": "",
+    "fill": {
+      "question": "她的 ____ 很大。",
+      "answer": "眼睛"
+    },
+    "tokens": [
+      "她",
+      "的",
+      "眼睛",
+      "很",
+      "大"
+    ],
+    "source": "APPVOC-hsk2-233-ex1-zh_to_vi",
+    "options": [
+      "Cô ấy vui vẻ mỉm cười.",
+      "Mắt cô ấy rất to.",
+      "Tôi rất đau đầu.",
+      "Anh ấy rất cao."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-9b5b7908fe9e5bde",
+    "han": "你喜欢什么颜色？",
+    "vi": "Bạn thích màu gì?",
+    "pinyin": "",
+    "fill": {
+      "question": "你喜欢什么 ____ ？",
+      "answer": "颜色"
+    },
+    "tokens": [
+      "你",
+      "喜欢",
+      "什么",
+      "颜色"
+    ],
+    "source": "APPVOC-hsk2-234-ex1-zh_to_vi",
+    "options": [
+      "Bạn thích màu gì?",
+      "Bạn muốn uống gì?",
+      "Bạn đi làm ở đâu?",
+      "Sở thích của bạn là gì?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3225dd8185d6a53c",
+    "han": "你要喝什么？",
+    "vi": "Bạn muốn uống gì?",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 喝什么？",
+      "answer": "要"
+    },
+    "tokens": [
+      "你",
+      "要",
+      "喝",
+      "什么"
+    ],
+    "source": "APPVOC-hsk2-235-ex3-zh_to_vi",
+    "options": [
+      "Bạn muốn uống gì?",
+      "Bạn thích màu gì?",
+      "Bạn uống thuốc chưa?",
+      "Bạn muốn tìm ai?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-026456ea42a1717c",
+    "han": "你吃药了吗？",
+    "vi": "Bạn uống thuốc chưa?",
+    "pinyin": "",
+    "fill": {
+      "question": "你吃 ____ 了吗？",
+      "answer": "药"
+    },
+    "tokens": [
+      "你",
+      "吃",
+      "药",
+      "了",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-236-ex1-zh_to_vi",
+    "options": [
+      "Bạn muốn uống gì?",
+      "Khi nào bạn quay về?",
+      "Bạn uống thuốc chưa?",
+      "Bạn uống trà hay cà phê?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-086ee84f9b8986b0",
+    "han": "药店在医院旁边。",
+    "vi": "Nhà thuốc ở cạnh bệnh viện.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 在医院旁边。",
+      "answer": "药店"
+    },
+    "tokens": [
+      "药店",
+      "在",
+      "医院",
+      "旁边"
+    ],
+    "source": "APPVOC-hsk2-237-ex1-zh_to_vi",
+    "options": [
+      "Trạm xe buýt ở phía trước.",
+      "Đừng hút thuốc ở đây.",
+      "Bạn có thể về nhà bây giờ.",
+      "Nhà thuốc ở cạnh bệnh viện."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-4f86304ae3af1140",
+    "han": "他也喜欢学汉语。",
+    "vi": "Anh ấy cũng thích học tiếng Trung.",
+    "pinyin": "",
+    "fill": {
+      "question": "他 ____ 喜欢学汉语。",
+      "answer": "也"
+    },
+    "tokens": [
+      "他",
+      "也",
+      "喜欢",
+      "学",
+      "汉语"
+    ],
+    "source": "APPVOC-hsk2-238-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy đối xử với tôi rất tốt.",
+      "Anh ấy cũng thích học tiếng Trung.",
+      "Năm sau anh ấy muốn ra nước ngoài.",
+      "Anh ấy tốt nghiệp đại học năm ngoái."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6ada360bee0e9d12",
+    "han": "我爷爷今年八十岁。",
+    "vi": "Ông nội tôi năm nay tám mươi tuổi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 今年八十岁。",
+      "answer": "爷爷"
+    },
+    "tokens": [
+      "我",
+      "爷爷",
+      "今年",
+      "八十",
+      "岁"
+    ],
+    "source": "APPVOC-hsk2-239-ex1-zh_to_vi",
+    "options": [
+      "Lớp chúng tôi có năm giáo viên nam.",
+      "Lớp chúng tôi có hai mươi học sinh.",
+      "Ông nội tôi năm nay tám mươi tuổi.",
+      "Năm sau cô ấy tốt nghiệp đại học."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6614e728ba454780",
+    "han": "请等我一会儿。",
+    "vi": "Hãy đợi tôi một lát.",
+    "pinyin": "",
+    "fill": {
+      "question": "请等我 ____ 。",
+      "answer": "一会儿"
+    },
+    "tokens": [
+      "请",
+      "等",
+      "我",
+      "一会儿"
+    ],
+    "source": "APPVOC-hsk2-240-ex1-zh_to_vi",
+    "options": [
+      "Tôi đợi bạn ở cửa.",
+      "Hãy ngồi cạnh tôi.",
+      "Cho tôi một cốc sữa.",
+      "Hãy đợi tôi một lát."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-210229e8adaf60df",
+    "han": "我已经吃饭了。",
+    "vi": "Tôi đã ăn cơm rồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 吃饭了。",
+      "answer": "已经"
+    },
+    "tokens": [
+      "我",
+      "已经",
+      "吃饭",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-241-ex1-zh_to_vi",
+    "options": [
+      "Tôi không ăn thịt.",
+      "Tôi thích bóng rổ.",
+      "Tôi đã nghe hiểu.",
+      "Tôi đã ăn cơm rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-431495d59436c1da",
+    "han": "今天是阴天。",
+    "vi": "Hôm nay trời âm u.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 是阴天。",
+      "answer": "今天"
+    },
+    "tokens": [
+      "今天",
+      "是",
+      "阴天"
+    ],
+    "source": "APPVOC-hsk2-242-ex1-zh_to_vi",
+    "options": [
+      "Nó đang uống nước.",
+      "Hôm nay trời âm u.",
+      "Hôm nay là sinh nhật tôi.",
+      "Hôm nay tôi rất mệt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-6cbda200594b032f",
+    "han": "因为今天下雨，所以我没有出门。",
+    "vi": "Vì hôm nay trời mưa nên tôi không ra ngoài.",
+    "pinyin": "",
+    "fill": {
+      "question": " ____ 今天下雨，所以我没有出门。",
+      "answer": "因为"
+    },
+    "tokens": [
+      "因为",
+      "今天",
+      "下雨",
+      "所以",
+      "我",
+      "没有",
+      "出门"
+    ],
+    "source": "APPVOC-hsk2-243-ex1-zh_to_vi",
+    "options": [
+      "Bà nội tôi năm nay bảy mươi tuổi.",
+      "Năm sau anh ấy muốn ra nước ngoài.",
+      "Vì hôm nay trời mưa nên tôi không ra ngoài.",
+      "Tôi muốn đi nhưng không có thời gian."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-11fe7d1719ad3cfa",
+    "han": "我们一起学汉语吧。",
+    "vi": "Chúng ta cùng học tiếng Trung nhé.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们 ____ 学汉语吧。",
+      "answer": "一起"
+    },
+    "tokens": [
+      "我们",
+      "一起",
+      "学",
+      "汉语",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-244-ex1-zh_to_vi",
+    "options": [
+      "Ngày mai tôi thi tiếng Trung.",
+      "Chúng ta cùng học tiếng Trung nhé.",
+      "Anh ấy tốt nghiệp đại học năm ngoái.",
+      "Chúng ta đến quán ăn dùng bữa."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-213ba1888a12bc8c",
+    "han": "我明白你的意思了。",
+    "vi": "Tôi hiểu ý bạn rồi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我明白你的 ____ 了。",
+      "answer": "意思"
+    },
+    "tokens": [
+      "我",
+      "明白",
+      "你",
+      "的",
+      "意思",
+      "了"
+    ],
+    "source": "APPVOC-hsk2-245-ex2-zh_to_vi",
+    "options": [
+      "Bạn có thể vào rồi.",
+      "Tôi hiểu ý bạn rồi.",
+      "Tôi đợi bạn ở cửa.",
+      "Tôi đã ăn cơm rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-3c1862d03a050c28",
+    "han": "我想看一下这本书。",
+    "vi": "Tôi muốn xem qua quyển sách này.",
+    "pinyin": "",
+    "fill": {
+      "question": "我想看 ____ 这本书。",
+      "answer": "一下"
+    },
+    "tokens": [
+      "我",
+      "想",
+      "看",
+      "一下",
+      "这本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-246-ex2-zh_to_vi",
+    "options": [
+      "Tôi muốn xem qua quyển sách này.",
+      "Tôi có một chuyện muốn nói với bạn.",
+      "Tôi muốn đi nhưng không có thời gian.",
+      "Vị này là giáo viên của tôi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f75819405663ee69",
+    "han": "他在河里游了一会儿。",
+    "vi": "Anh ấy bơi một lát dưới sông.",
+    "pinyin": "",
+    "fill": {
+      "question": "他在河里 ____ 了一会儿。",
+      "answer": "游"
+    },
+    "tokens": [
+      "他",
+      "在",
+      "河里",
+      "游",
+      "了",
+      "一会儿"
+    ],
+    "source": "APPVOC-hsk2-247-ex1-zh_to_vi",
+    "options": [
+      "Anh ấy làm việc ở nước ngoài.",
+      "Anh ấy đối xử với tôi rất tốt.",
+      "Anh ấy bơi một lát dưới sông.",
+      "Anh ấy chơi bóng rổ mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-255e3c5a362494b9",
+    "han": "请向右转。",
+    "vi": "Vui lòng rẽ phải.",
+    "pinyin": "",
+    "fill": {
+      "question": "请向 ____ 转。",
+      "answer": "右"
+    },
+    "tokens": [
+      "请",
+      "向",
+      "右",
+      "转"
+    ],
+    "source": "APPVOC-hsk2-248-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng đừng cử động.",
+      "Vui lòng rửa tay trước.",
+      "Vui lòng rẽ phải.",
+      "Tôi học mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7bd5bdfbe3f250d8",
+    "han": "我有时候坐公交车上班。",
+    "vi": "Đôi khi tôi đi xe buýt đi làm.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 坐公交车上班。",
+      "answer": "有时候"
+    },
+    "tokens": [
+      "我",
+      "有时候",
+      "坐",
+      "公交车",
+      "上班"
+    ],
+    "source": "APPVOC-hsk2-249-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi tàu điện ngầm đi làm.",
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Trạm xe buýt ở phía trước.",
+      "Đôi khi tôi đi xe buýt đi làm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-1dc6135362b2275c",
+    "han": "这本书很有意思。",
+    "vi": "Cuốn sách này rất thú vị.",
+    "pinyin": "",
+    "fill": {
+      "question": "这本书很 ____ 。",
+      "answer": "有意思"
+    },
+    "tokens": [
+      "这",
+      "本",
+      "书",
+      "很",
+      "有意思"
+    ],
+    "source": "APPVOC-hsk2-250-ex1-zh_to_vi",
+    "options": [
+      "Chiếc quần này rất dài.",
+      "Cuốn sách này rất thú vị.",
+      "Câu hỏi này rất khó.",
+      "Tiết học này rất thú vị."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-7ed391dc76715782",
+    "han": "洗手间在右边。",
+    "vi": "Nhà vệ sinh ở bên phải.",
+    "pinyin": "",
+    "fill": {
+      "question": "洗手间在 ____ 。",
+      "answer": "右边"
+    },
+    "tokens": [
+      "洗手间",
+      "在",
+      "右边"
+    ],
+    "source": "APPVOC-hsk2-251-ex1-zh_to_vi",
+    "options": [
+      "Ngân hàng ở bên trái.",
+      "Nhà vệ sinh ở bên phải.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Nhà tôi rất gần công ty."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-edd6bafefac0aaf7",
+    "han": "我会游泳。",
+    "vi": "Tôi biết bơi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我会 ____ 。",
+      "answer": "游泳"
+    },
+    "tokens": [
+      "我",
+      "会",
+      "游泳"
+    ],
+    "source": "APPVOC-hsk2-252-ex1-zh_to_vi",
+    "options": [
+      "Tôi rất đau đầu.",
+      "Tóc tôi rất đen.",
+      "Đầu tôi hơi đau.",
+      "Tôi biết bơi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b43e2ae18eb7e4b0",
+    "han": "我喜欢吃鱼。",
+    "vi": "Tôi thích ăn cá.",
+    "pinyin": "",
+    "fill": {
+      "question": "我喜欢吃 ____ 。",
+      "answer": "鱼"
+    },
+    "tokens": [
+      "我",
+      "喜欢",
+      "吃",
+      "鱼"
+    ],
+    "source": "APPVOC-hsk2-253-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích ăn cá.",
+      "Xin cho tôi vào.",
+      "Tôi rất đau đầu.",
+      "Tôi đã ăn cơm rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c99a3922b62ab941",
+    "han": "我家离学校很远。",
+    "vi": "Nhà tôi rất xa trường.",
+    "pinyin": "",
+    "fill": {
+      "question": "我家离学校很 ____ 。",
+      "answer": "远"
+    },
+    "tokens": [
+      "我",
+      "家",
+      "离",
+      "学校",
+      "很",
+      "远"
+    ],
+    "source": "APPVOC-hsk2-254-ex1-zh_to_vi",
+    "options": [
+      "Nhà tôi rất xa trường.",
+      "Nhà tôi rất gần công ty.",
+      "Công ty rất gần nhà tôi.",
+      "Tôi đang ăn cơm ở nhà."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-56ad0a09f699cb23",
+    "han": "我每天都运动。",
+    "vi": "Tôi tập thể dục mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天都 ____ 。",
+      "answer": "运动"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "都",
+      "运动"
+    ],
+    "source": "APPVOC-hsk2-255-ex1-zh_to_vi",
+    "options": [
+      "Tôi tập thể dục mỗi ngày.",
+      "Anh ấy uống sữa mỗi sáng.",
+      "Tôi uống cà phê mỗi ngày.",
+      "Chị gái tôi là giáo viên."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-456bc01e876c9e60",
+    "han": "我明天再来。",
+    "vi": "Ngày mai tôi lại đến.",
+    "pinyin": "",
+    "fill": {
+      "question": "我明天 ____ 来。",
+      "answer": "再"
+    },
+    "tokens": [
+      "我",
+      "明天",
+      "再",
+      "来"
+    ],
+    "source": "APPVOC-hsk2-256-ex2-zh_to_vi",
+    "options": [
+      "Tôi đến từ Hà Nội.",
+      "Ngày mai tôi thi tiếng Trung.",
+      "Ngày mai tôi lại đến.",
+      "Ngày mai tôi quay về."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8bb3c056441b9277",
+    "han": "他每天早上喝牛奶。",
+    "vi": "Anh ấy uống sữa mỗi sáng.",
+    "pinyin": "",
+    "fill": {
+      "question": "他每天 ____ 喝牛奶。",
+      "answer": "早上"
+    },
+    "tokens": [
+      "他",
+      "每天",
+      "早上",
+      "喝",
+      "牛奶"
+    ],
+    "source": "APPVOC-hsk2-257-ex3-zh_to_vi",
+    "options": [
+      "Anh ấy đã vào phòng học.",
+      "Tôi uống cà phê mỗi ngày.",
+      "Anh ấy uống sữa mỗi sáng.",
+      "Anh ấy chơi bóng rổ mỗi ngày."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-c54762242b94b7b7",
+    "han": "下一站是哪里？",
+    "vi": "Trạm tiếp theo là ở đâu?",
+    "pinyin": "",
+    "fill": {
+      "question": "下一 ____ 是哪里？",
+      "answer": "站"
+    },
+    "tokens": [
+      "下一",
+      "站",
+      "是",
+      "哪里"
+    ],
+    "source": "APPVOC-hsk2-258-ex1-zh_to_vi",
+    "options": [
+      "Trạm tiếp theo là ở đâu?",
+      "Xin hỏi nhà vệ sinh ở đâu?",
+      "Sở thích của bạn là gì?",
+      "Bạn đi làm ở đâu?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-cb5678d2231ec400",
+    "han": "她丈夫在公司工作。",
+    "vi": "Chồng cô ấy làm việc ở công ty.",
+    "pinyin": "",
+    "fill": {
+      "question": "她 ____ 在公司工作。",
+      "answer": "丈夫"
+    },
+    "tokens": [
+      "她",
+      "丈夫",
+      "在",
+      "公司",
+      "工作"
+    ],
+    "source": "APPVOC-hsk2-259-ex1-zh_to_vi",
+    "options": [
+      "Trước cổng công ty có một chiếc xe.",
+      "Vợ tôi làm việc ở bệnh viện.",
+      "Công ty có 300 nhân viên.",
+      "Chồng cô ấy làm việc ở công ty."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-262b3108d70309a0",
+    "han": "你要找谁？",
+    "vi": "Bạn muốn tìm ai?",
+    "pinyin": "",
+    "fill": {
+      "question": "你要 ____ 谁？",
+      "answer": "找"
+    },
+    "tokens": [
+      "你",
+      "要",
+      "找",
+      "谁"
+    ],
+    "source": "APPVOC-hsk2-260-ex2-zh_to_vi",
+    "options": [
+      "Bạn muốn uống gì?",
+      "Cô bé kia là ai?",
+      "Bạn muốn tìm ai?",
+      "Bạn thích màu gì?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-5712adae3f6606cc",
+    "han": "他手里拿着一本书。",
+    "vi": "Anh ấy đang cầm một cuốn sách trong tay.",
+    "pinyin": "",
+    "fill": {
+      "question": "他手里拿 ____ 一本书。",
+      "answer": "着"
+    },
+    "tokens": [
+      "他",
+      "手里",
+      "拿",
+      "着",
+      "一",
+      "本",
+      "书"
+    ],
+    "source": "APPVOC-hsk2-261-ex2-zh_to_vi",
+    "options": [
+      "Anh ấy bơi một lát dưới sông.",
+      "Tôi đã mua một chiếc đồng hồ đeo tay.",
+      "Anh ấy đang cầm một cuốn sách trong tay.",
+      "Anh ấy đã mua một chiếc điện thoại mới."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a62208e320180b55",
+    "han": "今天怎么这么冷？",
+    "vi": "Sao hôm nay lạnh thế?",
+    "pinyin": "",
+    "fill": {
+      "question": "今天怎么 ____ 冷？",
+      "answer": "这么"
+    },
+    "tokens": [
+      "今天",
+      "怎么",
+      "这么",
+      "冷"
+    ],
+    "source": "APPVOC-hsk2-262-ex1-zh_to_vi",
+    "options": [
+      "Bạn có nhớ tôi không?",
+      "Sao bộ quần áo này đắt thế?",
+      "Sao hôm nay lạnh thế?",
+      "Tại sao bạn không đến?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8aa1288369362abd",
+    "han": "这个菜真好吃。",
+    "vi": "Món này ngon thật.",
+    "pinyin": "",
+    "fill": {
+      "question": "这个菜 ____ 好吃。",
+      "answer": "真"
+    },
+    "tokens": [
+      "这个",
+      "菜",
+      "真",
+      "好吃"
+    ],
+    "source": "APPVOC-hsk2-263-ex2-zh_to_vi",
+    "options": [
+      "Hãy ngồi cạnh tôi.",
+      "Đáp án này sai.",
+      "Món này ngon thật.",
+      "Quán ăn này khá tốt."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-72a25e83ec126407",
+    "han": "我正在家吃饭。",
+    "vi": "Tôi đang ăn cơm ở nhà.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 在家吃饭。",
+      "answer": "正"
+    },
+    "tokens": [
+      "我",
+      "正",
+      "在",
+      "家",
+      "吃饭"
+    ],
+    "source": "APPVOC-hsk2-264-ex1-zh_to_vi",
+    "options": [
+      "Nhà vệ sinh ở bên phải.",
+      "Tôi đang ăn cơm ở nhà.",
+      "Tôi đang trên đường rồi.",
+      "Tôi đợi bạn ở sân bay."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d8e442b799b72753",
+    "han": "他们正在开会。",
+    "vi": "Họ đang họp.",
+    "pinyin": "",
+    "fill": {
+      "question": "他们 ____ 开会。",
+      "answer": "正在"
+    },
+    "tokens": [
+      "他们",
+      "正在",
+      "开会"
+    ],
+    "source": "APPVOC-hsk2-265-ex2-zh_to_vi",
+    "options": [
+      "Đáp án này sai.",
+      "Họ đang họp.",
+      "Đầu tôi hơi đau.",
+      "Quả táo rất đỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a58c8185984c98af",
+    "han": "请不要这样做。",
+    "vi": "Xin đừng làm như vậy.",
+    "pinyin": "",
+    "fill": {
+      "question": "请不要 ____ 做。",
+      "answer": "这样"
+    },
+    "tokens": [
+      "请",
+      "不要",
+      "这样",
+      "做"
+    ],
+    "source": "APPVOC-hsk2-266-ex1-zh_to_vi",
+    "options": [
+      "Xin đừng làm như vậy.",
+      "Tôi có một căn phòng.",
+      "Xin lỗi, tôi đến muộn.",
+      "Bố rất bận công việc."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f4b2dc49de84880f",
+    "han": "那只狗很可爱。",
+    "vi": "Con chó kia rất đáng yêu.",
+    "pinyin": "",
+    "fill": {
+      "question": "那 ____ 狗很可爱。",
+      "answer": "只"
+    },
+    "tokens": [
+      "那",
+      "只",
+      "狗",
+      "很",
+      "可爱"
+    ],
+    "source": "APPVOC-hsk2-267-ex3-zh_to_vi",
+    "options": [
+      "Hồi nhỏ tôi rất thích vẽ.",
+      "Cuốn sách này rất thú vị.",
+      "Con đường này rất dài.",
+      "Con chó kia rất đáng yêu."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-78e4bf0419f31004",
+    "han": "你知道学校在哪里吗？",
+    "vi": "Bạn biết trường học ở đâu không?",
+    "pinyin": "",
+    "fill": {
+      "question": "你 ____ 学校在哪里吗？",
+      "answer": "知道"
+    },
+    "tokens": [
+      "你",
+      "知道",
+      "学校",
+      "在",
+      "哪里",
+      "吗"
+    ],
+    "source": "APPVOC-hsk2-268-ex2-zh_to_vi",
+    "options": [
+      "Bạn muốn uống trà sữa không?",
+      "Bạn có thể giúp tôi không?",
+      "Bạn biết trường học ở đâu không?",
+      "Bạn và anh ấy đều họ Lý phải không?"
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-f047fa150d2ce9e0",
+    "han": "我下周去北京。",
+    "vi": "Tuần sau tôi đi Bắc Kinh.",
+    "pinyin": "",
+    "fill": {
+      "question": "我下 ____ 去北京。",
+      "answer": "周"
+    },
+    "tokens": [
+      "我",
+      "下",
+      "周",
+      "去",
+      "北京"
+    ],
+    "source": "APPVOC-hsk2-269-ex1-zh_to_vi",
+    "options": [
+      "Đôi khi tôi đi xe buýt đi làm.",
+      "Anh ấy ngồi phía sau tôi.",
+      "Trường khai giảng tuần sau.",
+      "Tuần sau tôi đi Bắc Kinh."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-d9675a898a505852",
+    "han": "我正在准备考试。",
+    "vi": "Tôi đang chuẩn bị thi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我正在 ____ 考试。",
+      "answer": "准备"
+    },
+    "tokens": [
+      "我",
+      "正在",
+      "准备",
+      "考试"
+    ],
+    "source": "APPVOC-hsk2-270-ex1-zh_to_vi",
+    "options": [
+      "Tôi đợi bạn ở sân bay.",
+      "Tôi đang giặt quần áo.",
+      "Tôi đang chuẩn bị thi.",
+      "Tôi đang trên đường rồi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-b331a897fdcc3431",
+    "han": "我自己做饭。",
+    "vi": "Tôi tự nấu cơm.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 做饭。",
+      "answer": "自己"
+    },
+    "tokens": [
+      "我",
+      "自己",
+      "做饭"
+    ],
+    "source": "APPVOC-hsk2-271-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích hát.",
+      "Tôi rất đau đầu.",
+      "Tôi tự nấu cơm.",
+      "Đầu tôi hơi đau."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-8d98b793b85211f2",
+    "han": "我们走吧。",
+    "vi": "Chúng ta đi thôi.",
+    "pinyin": "",
+    "fill": {
+      "question": "我们 ____ 吧。",
+      "answer": "走"
+    },
+    "tokens": [
+      "我们",
+      "走",
+      "吧"
+    ],
+    "source": "APPVOC-hsk2-272-ex1-zh_to_vi",
+    "options": [
+      "Bạn về nhà trước đi.",
+      "Chúng ta đi thôi.",
+      "Tôi đi cùng anh ấy.",
+      "Bạn xuống trước đi."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-42e9a6f016faadfb",
+    "han": "我每天走路上班。",
+    "vi": "Tôi đi bộ đi làm mỗi ngày.",
+    "pinyin": "",
+    "fill": {
+      "question": "我每天 ____ 上班。",
+      "answer": "走路"
+    },
+    "tokens": [
+      "我",
+      "每天",
+      "走路",
+      "上班"
+    ],
+    "source": "APPVOC-hsk2-273-ex1-zh_to_vi",
+    "options": [
+      "Tôi đi bộ đi làm mỗi ngày.",
+      "Tôi đi xe buýt đến trường.",
+      "Tôi chạy bộ mỗi sáng.",
+      "Đôi khi tôi đi xe buýt đi làm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-32b55fb68bf5ceac",
+    "han": "我最喜欢喝茶。",
+    "vi": "Tôi thích uống trà nhất.",
+    "pinyin": "",
+    "fill": {
+      "question": "我 ____ 喜欢喝茶。",
+      "answer": "最"
+    },
+    "tokens": [
+      "我",
+      "最",
+      "喜欢",
+      "喝",
+      "茶"
+    ],
+    "source": "APPVOC-hsk2-274-ex1-zh_to_vi",
+    "options": [
+      "Tôi thích uống trà nhất.",
+      "Tôi thích xe màu trắng.",
+      "Tôi rất thích bóng đá.",
+      "Em trai tôi thích đá bóng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-a022f88ddd946a9d",
+    "han": "请向左转。",
+    "vi": "Vui lòng rẽ trái.",
+    "pinyin": "",
+    "fill": {
+      "question": "请向 ____ 转。",
+      "answer": "左"
+    },
+    "tokens": [
+      "请",
+      "向",
+      "左",
+      "转"
+    ],
+    "source": "APPVOC-hsk2-275-ex1-zh_to_vi",
+    "options": [
+      "Vui lòng rẽ phải.",
+      "Vui lòng rẽ trái.",
+      "Vui lòng đứng dậy.",
+      "Vui lòng nói nhỏ."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-118d73a04629e882",
+    "han": "银行在左边。",
+    "vi": "Ngân hàng ở bên trái.",
+    "pinyin": "",
+    "fill": {
+      "question": "银行在 ____ 。",
+      "answer": "左边"
+    },
+    "tokens": [
+      "银行",
+      "在",
+      "左边"
+    ],
+    "source": "APPVOC-hsk2-276-ex1-zh_to_vi",
+    "options": [
+      "Ngân hàng ở bên trái.",
+      "Tôi đợi bạn ở sân bay.",
+      "Nhà vệ sinh ở bên phải.",
+      "Tôi sống ở tầng năm."
+    ],
+    "level": "Level 2 · Cơ bản"
+  },
+  {
+    "id": "LS-hsk2-29741420d0dd854f",
+    "han": "我很喜欢足球。",
+    "vi": "Tôi rất thích bóng đá.",
+    "pinyin": "",
+    "fill": {
+      "question": "我很喜欢 ____ 。",
+      "answer": "足球"
+    },
+    "tokens": [
+      "我",
+      "很",
+      "喜欢",
+      "足球"
+    ],
+    "source": "APPVOC-hsk2-277-ex1-zh_to_vi",
+    "options": [
+      "Công ty rất gần nhà tôi.",
+      "Tôi rất thích bóng đá.",
+      "Tôi thích xe màu trắng.",
+      "Em trai tôi thích đá bóng."
+    ],
+    "level": "Level 2 · Cơ bản"
+  }
+]
